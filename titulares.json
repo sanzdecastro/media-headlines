@@ -2,11 +2,11 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Feijóo cumple su promesa con Vivas: pasa el día de reflexión en Ceuta como acto de solidaridad pero sin hacer campaña",
+    "headline": "Sánchez aprueba 'in extremis' ayudas de hasta 7.600 € para que los nacionalizados por la 'ley de nietos' vengan a España",
     "tematica": "Política nacional",
     "historia": {
-      "id": "reflexion-candidatos",
-      "etiqueta": "Los candidatos pasan la jornada de reflexión"
+      "id": "nietos-ayudas",
+      "etiqueta": "Ayudas del Gobierno a nacionalizados por la ley de nietos"
     },
     "clasificado": true
   },
@@ -16,19 +16,19 @@
     "headline": "El PP se juega 14 escaños clave frente a una izquierda movilizada: \"Ya pasó en 2023\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "escanos-clave-29n",
-      "etiqueta": "Escaños en juego entre PP y la izquierda el 29-N"
+      "id": "escanos-clave-pp",
+      "etiqueta": "Escaños clave que se disputa el PP frente a la izquierda"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Elecciones generales del 29-N, la jornada de reflexión en directo | Sánchez pasa el día haciendo deporte, Montero pasea con su perra y Rufián come con la familia, mientras Feijóo viaja a Ceuta",
+    "headline": "Del paseo en bici de Sánchez al viaje a Ceuta de Feijóo: así pasan el día de reflexión los candidatos al 29N",
     "tematica": "Política nacional",
     "historia": {
       "id": "reflexion-candidatos",
-      "etiqueta": "Los candidatos pasan la jornada de reflexión"
+      "etiqueta": "Cómo pasan los candidatos la jornada de reflexión"
     },
     "clasificado": true
   },
@@ -60,8 +60,8 @@
     "headline": "Guerra sucia en el día de reflexión: la izquierda mueve en chats un artículo 'fake' de 'Le Monde' que le da ganador",
     "tematica": "Política nacional",
     "historia": {
-      "id": "fake-le-monde",
-      "etiqueta": "Artículo falso de Le Monde difundido en el día de reflexión"
+      "id": "encuesta-falsa-lemonde",
+      "etiqueta": "Encuesta falsa atribuida a Le Monde en la jornada de reflexión"
     },
     "clasificado": true
   },
@@ -72,18 +72,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feudos-29n",
-      "etiqueta": "Territorios que pueden decidir las elecciones del 29-N"
+      "etiqueta": "Territorios que pueden decidir las elecciones del 29N"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Los mítines finales anticipan una alta movilización este domingo",
+    "headline": "Ceuta, boxeo, música electrónica... Así pasan los principales candidatos la jornada de reflexión",
     "tematica": "Política nacional",
     "historia": {
-      "id": "mitines-movilizacion",
-      "etiqueta": "Mítines finales y movilización prevista"
+      "id": "reflexion-candidatos",
+      "etiqueta": "Cómo pasan los candidatos la jornada de reflexión"
     },
     "clasificado": true
   },
@@ -94,18 +94,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "cierre-campana",
-      "etiqueta": "Cierre de campaña de la izquierda y la derecha"
+      "etiqueta": "Cierre de campaña y expectativas de izquierda y derecha"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El último viaje de las familias de Kramatorsk: el hogar que Rusia les está borrando \"de la faz de la tierra\"",
-    "tematica": "Internacional",
+    "headline": "España decide si le da otra oportunidad a Sánchez o prueba con Feijóo",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "kramatorsk",
-      "etiqueta": "Familias desplazadas de Kramatorsk por la guerra"
+      "id": "espana-decide",
+      "etiqueta": "España decide en las elecciones generales"
     },
     "clasificado": true
   },
@@ -116,7 +116,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "que-mueve-voto",
-      "etiqueta": "Factores que pueden mover el voto el 29-N"
+      "etiqueta": "Factores que pueden mover el voto el 29N"
     },
     "clasificado": true
   },
@@ -126,7 +126,7 @@
     "headline": "La violencia machista se abre paso en la víspera de las elecciones tras una campaña llena de ausencias",
     "tematica": "Sociedad",
     "historia": {
-      "id": "violencia-machista-campana",
+      "id": "violencia-machista-victima",
       "etiqueta": "Violencia machista en la víspera electoral"
     },
     "clasificado": true
