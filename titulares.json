@@ -2,83 +2,88 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Un confidente declara que el prefecto de Policía de Tetuán, El Oualidi, le anunció el \"asalto masivo\" a Ceuta 20 días antes",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Feijóo cumple su promesa con Vivas: pasa el día de reflexión en Ceuta como acto de solidaridad pero sin hacer campaña",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "ceuta-asalto-confidente",
-      "etiqueta": "Un confidente declara sobre el aviso del asalto masivo a Ceuta"
+      "id": "reflexion-candidatos",
+      "etiqueta": "Los candidatos pasan la jornada de reflexión"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Los partidos cierran una campaña de un 29-N en el que se elige desde la trinchera: cambio de Gobierno, sí o no",
+    "headline": "El PP se juega 14 escaños clave frente a una izquierda movilizada: \"Ya pasó en 2023\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "cierre-campana-29n",
-      "etiqueta": "Cierre de la campaña de las elecciones generales del 29-N"
+      "id": "escanos-clave-29n",
+      "etiqueta": "Escaños en juego entre PP y la izquierda el 29-N"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Sánchez culmina su sexta campaña con el mitin más multitudinario de su trayectoria: “Tenemos la mayoría progresista a la vista, ¡sí se puede!”",
+    "headline": "Elecciones generales del 29-N, la jornada de reflexión en directo | Sánchez pasa el día haciendo deporte, Montero pasea con su perra y Rufián come con la familia, mientras Feijóo viaja a Ceuta",
     "tematica": "Política nacional",
     "historia": {
-      "id": "cierre-campana-29n",
-      "etiqueta": "Cierre de la campaña de las elecciones generales del 29-N"
+      "id": "reflexion-candidatos",
+      "etiqueta": "Los candidatos pasan la jornada de reflexión"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Feijóo, en Sevilla: «Si el domingo votamos todos juntos, se acabó. Pido el voto de la izquierda»",
-    "tematica": "Política nacional",
+    "headline": "En el punto de partida de los cayucos en Senegal: «Si me lanzo al mar puedo morir, si me quedo, moriré de hambre»",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "feijoo-cierre-sevilla",
-      "etiqueta": "Feijóo cierra la campaña en Sevilla pidiendo el voto también a la izquierda"
+      "id": "cayucos-senegal",
+      "etiqueta": "Salida de cayucos desde Senegal"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo cierra la campaña electoral en Sevilla: \"Esta vez sí vamos a conseguirlo\"",
+    "headline": "«Optimismo contenido»: lo que Feijóo ve y se calla",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-cierre-sevilla",
-      "etiqueta": "Feijóo cierra la campaña en Sevilla pidiendo el voto también a la izquierda"
+      "id": "optimismo-feijoo",
+      "etiqueta": "Optimismo contenido de Feijóo ante las elecciones"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Feijóo llama a concentrar el voto de \"cabreo\" en el PP para \"el cambio\": \"Esta vez sí gobernaremos\"",
+    "headline": "Guerra sucia en el día de reflexión: la izquierda mueve en chats un artículo 'fake' de 'Le Monde' que le da ganador",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-cierre-sevilla",
-      "etiqueta": "Feijóo cierra la campaña en Sevilla pidiendo el voto también a la izquierda"
+      "id": "fake-le-monde",
+      "etiqueta": "Artículo falso de Le Monde difundido en el día de reflexión"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "[No encontrado]",
-    "clasificado": false
+    "headline": "Los 'feudos' que pueden decidir este 29N: la batalla en Cataluña y Madrid... y el peso del alza de Vox en provincias pequeñas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feudos-29n",
+      "etiqueta": "Territorios que pueden decidir las elecciones del 29-N"
+    },
+    "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo apela al votante crítico del PSOE en Sevilla: “No os pido que cambiéis de ideología”",
+    "headline": "Los mítines finales anticipan una alta movilización este domingo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-cierre-sevilla",
-      "etiqueta": "Feijóo cierra la campaña en Sevilla pidiendo el voto también a la izquierda"
+      "id": "mitines-movilizacion",
+      "etiqueta": "Mítines finales y movilización prevista"
     },
     "clasificado": true
   },
@@ -88,41 +93,41 @@
     "headline": "La izquierda cierra la campaña ilusionada por la “remontada” con PP y Vox seguros de poder gobernar pese a los patinazos",
     "tematica": "Política nacional",
     "historia": {
-      "id": "cierre-campana-29n",
-      "etiqueta": "Cierre de la campaña de las elecciones generales del 29-N"
+      "id": "cierre-campana",
+      "etiqueta": "Cierre de campaña de la izquierda y la derecha"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Los candidatos empujan una movilización “clave” en un cierre de campaña con la batalla por el voto útil dentro de los dos bloques",
-    "tematica": "Política nacional",
+    "headline": "El último viaje de las familias de Kramatorsk: el hogar que Rusia les está borrando \"de la faz de la tierra\"",
+    "tematica": "Internacional",
     "historia": {
-      "id": "cierre-campana-29n",
-      "etiqueta": "Cierre de la campaña de las elecciones generales del 29-N"
+      "id": "kramatorsk",
+      "etiqueta": "Familias desplazadas de Kramatorsk por la guerra"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Sánchez se crece en el cierre de campaña y llama a \"hacer historia\" frente a la \"involución\" de PP y Vox",
+    "headline": "La vivienda, los bailes virales o el miedo a Vox: qué puede mover el voto este 29N",
     "tematica": "Política nacional",
     "historia": {
-      "id": "sanchez-cierre-madrid",
-      "etiqueta": "Sánchez cierra la campaña con un gran mitin en Madrid"
+      "id": "que-mueve-voto",
+      "etiqueta": "Factores que pueden mover el voto el 29-N"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Sánchez y Colau, tándem de izquierdas ante un Feijóo y Abascal que evitan el choque pero no sintonizan",
-    "tematica": "Política nacional",
+    "headline": "La violencia machista se abre paso en la víspera de las elecciones tras una campaña llena de ausencias",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "debate-sanchez-colau-feijoo",
-      "etiqueta": "Sánchez y Colau frente a Feijóo y Abascal en la recta final"
+      "id": "violencia-machista-campana",
+      "etiqueta": "Violencia machista en la víspera electoral"
     },
     "clasificado": true
   }
