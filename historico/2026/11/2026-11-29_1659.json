@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Participación récord a las 14 horas: alcanza el 45,7%, la cifra más alta en unas elecciones de la Democracia a esta hora",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El dato de participación a las 14.00 horas alcanza el 45,7%, la más alta de la historia",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Récord histórico: la participación se dispara hasta el 45,7%, más de 5 puntos respecto al 2023",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La participación a las 14:00 bate un récord histórico: alcanza el 45,74%, cinco puntos más que en el 23-J",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La participación a las 14.00h es la mayor de la historia a esa hora: un 45,74%, más de cinco puntos por encima de la de 2023",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Elecciones generales | Récord de participación a las 14.00: un 45,74%, cinco puntos más que en el 2023",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La participación se dispara a su récord histórico a las 14 horas: 45,75%",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Participación sin precedentes en unas elecciones generales: un 45% a las 14 horas, cinco puntos más que en 2023",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Récord histórico de participación en unas generales a las 14.00 horas: el 45,7% ya ha votado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "participacion-record",
+      "etiqueta": "Récord de participación a las 14.00 en las elecciones generales del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El 29N pone a prueba la remontada de la izquierda y las expectativas de las derechas de gobernar",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "remontada-izquierda-29n",
+      "etiqueta": "Las elecciones del 29-N ponen a prueba a la izquierda y a las derechas"
+    },
+    "clasificado": true
+  }
+]
