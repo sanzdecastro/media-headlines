@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "LOS ESPAÑOLES ECHAN A SÁNCHEZ: FEIJÓO GANA CON 134 ESCAÑOS Y ABASCAL LOGRA 52",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "España entierra el sanchismo y da una mayoría de 187 diputados a PP y Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "España entrega el poder al PP y Vox con una participación histórica",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo gana las elecciones y logra una amplia mayoría absoluta de 186 diputados junto a Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo será presidente del Gobierno tras lograr la mayoría absoluta con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Feijóo gana las elecciones y PP y Vox suman 187 escaños para poner fin al sanchismo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "España vota cambio: PP gana y podrá gobernar con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Feijóo: “España ha hablado claro”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Feijóo gana de nuevo y podrá gobernar con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo podrá entrar en La Moncloa de la mano de Abascal",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El PP gana las elecciones y suma una holgada mayoría absoluta con la extrema derecha de Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elecciones-29n",
+      "etiqueta": "Resultado de las elecciones generales del 29N: victoria del PP y mayoría con Vox"
+    },
+    "clasificado": true
+  }
+]
