@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Sánchez dimite como líder del PSOE y no recogerá su acta: habrá una gestora hasta que se celebre un congreso tras las municipales",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Pedro Sánchez dimite como líder del PSOE y no recogerá su acta de diputado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Sánchez dimite como líder del PSOE y renuncia a su acta como diputado: \"Lo hago por coherencia\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota y no recogerá su acta de diputado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Sánchez deja de liderar el PSOE y no recogerá su acta",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Pedro Sánchez dimite como líder del PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Rebajas fiscales, nuevos Presupuestos y un millón de viviendas: la agenda económica de un Gobierno de PP y Vox",
+    "tematica": "Economía",
+    "historia": {
+      "id": "agenda-economica-pp-vox",
+      "etiqueta": "Agenda económica de un posible Gobierno de PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Sánchez dimite como líder del PSOE y renuncia a ser diputado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Sánchez dimite tras la derrota del 29N y deja el PSOE en manos de una gestora",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-sanchez",
+      "etiqueta": "Pedro Sánchez dimite como líder del PSOE tras la derrota electoral del 29-N"
+    },
+    "clasificado": true
+  }
+]
