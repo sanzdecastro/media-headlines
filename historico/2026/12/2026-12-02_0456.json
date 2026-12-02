@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Feijóo: \"Tenemos cero votos, hoy empezamos a ganarnos la confianza, también de quienes nos reciben con dudas\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-confianza",
+      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "La guardia de Sánchez acelera el relevo para bloquear la alternativa: \"Quieren hacer un aquí te pillo, aquí te mato\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "psoe-relevo",
+      "etiqueta": "Disputa en el PSOE por el relevo de Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-confianza",
+      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "La delegada del Gobierno en Melilla se instaló en un colegio electoral para «dirigir» a la comunidad musulmana",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "melilla-voto",
+      "etiqueta": "Polémica por el voto en Melilla"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El PP blinda cinco áreas del nuevo Gobierno frente a Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-gobierno",
+      "etiqueta": "Negociación del PP con Vox para formar Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Feijóo busca un pacto de \"legislatura\" con Vox que asegure los PGE y los barones prevén su entrada en el Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-gobierno",
+      "etiqueta": "Negociación del PP con Vox para formar Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Los equipos de Sánchez y Feijóo contactan para hablar sobre el traspaso de poderes y el Consejo Europeo del 18 y 19 de diciembre",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Contactos entre los equipos de Sánchez y Feijóo para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Feijóo: “Pido lealtad al gobierno en funciones derrotado, debe actuar con responsabilidad”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-lealtad",
+      "etiqueta": "Feijóo pide lealtad al Gobierno en funciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el aterrizaje del nuevo Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Contactos entre los equipos de Sánchez y Feijóo para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Francina Armengol se encamina a ser la presidenta de la gestora del PSOE con Rebeca Torró como su número dos",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "Armengol, propuesta para presidir la gestora del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo asume su alianza con Vox al admitir que el PP ha \"aportado el 72% de los diputados del cambio\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-confianza",
+      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Guerra abierta en el PSOE por elegir al sucesor de Sánchez antes o después de las elecciones de 2027",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "psoe-relevo",
+      "etiqueta": "Disputa en el PSOE por el relevo de Sánchez"
+    },
+    "clasificado": true
+  }
+]

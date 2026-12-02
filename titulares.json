@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El PSOE, sin relevo: de los 20 posibles sucesores, solamente Bolaños, Lastra, Torró, Bernabé, Cabezón y López son diputados",
+    "headline": "Feijóo: \"Tenemos cero votos, hoy empezamos a ganarnos la confianza, también de quienes nos reciben con dudas\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "feijoo-confianza",
+      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Sánchez anticipó a Torró y Montero que dimitiría por la \"derrota contundente\"",
+    "headline": "La guardia de Sánchez acelera el relevo para bloquear la alternativa: \"Quieren hacer un aquí te pillo, aquí te mato\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "sanchez-dimision",
-      "etiqueta": "Sánchez dimite y deja la dirección del PSOE tras la derrota del 29N"
+      "id": "psoe-relevo",
+      "etiqueta": "Disputa en el PSOE por el relevo de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+    "headline": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "feijoo-confianza",
+      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El PP espera una negociación rápida con Vox y que haya gobierno a mediados de enero",
+    "headline": "La delegada del Gobierno en Melilla se instaló en un colegio electoral para «dirigir» a la comunidad musulmana",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-negociacion",
-      "etiqueta": "Feijóo y Vox inician la negociación para formar Gobierno"
+      "id": "melilla-voto",
+      "etiqueta": "Polémica por el voto en Melilla"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Sánchez dimite: los críticos abren los contactos para tomar el poder",
+    "headline": "El PP blinda cinco áreas del nuevo Gobierno frente a Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "pp-vox-gobierno",
+      "etiqueta": "Negociación del PP con Vox para formar Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Del sanchismo a la socialdemocracia, el difícil viaje de vuelta del PSOE",
+    "headline": "Feijóo busca un pacto de \"legislatura\" con Vox que asegure los PGE y los barones prevén su entrada en el Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "pp-vox-gobierno",
+      "etiqueta": "Negociación del PP con Vox para formar Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "La marcha de Sánchez adentra al PSOE en la incertidumbre sucesoria y agita sus filas ante la elección de la gestora",
+    "headline": "Los equipos de Sánchez y Feijóo contactan para hablar sobre el traspaso de poderes y el Consejo Europeo del 18 y 19 de diciembre",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "traspaso-poderes",
+      "etiqueta": "Contactos entre los equipos de Sánchez y Feijóo para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Sánchez deja la dirección del PSOE y devuelve a los militantes la decisión sobre su relevo",
+    "headline": "Feijóo: “Pido lealtad al gobierno en funciones derrotado, debe actuar con responsabilidad”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "sanchez-dimision",
-      "etiqueta": "Sánchez dimite y deja la dirección del PSOE tras la derrota del 29N"
+      "id": "feijoo-lealtad",
+      "etiqueta": "Feijóo pide lealtad al Gobierno en funciones"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Torró, Montero y Patxi López mueven ficha para dirigir la gestora del PSOE en pleno debate sobre relevar a Sánchez antes de las municipales",
+    "headline": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el aterrizaje del nuevo Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "traspaso-poderes",
+      "etiqueta": "Contactos entre los equipos de Sánchez y Feijóo para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Feijóo y Abascal dan tímidos pasos para iniciar la negociación del gobierno de PP y Vox",
+    "headline": "Francina Armengol se encamina a ser la presidenta de la gestora del PSOE con Rebeca Torró como su número dos",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-negociacion",
-      "etiqueta": "Feijóo y Vox inician la negociación para formar Gobierno"
+      "id": "armengol-gestora",
+      "etiqueta": "Armengol, propuesta para presidir la gestora del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "El PSOE afronta el futuro sin un sucesor claro de Sánchez y con los territorios pidiendo que el Congreso sea después de mayo",
+    "headline": "Feijóo asume su alianza con Vox al admitir que el PP ha \"aportado el 72% de los diputados del cambio\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-sucesion",
-      "etiqueta": "El PSOE ante la sucesión de Sánchez y la gestora tras su dimisión"
+      "id": "feijoo-confianza",
+      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Los tres escenarios de Vox tras el 29N: gobernar, condicionar a Feijóo o entrar sin Abascal",
+    "headline": "Guerra abierta en el PSOE por elegir al sucesor de Sánchez antes o después de las elecciones de 2027",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-escenarios",
-      "etiqueta": "Escenarios de Vox tras las elecciones del 29N"
+      "id": "psoe-relevo",
+      "etiqueta": "Disputa en el PSOE por el relevo de Sánchez"
     },
     "clasificado": true
   }
