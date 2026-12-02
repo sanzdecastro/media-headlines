@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "La UCO pide a Pedraz investigar a Sánchez como \"conocedor y beneficiario\" de la trama que bloqueó causas judiciales que le afectaban",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "La UCO implica a Sánchez en el caso Cloacas y le otorga \"un papel relevante\" en relación con la organización criminal",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "La UCO pide investigar a Sánchez por su papel en la «organización criminal» de las cloacas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "La UCO apunta a Pedro Sánchez como \"beneficiario\" de las cloacas del PSOE y pide investigarle",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La UCO pide investigar a Sánchez por su \"papel relevante en la organización criminal\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La UCO ve \"indicios\" de que Sánchez tuvo \"papel relevante\" y de responsabilidad en la \"organización criminal\" del caso Leire",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Cuatro de los doce residentes en un piso de Sant Boi mueren en un incendio por un fallo eléctrico",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "incendio-sant-boi",
+      "etiqueta": "Incendio mortal en un piso de Sant Boi"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La UCO pide investigar a Pedro Sánchez por su supuesta “relación” con la trama de Leire Díez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "La UCO pide investigar a Pedro Sánchez al concluir que tuvo \"un papel relevante y de responsabilidad\" en la trama Leire",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La UCO ve \"indicios\" de que Pedro Sánchez tuvo \"un papel relevante\" en el 'caso Leire'",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La UCO pide investigar la relación de Pedro Sánchez con la trama del 'caso Leire'",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
+    },
+    "clasificado": true
+  }
+]

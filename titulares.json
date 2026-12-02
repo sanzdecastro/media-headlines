@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Feijóo: \"Tenemos cero votos, hoy empezamos a ganarnos la confianza, también de quienes nos reciben con dudas\"",
+    "headline": "La UCO pide a Pedraz investigar a Sánchez como \"conocedor y beneficiario\" de la trama que bloqueó causas judiciales que le afectaban",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-confianza",
-      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "La guardia de Sánchez acelera el relevo para bloquear la alternativa: \"Quieren hacer un aquí te pillo, aquí te mato\"",
+    "headline": "La UCO implica a Sánchez en el caso Cloacas y le otorga \"un papel relevante\" en relación con la organización criminal",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-relevo",
-      "etiqueta": "Disputa en el PSOE por el relevo de Sánchez"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+    "headline": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-confianza",
-      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "La delegada del Gobierno en Melilla se instaló en un colegio electoral para «dirigir» a la comunidad musulmana",
+    "headline": "La UCO pide investigar a Sánchez por su papel en la «organización criminal» de las cloacas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "melilla-voto",
-      "etiqueta": "Polémica por el voto en Melilla"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "El PP blinda cinco áreas del nuevo Gobierno frente a Vox",
+    "headline": "La UCO apunta a Pedro Sánchez como \"beneficiario\" de las cloacas del PSOE y pide investigarle",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-gobierno",
-      "etiqueta": "Negociación del PP con Vox para formar Gobierno"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Feijóo busca un pacto de \"legislatura\" con Vox que asegure los PGE y los barones prevén su entrada en el Gobierno",
+    "headline": "La UCO pide investigar a Sánchez por su \"papel relevante en la organización criminal\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-gobierno",
-      "etiqueta": "Negociación del PP con Vox para formar Gobierno"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Los equipos de Sánchez y Feijóo contactan para hablar sobre el traspaso de poderes y el Consejo Europeo del 18 y 19 de diciembre",
+    "headline": "La UCO ve \"indicios\" de que Sánchez tuvo \"papel relevante\" y de responsabilidad en la \"organización criminal\" del caso Leire",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Contactos entre los equipos de Sánchez y Feijóo para el traspaso de poderes"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo: “Pido lealtad al gobierno en funciones derrotado, debe actuar con responsabilidad”",
-    "tematica": "Política nacional",
+    "headline": "Cuatro de los doce residentes en un piso de Sant Boi mueren en un incendio por un fallo eléctrico",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "feijoo-lealtad",
-      "etiqueta": "Feijóo pide lealtad al Gobierno en funciones"
+      "id": "incendio-sant-boi",
+      "etiqueta": "Incendio mortal en un piso de Sant Boi"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el aterrizaje del nuevo Gobierno",
+    "headline": "La UCO pide investigar a Pedro Sánchez por su supuesta “relación” con la trama de Leire Díez",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Contactos entre los equipos de Sánchez y Feijóo para el traspaso de poderes"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Francina Armengol se encamina a ser la presidenta de la gestora del PSOE con Rebeca Torró como su número dos",
+    "headline": "La UCO pide investigar a Pedro Sánchez al concluir que tuvo \"un papel relevante y de responsabilidad\" en la trama Leire",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "Armengol, propuesta para presidir la gestora del PSOE"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Feijóo asume su alianza con Vox al admitir que el PP ha \"aportado el 72% de los diputados del cambio\"",
+    "headline": "La UCO ve \"indicios\" de que Pedro Sánchez tuvo \"un papel relevante\" en el 'caso Leire'",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-confianza",
-      "etiqueta": "Feijóo habla tras las elecciones del 29N y el 72% de diputados del cambio"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Guerra abierta en el PSOE por elegir al sucesor de Sánchez antes o después de las elecciones de 2027",
+    "headline": "La UCO pide investigar la relación de Pedro Sánchez con la trama del 'caso Leire'",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-relevo",
-      "etiqueta": "Disputa en el PSOE por el relevo de Sánchez"
+      "id": "uco-sanchez",
+      "etiqueta": "La UCO pide al juez investigar a Pedro Sánchez en el caso Leire Díez / cloacas del PSOE"
     },
     "clasificado": true
   }
