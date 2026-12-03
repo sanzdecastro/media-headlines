@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "LA GUARDIA CIVIL DOCUMENTA 22 EPISODIOS QUE INDICAN QUE SÁNCHEZ DIRIGIÓ DESDE MONCLOA UNA \"ORGANIZACIÓN CRIMINAL\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Anticorrupción resolverá “en los próximos días” su informe sobre la imputación de Pedro Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Sánchez vio venir su imputación y «no caerá en el error de Ábalos»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "La UCO deja a Sánchez al borde de la imputación",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La UCO acabó el informe sobre Sánchez hace un mes, pero lo frenó para no influir en el 29N",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Los plazos de la formación del Gobierno de Feijóo, claves en una posible imputación de Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "La UCO atribuye el caso Leire a Sánchez, que niega su participación",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La UCO se lanza contra Sánchez por alusiones de terceros, reuniones sin confirmar y la 'teoría del entorno'",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "La UCO sostiene que la trama de Leire actuó \"de manera concertada\" y con \"soporte económico y logístico\" del PSOE de Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La UCO construye sin pruebas directas una hipótesis sobre el papel de Sánchez en el 'caso Leire'",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La UCO pone a Sánchez en la diana con testimonios de terceros y un mensaje con Cerdán",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "informe-uco-sanchez",
+      "etiqueta": "Informe de la UCO sobre Pedro Sánchez y la trama del caso Leire"
+    },
+    "clasificado": true
+  }
+]
