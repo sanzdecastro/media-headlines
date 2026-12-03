@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El Rey pide en Bruselas proteger Ceuta como frontera sur de la UE: \"Lo de este verano fue un gravísimo atentado\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "rey-bruselas-ceuta",
+      "etiqueta": "El Rey habla en Bruselas sobre la entrada masiva en Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Anticorrupción pide tomar declaración a Cerdán, la 'fontanera' del PSOE y Dolset antes de decidir sobre Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "anticorrupcion-cita-cerdan",
+      "etiqueta": "Anticorrupción pide que declaren Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Fiscalía pide al juez Pedraz que declaren Leire Díez, Cerdán y Dolset antes de decidir sobre la investigación a Pedro Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "anticorrupcion-cita-cerdan",
+      "etiqueta": "Anticorrupción pide que declaren Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El Rey defiende en Bruselas la necesidad de protegerse tras el «gravísimo atentado contra nuestra frontera» en Ceuta",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "rey-bruselas-ceuta",
+      "etiqueta": "El Rey habla en Bruselas sobre la entrada masiva en Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Tardón imputa a la \"número dos\" de Marlaska por la entrada masiva de inmigrantes en Ceuta y la cita a declarar el día 9",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "juez-imputa-numero-dos-marlaska",
+      "etiqueta": "La jueza imputa a la número dos de Interior por la crisis de Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Anticorrupción pide que declaren Cerdán, Dolset y Leire Díez antes de decidir si lleva a Sánchez al TS",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "anticorrupcion-cita-cerdan",
+      "etiqueta": "Anticorrupción pide que declaren Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El rey Felipe VI califica en Bruselas de \"gravísimo atentado a las fronteras\" la crisis de Ceuta",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "rey-bruselas-ceuta",
+      "etiqueta": "El Rey habla en Bruselas sobre la entrada masiva en Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-abascal-reunion",
+      "etiqueta": "Feijóo y Abascal inician negociaciones para formar Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Fiscalía rechaza por ahora imputar a Pedro Sánchez en el caso de Leire Díez en contra de lo que pide la UCO",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "anticorrupcion-cita-cerdan",
+      "etiqueta": "Anticorrupción pide que declaren Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Huang admite ante el Senado el contrabando a China de los chips de Nvidia",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "huang-senado-chips",
+      "etiqueta": "Jensen Huang declara ante el Senado de EEUU sobre chips y China"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Fiscalía pide al juez Pedraz que declaren Leire Díez, Cerdán y Dolset antes de decidir sobre la imputación de Pedro Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "anticorrupcion-cita-cerdan",
+      "etiqueta": "Anticorrupción pide que declaren Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La dimisión en diferido de Tezanos deja un CIS con más preguntas que respuestas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "dimision-tezanos-cis",
+      "etiqueta": "Dimisión en diferido de Tezanos al frente del CIS"
+    },
+    "clasificado": true
+  }
+]
