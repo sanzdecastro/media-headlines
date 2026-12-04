@@ -2,11 +2,11 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El PSOE crea una 'gestora de salvación': de Lastra al 'dos' de Page o Sabrina Moh, señalada por el escándalo de Melilla",
+    "headline": "Los primeros datos del voto CERA confirman el bandazo favorable al PSOE tras el escándalo de la 'ley de nietos'",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+      "id": "voto-cera",
+      "etiqueta": "Resultados del voto CERA y escaños en disputa tras el 29N"
     },
     "clasificado": true
   },
@@ -17,7 +17,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
     },
     "clasificado": true
   },
@@ -28,18 +28,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El PSOE designa una gestora oficialista y de consenso para dilatar la guerra civil",
+    "headline": "El PSOE mete en la gestora a la dirigente de Melilla que indujo el voto de musulmanes a su hermano",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+      "id": "gestora-melilla",
+      "etiqueta": "Polémica por una dirigente de Melilla incluida en la gestora del PSOE"
     },
     "clasificado": true
   },
@@ -50,7 +50,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
     },
     "clasificado": true
   },
@@ -61,31 +61,26 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "signal-sanchez",
-      "etiqueta": "Sánchez abrió una cuenta de Signal tras la confesión de Aldama"
+      "etiqueta": "Sánchez abrió una cuenta en Signal tras la confesión de Aldama"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Doce mujeres y diez hombres: estos son los integrantes de la gestora que pilotará el PSOE",
+    "headline": "El PSOE arrebata el último escaño de A Coruña al BNG y va ganando al PP en el recuento de votos en la mayoría de provincias escrutadas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+      "id": "voto-cera",
+      "etiqueta": "Resultados del voto CERA y escaños en disputa tras el 29N"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La excepcional e histórica maniobra para extraer las 7.000 toneladas de gasóleo del Med Emre",
-    "tematica": "Sociedad",
-    "historia": {
-      "id": "med-emre",
-      "etiqueta": "Extracción del gasóleo del buque Med Emre"
-    },
-    "clasificado": true
+    "headline": "[No encontrado]",
+    "clasificado": false
   },
   {
     "media": "El Diario",
@@ -101,11 +96,11 @@
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Un renovado Museu Arqueològic de Tarragona reabre a lo grande tras ocho años: \"Recuperamos una parte de nosotros mismos\"",
-    "tematica": "Cultura y ocio",
+    "headline": "La huelga en los controles de seguridad del aeropuerto de El Prat se prolongará durante el puente por falta de negociación",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "museu-tarragona",
-      "etiqueta": "Reabre el Museu Arqueològic de Tarragona"
+      "id": "huelga-prat",
+      "etiqueta": "Huelga de vigilantes en el aeropuerto de El Prat"
     },
     "clasificado": true
   },
@@ -116,18 +111,18 @@
     "tematica": "Tribunales y sucesos",
     "historia": {
       "id": "fiscalia-pp-koldo",
-      "etiqueta": "La Fiscalía investiga al PP por pagos a Koldo García"
+      "etiqueta": "La Fiscalía investiga pagos del PP y Okdiario a la defensa de Koldo García"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "La doctrina del Supremo considera insuficientes las simples menciones a un aforado para investigarlo",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El PSOE llega a su primer comité federal post-Sánchez entre la continuidad orgánica y la incertidumbre por la sucesión",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "supremo-aforado-doctrina",
-      "etiqueta": "Doctrina del Supremo sobre investigar a aforados"
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
     },
     "clasificado": true
   }

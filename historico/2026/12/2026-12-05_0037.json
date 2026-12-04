@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Los primeros datos del voto CERA confirman el bandazo favorable al PSOE tras el escándalo de la 'ley de nietos'",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "voto-cera",
+      "etiqueta": "Resultados del voto CERA y escaños en disputa tras el 29N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez tras haberlo encumbrado como líder del PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El PSOE mete en la gestora a la dirigente de Melilla que indujo el voto de musulmanes a su hermano",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-melilla",
+      "etiqueta": "Polémica por una dirigente de Melilla incluida en la gestora del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Así será la gestora del PSOE, con Armengol al frente y Torró como coordinadora: estos son sus 22 integrantes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Sánchez abrió su cuenta en Signal al día siguiente de la confesión de Aldama y su \"menuda inventada\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "signal-sanchez",
+      "etiqueta": "Sánchez abrió una cuenta en Signal tras la confesión de Aldama"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El PSOE arrebata el último escaño de A Coruña al BNG y va ganando al PP en el recuento de votos en la mayoría de provincias escrutadas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "voto-cera",
+      "etiqueta": "Resultados del voto CERA y escaños en disputa tras el 29N"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El Supremo rechaza de plano la petición de Vox de imputar a Sánchez y Bolaños por el informe de la UCO",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "supremo-querella-vox",
+      "etiqueta": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "La huelga en los controles de seguridad del aeropuerto de El Prat se prolongará durante el puente por falta de negociación",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "huelga-prat",
+      "etiqueta": "Huelga de vigilantes en el aeropuerto de El Prat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Fiscalía de Madrid abre una investigación contra el PP, Inda y la editora de 'Okdiario' por los pagos de la defensa de Koldo García",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fiscalia-pp-koldo",
+      "etiqueta": "La Fiscalía investiga pagos del PP y Okdiario a la defensa de Koldo García"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El PSOE llega a su primer comité federal post-Sánchez entre la continuidad orgánica y la incertidumbre por la sucesión",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+    },
+    "clasificado": true
+  }
+]
