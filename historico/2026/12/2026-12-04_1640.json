@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El PSOE crea una 'gestora de salvación': de Lastra al 'dos' de Page o Sabrina Moh, señalada por el escándalo de Melilla",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez tras haberlo encumbrado como líder del PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El PSOE designa una gestora oficialista y de consenso para dilatar la guerra civil",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Así será la gestora del PSOE, con Armengol al frente y Torró como coordinadora: estos son sus 22 integrantes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Sánchez abrió su cuenta en Signal al día siguiente de la confesión de Aldama y su \"menuda inventada\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "signal-sanchez",
+      "etiqueta": "Sánchez abrió una cuenta de Signal tras la confesión de Aldama"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Doce mujeres y diez hombres: estos son los integrantes de la gestora que pilotará el PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gestora-psoe",
+      "etiqueta": "El PSOE forma una gestora para pilotar el partido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "La excepcional e histórica maniobra para extraer las 7.000 toneladas de gasóleo del Med Emre",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "med-emre",
+      "etiqueta": "Extracción del gasóleo del buque Med Emre"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El Supremo rechaza de plano la petición de Vox de imputar a Sánchez y Bolaños por el informe de la UCO",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "supremo-querella-vox",
+      "etiqueta": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Un renovado Museu Arqueològic de Tarragona reabre a lo grande tras ocho años: \"Recuperamos una parte de nosotros mismos\"",
+    "tematica": "Cultura y ocio",
+    "historia": {
+      "id": "museu-tarragona",
+      "etiqueta": "Reabre el Museu Arqueològic de Tarragona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Fiscalía de Madrid abre una investigación contra el PP, Inda y la editora de 'Okdiario' por los pagos de la defensa de Koldo García",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fiscalia-pp-koldo",
+      "etiqueta": "La Fiscalía investiga al PP por pagos a Koldo García"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La doctrina del Supremo considera insuficientes las simples menciones a un aforado para investigarlo",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "supremo-aforado-doctrina",
+      "etiqueta": "Doctrina del Supremo sobre investigar a aforados"
+    },
+    "clasificado": true
+  }
+]
