@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El PSOE arrasa con el voto exterior en feudos históricos del PP",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "voto-exterior-cera",
+      "etiqueta": "El voto exterior (CERA) favorece al PSOE en feudos del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "psoe-fecha-relevo",
+      "etiqueta": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Armengol reivindica el legado de Sánchez y llama al PSOE a levantar un «muro de contención» frente al Gobierno de PP y Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Armengol enfría las primarias, blinda el legado de Sánchez y anuncia una oposición de \"pie en pared\" que \"no olvidará\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El PP pide \"información detallada\" y \"neutralidad\" al Gobierno en funciones en su primer contacto para el traspaso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "El PP pide información y neutralidad al Gobierno en funciones para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El PSOE aprueba su gestora y Armengol promete “pie en pared” con PP y Vox: “La gente nos necesita”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "El legado de Sánchez en Catalunya, de la amnistía lograda a la financiación frustrada: ¿qué ha cumplido y qué no?",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "legado-sanchez-catalunya",
+      "etiqueta": "Balance del legado de Sánchez en Catalunya"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Armengol reivindica el legado de Sánchez y anuncia una oposición socialista de \"pie en pared\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Unidad, \"pie en pared\" ante PP y Vox y defensa del legado de Sánchez en la nueva etapa del PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
+  }
+]

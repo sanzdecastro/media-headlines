@@ -5,19 +5,19 @@
     "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+    "headline": "El PSOE arrasa con el voto exterior en feudos históricos del PP",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "voto-exterior-cera",
+      "etiqueta": "El voto exterior (CERA) favorece al PSOE en feudos del PP"
     },
     "clasificado": true
   },
@@ -27,8 +27,8 @@
     "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   },
@@ -38,8 +38,8 @@
     "headline": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-fecha-relevo-sanchez",
-      "etiqueta": "El PSOE se da un plazo para fijar la fecha del relevo de Sánchez"
+      "id": "psoe-fecha-relevo",
+      "etiqueta": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez"
     },
     "clasificado": true
   },
@@ -49,8 +49,8 @@
     "headline": "Armengol reivindica el legado de Sánchez y llama al PSOE a levantar un «muro de contención» frente al Gobierno de PP y Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   },
@@ -60,8 +60,8 @@
     "headline": "Armengol enfría las primarias, blinda el legado de Sánchez y anuncia una oposición de \"pie en pared\" que \"no olvidará\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   },
@@ -71,16 +71,21 @@
     "headline": "El PP pide \"información detallada\" y \"neutralidad\" al Gobierno en funciones en su primer contacto para el traspaso",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-traspaso-poderes",
-      "etiqueta": "El PP pide neutralidad e información al Gobierno en funciones para el traspaso de poderes"
+      "id": "traspaso-poderes",
+      "etiqueta": "El PP pide información y neutralidad al Gobierno en funciones para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "[No encontrado]",
-    "clasificado": false
+    "headline": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+    },
+    "clasificado": true
   },
   {
     "media": "El Diario",
@@ -88,19 +93,19 @@
     "headline": "El PSOE aprueba su gestora y Armengol promete “pie en pared” con PP y Vox: “La gente nos necesita”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "La reforma de los semáforos de la DGT trae de cabeza a los ayuntamientos: atascos, quejas y retrasos en los autobuses",
-    "tematica": "Sociedad",
+    "headline": "El legado de Sánchez en Catalunya, de la amnistía lograda a la financiación frustrada: ¿qué ha cumplido y qué no?",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "semaforos-dgt",
-      "etiqueta": "Reforma de los semáforos de la DGT y problemas en los ayuntamientos"
+      "id": "legado-sanchez-catalunya",
+      "etiqueta": "Balance del legado de Sánchez en Catalunya"
     },
     "clasificado": true
   },
@@ -110,8 +115,8 @@
     "headline": "Armengol reivindica el legado de Sánchez y anuncia una oposición socialista de \"pie en pared\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   },
@@ -121,8 +126,8 @@
     "headline": "Unidad, \"pie en pared\" ante PP y Vox y defensa del legado de Sánchez en la nueva etapa del PSOE",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora-psoe",
-      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
+      "id": "armengol-gestora",
+      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
     },
     "clasificado": true
   }
