@@ -2,77 +2,77 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Los primeros datos del voto CERA confirman el bandazo favorable al PSOE tras el escándalo de la 'ley de nietos'",
+    "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "voto-cera",
-      "etiqueta": "Resultados del voto CERA y escaños en disputa tras el 29N"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez tras haberlo encumbrado como líder del PSOE",
+    "headline": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
+    "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El PSOE mete en la gestora a la dirigente de Melilla que indujo el voto de musulmanes a su hermano",
+    "headline": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-melilla",
-      "etiqueta": "Polémica por una dirigente de Melilla incluida en la gestora del PSOE"
+      "id": "psoe-fecha-relevo-sanchez",
+      "etiqueta": "El PSOE se da un plazo para fijar la fecha del relevo de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Así será la gestora del PSOE, con Armengol al frente y Torró como coordinadora: estos son sus 22 integrantes",
+    "headline": "Armengol reivindica el legado de Sánchez y llama al PSOE a levantar un «muro de contención» frente al Gobierno de PP y Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Sánchez abrió su cuenta en Signal al día siguiente de la confesión de Aldama y su \"menuda inventada\"",
+    "headline": "Armengol enfría las primarias, blinda el legado de Sánchez y anuncia una oposición de \"pie en pared\" que \"no olvidará\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "signal-sanchez",
-      "etiqueta": "Sánchez abrió una cuenta en Signal tras la confesión de Aldama"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "El PSOE arrebata el último escaño de A Coruña al BNG y va ganando al PP en el recuento de votos en la mayoría de provincias escrutadas",
+    "headline": "El PP pide \"información detallada\" y \"neutralidad\" al Gobierno en funciones en su primer contacto para el traspaso",
     "tematica": "Política nacional",
     "historia": {
-      "id": "voto-cera",
-      "etiqueta": "Resultados del voto CERA y escaños en disputa tras el 29N"
+      "id": "pp-traspaso-poderes",
+      "etiqueta": "El PP pide neutralidad e información al Gobierno en funciones para el traspaso de poderes"
     },
     "clasificado": true
   },
@@ -85,44 +85,44 @@
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "El Supremo rechaza de plano la petición de Vox de imputar a Sánchez y Bolaños por el informe de la UCO",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El PSOE aprueba su gestora y Armengol promete “pie en pared” con PP y Vox: “La gente nos necesita”",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "supremo-querella-vox",
-      "etiqueta": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "La huelga en los controles de seguridad del aeropuerto de El Prat se prolongará durante el puente por falta de negociación",
+    "headline": "La reforma de los semáforos de la DGT trae de cabeza a los ayuntamientos: atascos, quejas y retrasos en los autobuses",
     "tematica": "Sociedad",
     "historia": {
-      "id": "huelga-prat",
-      "etiqueta": "Huelga de vigilantes en el aeropuerto de El Prat"
+      "id": "semaforos-dgt",
+      "etiqueta": "Reforma de los semáforos de la DGT y problemas en los ayuntamientos"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "La Fiscalía de Madrid abre una investigación contra el PP, Inda y la editora de 'Okdiario' por los pagos de la defensa de Koldo García",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Armengol reivindica el legado de Sánchez y anuncia una oposición socialista de \"pie en pared\"",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "fiscalia-pp-koldo",
-      "etiqueta": "La Fiscalía investiga pagos del PP y Okdiario a la defensa de Koldo García"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El PSOE llega a su primer comité federal post-Sánchez entre la continuidad orgánica y la incertidumbre por la sucesión",
+    "headline": "Unidad, \"pie en pared\" ante PP y Vox y defensa del legado de Sánchez en la nueva etapa del PSOE",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gestora-psoe",
-      "etiqueta": "El PSOE forma una gestora tras la salida de Sánchez"
+      "id": "armengol-gestora-psoe",
+      "etiqueta": "Armengol asume la presidencia de la gestora del PSOE tras la dimisión de Sánchez"
     },
     "clasificado": true
   }
