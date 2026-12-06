@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Feijóo, tras el frío saludo de Sánchez: \"Convocó las elecciones para parar los sumarios que afectan al Gobierno y al PSOE. Lo veremos estas semanas\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-sanchez-saludo",
+      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "PP y Vox quieren cerrar su acuerdo programático antes del próximo 23 de diciembre",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-gobierno",
+      "etiqueta": "Eisenkot anuncia un Gobierno en Israel para sustituir a Netanyahu"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Sánchez y Feijóo se emplazan a reunirse en los próximos días en pleno traspaso de poderes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-sanchez-saludo",
+      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Feijóo se reunirá con Sánchez y le reclama que no apruebe indultos en su etapa en funciones",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-sanchez-saludo",
+      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: “Espero que sí”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "La carrera por la píldora anticonceptiva masculina se acelera: \"En cinco años podría llegar a las farmacias\"",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "pildora-masculina",
+      "etiqueta": "Avances en la píldora anticonceptiva masculina"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo aboga por una coalición con Vox y un acuerdo programático antes de Navidad",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El proceso para nombrar al fiscal general que propone el PP exige una reforma constitucional",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fiscal-general-reforma",
+      "etiqueta": "Propuesta del PP para nombrar al fiscal general y reforma constitucional"
+    },
+    "clasificado": true
+  }
+]

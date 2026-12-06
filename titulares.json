@@ -5,8 +5,8 @@
     "headline": "Feijóo, tras el frío saludo de Sánchez: \"Convocó las elecciones para parar los sumarios que afectan al Gobierno y al PSOE. Lo veremos estas semanas\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "feijoo-sanchez-saludo",
+      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
     },
     "clasificado": true
   },
@@ -16,19 +16,19 @@
     "headline": "PP y Vox quieren cerrar su acuerdo programático antes del próximo 23 de diciembre",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
-    "tematica": "Política nacional",
+    "headline": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "eisenkot-gobierno",
+      "etiqueta": "Eisenkot anuncia un Gobierno en Israel para sustituir a Netanyahu"
     },
     "clasificado": true
   },
@@ -38,19 +38,19 @@
     "headline": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo prioriza un Gobierno de coalición con Vox y ve \"difícil\" que su investidura sea antes de Reyes",
+    "headline": "Sánchez y Feijóo se emplazan a reunirse en los próximos días en pleno traspaso de poderes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "feijoo-sanchez-saludo",
+      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
     },
     "clasificado": true
   },
@@ -60,8 +60,8 @@
     "headline": "Feijóo se reunirá con Sánchez y le reclama que no apruebe indultos en su etapa en funciones",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-reunion-sanchez",
-      "etiqueta": "Feijóo anuncia reunión con Sánchez y le pide no aprobar indultos en funciones"
+      "id": "feijoo-sanchez-saludo",
+      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
     },
     "clasificado": true
   },
@@ -71,8 +71,8 @@
     "headline": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
     },
     "clasificado": true
   },
@@ -82,8 +82,8 @@
     "headline": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
     },
     "clasificado": true
   },
@@ -93,19 +93,19 @@
     "headline": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: “Espero que sí”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Los testigos citados por la UCO admiten que Leire Díez y Pérez Dolset daban a entender que trabajaban a las órdenes de Sánchez sin llegar a mencionarlo",
-    "tematica": "Tribunales y sucesos",
+    "headline": "La carrera por la píldora anticonceptiva masculina se acelera: \"En cinco años podría llegar a las farmacias\"",
+    "tematica": "Ciencia y tecnología",
     "historia": {
-      "id": "uco-trama-leire",
-      "etiqueta": "Informe de la UCO sobre la trama de Leire Díez y el PSOE"
+      "id": "pildora-masculina",
+      "etiqueta": "Avances en la píldora anticonceptiva masculina"
     },
     "clasificado": true
   },
@@ -115,8 +115,8 @@
     "headline": "Feijóo aboga por una coalición con Vox y un acuerdo programático antes de Navidad",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-coalicion-vox",
-      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
     },
     "clasificado": true
   },
