@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición \"de pie en pared\", porque \"la calle nos espera\"",
+    "headline": "Feijóo, tras el frío saludo de Sánchez: \"Convocó las elecciones para parar los sumarios que afectan al Gobierno y al PSOE. Lo veremos estas semanas\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El PSOE arrasa con el voto exterior en feudos históricos del PP",
+    "headline": "PP y Vox quieren cerrar su acuerdo programático antes del próximo 23 de diciembre",
     "tematica": "Política nacional",
     "historia": {
-      "id": "voto-exterior-cera",
-      "etiqueta": "El voto exterior (CERA) favorece al PSOE en feudos del PP"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+    "headline": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez",
+    "headline": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-fecha-relevo",
-      "etiqueta": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Armengol reivindica el legado de Sánchez y llama al PSOE a levantar un «muro de contención» frente al Gobierno de PP y Vox",
+    "headline": "Feijóo prioriza un Gobierno de coalición con Vox y ve \"difícil\" que su investidura sea antes de Reyes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Armengol enfría las primarias, blinda el legado de Sánchez y anuncia una oposición de \"pie en pared\" que \"no olvidará\"",
+    "headline": "Feijóo se reunirá con Sánchez y le reclama que no apruebe indultos en su etapa en funciones",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-reunion-sanchez",
+      "etiqueta": "Feijóo anuncia reunión con Sánchez y le pide no aprobar indultos en funciones"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "El PP pide \"información detallada\" y \"neutralidad\" al Gobierno en funciones en su primer contacto para el traspaso",
+    "headline": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "El PP pide información y neutralidad al Gobierno en funciones para el traspaso de poderes"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+    "headline": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "El PSOE aprueba su gestora y Armengol promete “pie en pared” con PP y Vox: “La gente nos necesita”",
+    "headline": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: “Espero que sí”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El legado de Sánchez en Catalunya, de la amnistía lograda a la financiación frustrada: ¿qué ha cumplido y qué no?",
-    "tematica": "Política nacional",
+    "headline": "Los testigos citados por la UCO admiten que Leire Díez y Pérez Dolset daban a entender que trabajaban a las órdenes de Sánchez sin llegar a mencionarlo",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "legado-sanchez-catalunya",
-      "etiqueta": "Balance del legado de Sánchez en Catalunya"
+      "id": "uco-trama-leire",
+      "etiqueta": "Informe de la UCO sobre la trama de Leire Díez y el PSOE"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Armengol reivindica el legado de Sánchez y anuncia una oposición socialista de \"pie en pared\"",
+    "headline": "Feijóo aboga por una coalición con Vox y un acuerdo programático antes de Navidad",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Unidad, \"pie en pared\" ante PP y Vox y defensa del legado de Sánchez en la nueva etapa del PSOE",
+    "headline": "El proceso para nombrar al fiscal general que propone el PP exige una reforma constitucional",
     "tematica": "Política nacional",
     "historia": {
-      "id": "armengol-gestora",
-      "etiqueta": "El PSOE aprueba la gestora presidida por Armengol y plantea una oposición de 'pie en pared'"
+      "id": "fiscal-general-reforma",
+      "etiqueta": "Propuesta del PP para nombrar al fiscal general y reforma constitucional"
     },
     "clasificado": true
   }

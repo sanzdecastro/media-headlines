@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Feijóo, tras el frío saludo de Sánchez: \"Convocó las elecciones para parar los sumarios que afectan al Gobierno y al PSOE. Lo veremos estas semanas\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "PP y Vox quieren cerrar su acuerdo programático antes del próximo 23 de diciembre",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo prioriza un Gobierno de coalición con Vox y ve \"difícil\" que su investidura sea antes de Reyes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Feijóo se reunirá con Sánchez y le reclama que no apruebe indultos en su etapa en funciones",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-reunion-sanchez",
+      "etiqueta": "Feijóo anuncia reunión con Sánchez y le pide no aprobar indultos en funciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: “Espero que sí”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Los testigos citados por la UCO admiten que Leire Díez y Pérez Dolset daban a entender que trabajaban a las órdenes de Sánchez sin llegar a mencionarlo",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "uco-trama-leire",
+      "etiqueta": "Informe de la UCO sobre la trama de Leire Díez y el PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo aboga por una coalición con Vox y un acuerdo programático antes de Navidad",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-coalicion-vox",
+      "etiqueta": "Feijóo apuesta por un Gobierno de coalición con Vox en el Día de la Constitución"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El proceso para nombrar al fiscal general que propone el PP exige una reforma constitucional",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fiscal-general-reforma",
+      "etiqueta": "Propuesta del PP para nombrar al fiscal general y reforma constitucional"
+    },
+    "clasificado": true
+  }
+]
