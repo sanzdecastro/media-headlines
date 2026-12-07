@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Feijóo, tras el frío saludo de Sánchez: \"Convocó las elecciones para parar los sumarios que afectan al Gobierno y al PSOE. Lo veremos estas semanas\"",
+    "headline": "PP y Vox crearán una comisión para investigar las 'trampas' del sistema electoral e impugnarán el resultado de Melilla",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-sanchez-saludo",
-      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
+      "id": "pp-vox-melilla",
+      "etiqueta": "PP y Vox impugnan el resultado de Melilla y crean una comisión de investigación"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "PP y Vox quieren cerrar su acuerdo programático antes del próximo 23 de diciembre",
+    "headline": "Las 93 exigencias de Feijóo a Sánchez: no tocar el Estado, no indultar y radiografía total de las cuentas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+      "id": "pp-93-exigencias",
+      "etiqueta": "El PP presenta 93 exigencias al Gobierno para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-    "tematica": "Internacional",
+    "headline": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "eisenkot-gobierno",
-      "etiqueta": "Eisenkot anuncia un Gobierno en Israel para sustituir a Netanyahu"
+      "id": "pp-93-exigencias",
+      "etiqueta": "El PP presenta 93 exigencias al Gobierno para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
+    "headline": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+      "id": "marlaska-supremo",
+      "etiqueta": "Marlaska no recoge su acta y se incorpora al Tribunal Supremo"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Sánchez y Feijóo se emplazan a reunirse en los próximos días en pleno traspaso de poderes",
+    "headline": "El PP hace públicas sus 93 exigencias para el traspaso de poderes tras ser filtradas por el Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-sanchez-saludo",
-      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
+      "id": "pp-93-exigencias",
+      "etiqueta": "El PP presenta 93 exigencias al Gobierno para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Feijóo se reunirá con Sánchez y le reclama que no apruebe indultos en su etapa en funciones",
+    "headline": "PP y Vox impugnarán el resultado en Melilla y abrirán una comisión de investigación sobre el proceso electoral",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-sanchez-saludo",
-      "etiqueta": "Saludo entre Feijóo y Sánchez en el Día de la Constitución"
+      "id": "pp-vox-melilla",
+      "etiqueta": "PP y Vox impugnan el resultado de Melilla y crean una comisión de investigación"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
+    "headline": "El Gobierno en funciones responde al PP que no aceptará \"peticiones ilegales o insidiosas\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+      "id": "gobierno-responde-pp",
+      "etiqueta": "El Gobierno en funciones responde al PP que no aceptará peticiones ilegales en el traspaso"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
-    "tematica": "Política nacional",
+    "headline": "Trump dice que retirará tropas de Europa, la OTAN, Ucrania y Asia si hay cierre de Gobierno",
+    "tematica": "Internacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+      "id": "trump-retirada-tropas",
+      "etiqueta": "Trump amenaza con retirar tropas de Europa si hay cierre del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: “Espero que sí”",
+    "headline": "El Gobierno en funciones responde al PP que no aceptará exigencias “ilegales o insidiosas” para el traspaso de poderes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+      "id": "gobierno-responde-pp",
+      "etiqueta": "El Gobierno en funciones responde al PP que no aceptará peticiones ilegales en el traspaso"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "La carrera por la píldora anticonceptiva masculina se acelera: \"En cinco años podría llegar a las farmacias\"",
-    "tematica": "Ciencia y tecnología",
+    "headline": "PP y Vox tienen dos semanas para un primer pacto y evitar que la izquierda retenga el control de la Mesa del Congreso",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "pildora-masculina",
-      "etiqueta": "Avances en la píldora anticonceptiva masculina"
+      "id": "pp-vox-pacto-mesa",
+      "etiqueta": "PP y Vox negocian un primer pacto y el control de la Mesa del Congreso"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Feijóo aboga por una coalición con Vox y un acuerdo programático antes de Navidad",
+    "headline": "Aznar indultó en funciones a un juez prevaricador pero Feijóo exige ahora a Sánchez que no apruebe medidas de gracia",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Feijóo busca una coalición y un acuerdo programático con Vox"
+      "id": "indultos-pp-feijoo",
+      "etiqueta": "Feijóo pide a Sánchez que no conceda indultos en funciones"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El proceso para nombrar al fiscal general que propone el PP exige una reforma constitucional",
-    "tematica": "Política nacional",
+    "headline": "Netanyahu está cerca de perder el poder, pero ¿puede terminar condenado?",
+    "tematica": "Internacional",
     "historia": {
-      "id": "fiscal-general-reforma",
-      "etiqueta": "Propuesta del PP para nombrar al fiscal general y reforma constitucional"
+      "id": "netanyahu-poder",
+      "etiqueta": "Netanyahu cerca de perder el poder en Israel"
     },
     "clasificado": true
   }
