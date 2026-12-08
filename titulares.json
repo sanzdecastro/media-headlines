@@ -2,33 +2,33 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Guerra en tres frentes en el agrio traspaso de Sánchez a Feijóo: indulto al fiscal, revisión electoral y cuentas públicas",
-    "tematica": "Política nacional",
+    "headline": "La extrema derecha gobernará en Alemania por primera vez desde 1945: AfD presidirá en Sajonia-Anhalt",
+    "tematica": "Internacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Feijóo exige a Sánchez los 100 mayores agraciados con los Fondos UE",
-    "tematica": "Política nacional",
+    "headline": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-fondos-ue",
-      "etiqueta": "Feijóo pide a Sánchez los mayores beneficiarios de fondos europeos"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
-    "tematica": "Política nacional",
+    "headline": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+    "tematica": "Internacional",
     "historia": {
-      "id": "vox-coalicion-pez-grande",
-      "etiqueta": "Riesgos para Vox en gobiernos de coalición"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
     },
     "clasificado": true
   },
@@ -38,85 +38,85 @@
     "headline": "Tres furgonetas llevaron votantes desde la frontera a cada colegio electoral melillense",
     "tematica": "Política nacional",
     "historia": {
-      "id": "voto-melilla",
-      "etiqueta": "Investigación del voto en Melilla"
+      "id": "votantes-melilla",
+      "etiqueta": "Votantes llevados desde la frontera a los colegios electorales de Melilla"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Se tuerce el traspaso ante el posible indulto al fiscal general",
+    "headline": "Pedro Sánchez, ante su «durísimo» adiós al poder tras 8 años en Moncloa",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+      "id": "adios-sanchez-moncloa",
+      "etiqueta": "Despedida de Pedro Sánchez de Moncloa"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "El futuro Gobierno heredará pleitos milmillonarios de bancos, energéticas y aerolíneas",
+    "headline": "Mensajes de Interior demuestran la parálisis que facilitó la avalancha migratoria en Ceuta: \"Siguen explorando\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pleitos-futuro-gobierno",
-      "etiqueta": "Pleitos millonarios que heredará el nuevo Gobierno"
+      "id": "ceuta-avalancha-migratoria",
+      "etiqueta": "Mensajes de Interior sobre la avalancha migratoria en Ceuta"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "PP y PSOE chocan por el traspaso de poderes al intentar Feijóo evitar el indulto a García Ortiz",
+    "headline": "Feijóo busca perfiles técnicos y con experiencia de gestión para su Ejecutivo, a los que no pedirá el carnet de afiliado del PP",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+      "id": "feijoo-gobierno-perfiles",
+      "etiqueta": "Feijóo busca perfiles técnicos para su Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Cayucos sobre las olas de TikTok: “Los vídeos de las redes me animan a ir a Canarias”",
-    "tematica": "Sociedad",
+    "headline": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
+    "tematica": "Internacional",
     "historia": {
-      "id": "cayucos-tiktok",
-      "etiqueta": "Migrantes y cayucos hacia Canarias influidos por TikTok"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Los ataques de Vox a la patronal por la contratación de inmigrantes, primer escollo para un entendimiento con el PP",
-    "tematica": "Política nacional",
+    "headline": "La ultraderecha alemana consigue su primer gobierno regional desde la Segunda Guerra Mundial",
+    "tematica": "Internacional",
     "historia": {
-      "id": "vox-patronal-inmigrantes",
-      "etiqueta": "Vox y patronal por la contratación de inmigrantes"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El choque entre PP y Moncloa complica el \"ejemplar\" traspaso de poderes en el Gobierno tras el 29N",
+    "headline": "Feijóo hereda un mapa de traspasos autonómicos pendientes con Rodalies y las pensiones vascas en el aire",
     "tematica": "Política nacional",
     "historia": {
       "id": "traspaso-poderes",
-      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+      "etiqueta": "Traspaso de poderes de Sánchez a Feijóo y asuntos pendientes"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Feijóo pide al Gobierno información reservada por ley y exige actuaciones que el PP no cumplió en anteriores traspasos de poderes",
-    "tematica": "Política nacional",
+    "headline": "La ultraderecha llega al poder en un Gobierno regional alemán por primera vez desde el nazismo",
+    "tematica": "Internacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
     },
     "clasificado": true
   },
@@ -126,8 +126,8 @@
     "headline": "La victoria del PP y Vox empuja a la UE todavía más a la derecha y condiciona las políticas del continente",
     "tematica": "Internacional",
     "historia": {
-      "id": "ue-giro-derecha",
-      "etiqueta": "La victoria de PP y Vox y el giro a la derecha en la UE"
+      "id": "victoria-pp-vox-ue",
+      "etiqueta": "Efecto de la victoria del PP y Vox en la UE"
     },
     "clasificado": true
   }
