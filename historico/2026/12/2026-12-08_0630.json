@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Guerra en tres frentes en el agrio traspaso de Sánchez a Feijóo: indulto al fiscal, revisión electoral y cuentas públicas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Feijóo exige a Sánchez los 100 mayores agraciados con los Fondos UE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-fondos-ue",
+      "etiqueta": "Feijóo pide a Sánchez los mayores beneficiarios de fondos europeos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-coalicion-pez-grande",
+      "etiqueta": "Riesgos para Vox en gobiernos de coalición"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Tres furgonetas llevaron votantes desde la frontera a cada colegio electoral melillense",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "voto-melilla",
+      "etiqueta": "Investigación del voto en Melilla"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Se tuerce el traspaso ante el posible indulto al fiscal general",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El futuro Gobierno heredará pleitos milmillonarios de bancos, energéticas y aerolíneas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pleitos-futuro-gobierno",
+      "etiqueta": "Pleitos millonarios que heredará el nuevo Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "PP y PSOE chocan por el traspaso de poderes al intentar Feijóo evitar el indulto a García Ortiz",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Cayucos sobre las olas de TikTok: “Los vídeos de las redes me animan a ir a Canarias”",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "cayucos-tiktok",
+      "etiqueta": "Migrantes y cayucos hacia Canarias influidos por TikTok"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Los ataques de Vox a la patronal por la contratación de inmigrantes, primer escollo para un entendimiento con el PP",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-patronal-inmigrantes",
+      "etiqueta": "Vox y patronal por la contratación de inmigrantes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "El choque entre PP y Moncloa complica el \"ejemplar\" traspaso de poderes en el Gobierno tras el 29N",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo pide al Gobierno información reservada por ley y exige actuaciones que el PP no cumplió en anteriores traspasos de poderes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Choque entre PP y Gobierno por el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La victoria del PP y Vox empuja a la UE todavía más a la derecha y condiciona las políticas del continente",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ue-giro-derecha",
+      "etiqueta": "La victoria de PP y Vox y el giro a la derecha en la UE"
+    },
+    "clasificado": true
+  }
+]
