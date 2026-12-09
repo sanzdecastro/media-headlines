@@ -6,18 +6,18 @@
     "tematica": "Internacional",
     "historia": {
       "id": "afd-sajonia-anhalt",
-      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
+      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
-    "tematica": "Internacional",
+    "headline": "El 92% de los votantes de Vox pide entrar en el Gobierno del PP",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "afd-sajonia-anhalt",
-      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
+      "id": "vox-entrar-gobierno",
+      "etiqueta": "Encuesta sobre votantes de Vox y entrada en el Gobierno del PP"
     },
     "clasificado": true
   },
@@ -28,18 +28,18 @@
     "tematica": "Internacional",
     "historia": {
       "id": "afd-sajonia-anhalt",
-      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
+      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Tres furgonetas llevaron votantes desde la frontera a cada colegio electoral melillense",
+    "headline": "Peramato deja la Fiscalía blindada con afines al condenado Álvaro García Ortiz",
     "tematica": "Política nacional",
     "historia": {
-      "id": "votantes-melilla",
-      "etiqueta": "Votantes llevados desde la frontera a los colegios electorales de Melilla"
+      "id": "peramato-fiscalia",
+      "etiqueta": "Peramato y la cúpula de la Fiscalía"
     },
     "clasificado": true
   },
@@ -49,8 +49,8 @@
     "headline": "Pedro Sánchez, ante su «durísimo» adiós al poder tras 8 años en Moncloa",
     "tematica": "Política nacional",
     "historia": {
-      "id": "adios-sanchez-moncloa",
-      "etiqueta": "Despedida de Pedro Sánchez de Moncloa"
+      "id": "adios-sanchez",
+      "etiqueta": "Despedida de Pedro Sánchez del poder"
     },
     "clasificado": true
   },
@@ -60,7 +60,7 @@
     "headline": "Mensajes de Interior demuestran la parálisis que facilitó la avalancha migratoria en Ceuta: \"Siguen explorando\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "ceuta-avalancha-migratoria",
+      "id": "ceuta-interior",
       "etiqueta": "Mensajes de Interior sobre la avalancha migratoria en Ceuta"
     },
     "clasificado": true
@@ -71,7 +71,7 @@
     "headline": "Feijóo busca perfiles técnicos y con experiencia de gestión para su Ejecutivo, a los que no pedirá el carnet de afiliado del PP",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-gobierno-perfiles",
+      "id": "feijoo-perfiles-tecnicos",
       "etiqueta": "Feijóo busca perfiles técnicos para su Gobierno"
     },
     "clasificado": true
@@ -83,7 +83,7 @@
     "tematica": "Internacional",
     "historia": {
       "id": "afd-sajonia-anhalt",
-      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
+      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
     },
     "clasificado": true
   },
@@ -94,18 +94,18 @@
     "tematica": "Internacional",
     "historia": {
       "id": "afd-sajonia-anhalt",
-      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
+      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Feijóo hereda un mapa de traspasos autonómicos pendientes con Rodalies y las pensiones vascas en el aire",
-    "tematica": "Política nacional",
+    "headline": "El Barça madura en Europa y tumba al Manchester City de Haaland",
+    "tematica": "Deportes",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Traspaso de poderes de Sánchez a Feijóo y asuntos pendientes"
+      "id": "barca-city",
+      "etiqueta": "El Barça vence al Manchester City en Champions"
     },
     "clasificado": true
   },
@@ -116,7 +116,7 @@
     "tematica": "Internacional",
     "historia": {
       "id": "afd-sajonia-anhalt",
-      "etiqueta": "La AfD logra el gobierno regional de Sajonia-Anhalt en Alemania"
+      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
     },
     "clasificado": true
   },
@@ -126,8 +126,8 @@
     "headline": "La victoria del PP y Vox empuja a la UE todavía más a la derecha y condiciona las políticas del continente",
     "tematica": "Internacional",
     "historia": {
-      "id": "victoria-pp-vox-ue",
-      "etiqueta": "Efecto de la victoria del PP y Vox en la UE"
+      "id": "pp-vox-empuja-ue-derecha",
+      "etiqueta": "Efecto de la victoria de PP y Vox en la política europea"
     },
     "clasificado": true
   }
