@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Vox recurre el voto CERA por su alza \"desproporcionada a favor del PSOE\" y bloquea el inicio de entrega de actas a los diputados",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "La fundación de Vox apuesta por una \"coalición\" para gobernar: pide \"ambición\" y no \"anteponer el egoísmo de partido\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "\"Operación PSOE\": la cloaca elaboró un documento para implicar al PP en una \"organización criminal\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "cloacas-psoe-documento",
+      "etiqueta": "Documento de las cloacas del PSOE para implicar al PP en una organización criminal"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Disenso señala el camino de Abascal en la negociación con el PP: gobierno de coalición y eje con Meloni y Le Pen",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Vox recurre los resultados del CERA por el \"desproporcionado e injustificado\" aumento del PSOE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El Congreso volverá a recibir credenciales de los diputados tras el bloqueo por los recursos de Vox al voto exterior",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Santi Almarcha, el catalán detenido por el ICE en EEUU: \"Había gente que llevaba dos años en el centro de detención\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "almarcha-ice",
+      "etiqueta": "Catalán detenido por el ICE en EEUU"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "El Congreso suspende la entrega de credenciales de diputados tras los recursos de Vox contra el voto exterior",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Así pasó la socialdemocracia europea de dominar el continente a perder todos sus bastiones",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "socialdemocracia-europea",
+      "etiqueta": "Declive de la socialdemocracia europea"
+    },
+    "clasificado": true
+  }
+]

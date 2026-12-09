@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "La extrema derecha gobernará en Alemania por primera vez desde 1945: AfD presidirá en Sajonia-Anhalt",
-    "tematica": "Internacional",
+    "headline": "Vox recurre el voto CERA por su alza \"desproporcionada a favor del PSOE\" y bloquea el inicio de entrega de actas a los diputados",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "afd-sajonia-anhalt",
-      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El 92% de los votantes de Vox pide entrar en el Gobierno del PP",
+    "headline": "La fundación de Vox apuesta por una \"coalición\" para gobernar: pide \"ambición\" y no \"anteponer el egoísmo de partido\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-entrar-gobierno",
-      "etiqueta": "Encuesta sobre votantes de Vox y entrada en el Gobierno del PP"
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
-    "tematica": "Internacional",
+    "headline": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "afd-sajonia-anhalt",
-      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Peramato deja la Fiscalía blindada con afines al condenado Álvaro García Ortiz",
+    "headline": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
     "tematica": "Política nacional",
     "historia": {
-      "id": "peramato-fiscalia",
-      "etiqueta": "Peramato y la cúpula de la Fiscalía"
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Pedro Sánchez, ante su «durísimo» adiós al poder tras 8 años en Moncloa",
-    "tematica": "Política nacional",
+    "headline": "\"Operación PSOE\": la cloaca elaboró un documento para implicar al PP en una \"organización criminal\"",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "adios-sanchez",
-      "etiqueta": "Despedida de Pedro Sánchez del poder"
+      "id": "cloacas-psoe-documento",
+      "etiqueta": "Documento de las cloacas del PSOE para implicar al PP en una organización criminal"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Mensajes de Interior demuestran la parálisis que facilitó la avalancha migratoria en Ceuta: \"Siguen explorando\"",
+    "headline": "Disenso señala el camino de Abascal en la negociación con el PP: gobierno de coalición y eje con Meloni y Le Pen",
     "tematica": "Política nacional",
     "historia": {
-      "id": "ceuta-interior",
-      "etiqueta": "Mensajes de Interior sobre la avalancha migratoria en Ceuta"
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Feijóo busca perfiles técnicos y con experiencia de gestión para su Ejecutivo, a los que no pedirá el carnet de afiliado del PP",
+    "headline": "Vox recurre los resultados del CERA por el \"desproporcionado e injustificado\" aumento del PSOE",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-perfiles-tecnicos",
-      "etiqueta": "Feijóo busca perfiles técnicos para su Gobierno"
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
-    "tematica": "Internacional",
+    "headline": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "afd-sajonia-anhalt",
-      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
+      "id": "fundacion-vox-coalicion",
+      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "La ultraderecha alemana consigue su primer gobierno regional desde la Segunda Guerra Mundial",
-    "tematica": "Internacional",
+    "headline": "El Congreso volverá a recibir credenciales de los diputados tras el bloqueo por los recursos de Vox al voto exterior",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "afd-sajonia-anhalt",
-      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El Barça madura en Europa y tumba al Manchester City de Haaland",
-    "tematica": "Deportes",
+    "headline": "Santi Almarcha, el catalán detenido por el ICE en EEUU: \"Había gente que llevaba dos años en el centro de detención\"",
+    "tematica": "Internacional",
     "historia": {
-      "id": "barca-city",
-      "etiqueta": "El Barça vence al Manchester City en Champions"
+      "id": "almarcha-ice",
+      "etiqueta": "Catalán detenido por el ICE en EEUU"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "La ultraderecha llega al poder en un Gobierno regional alemán por primera vez desde el nazismo",
-    "tematica": "Internacional",
+    "headline": "El Congreso suspende la entrega de credenciales de diputados tras los recursos de Vox contra el voto exterior",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "afd-sajonia-anhalt",
-      "etiqueta": "La ultraderecha de AfD logra gobernar un estado regional en Alemania"
+      "id": "vox-recurso-cera",
+      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "La victoria del PP y Vox empuja a la UE todavía más a la derecha y condiciona las políticas del continente",
-    "tematica": "Internacional",
+    "headline": "Así pasó la socialdemocracia europea de dominar el continente a perder todos sus bastiones",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-empuja-ue-derecha",
-      "etiqueta": "Efecto de la victoria de PP y Vox en la política europea"
+      "id": "socialdemocracia-europea",
+      "etiqueta": "Declive de la socialdemocracia europea"
     },
     "clasificado": true
   }
