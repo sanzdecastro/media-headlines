@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "PP y Vox confirman las primeras reuniones de sus equipos: \"Las conversaciones van en la línea correcta\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-negociacion",
+      "etiqueta": "Primeras reuniones de negociación entre PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
+    "tematica": "Cultura y ocio",
+    "historia": {
+      "id": "rae-directora",
+      "etiqueta": "Inés Fernández-Ordóñez, primera directora de la RAE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Pedraz cita a Cerdán, a Leire y a Dolset en enero y cierra filas con la UCO por el \"informe Sánchez\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "pedraz-cita-cerdan",
+      "etiqueta": "El juez Pedraz cita a Cerdán, Leire Díez y Dolset"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Israel acaba con la era Netanyahu y Eisenkot es elegido primer ministro",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Eisenkot liquida la era Netanyahu y es nombrado primer ministro israelí tras un tenso pleno",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Eisenkot desaloja a Netanyahu del poder tras tres años de genocidio",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Cambio histórico en Israel: Eisenkot desbanca a Netanyahu y se convierte en primer ministro",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Eisenkot desbanca a Netanyahu como primer ministro de Israel",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "eisenkot-primer-ministro",
+      "etiqueta": "Eisenkot sustituye a Netanyahu como primer ministro de Israel"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Cada centro de educación concertada cuesta a la Comunidad de Madrid un 30% más que uno público",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "concertada-madrid",
+      "etiqueta": "Coste de la educación concertada en la Comunidad de Madrid"
+    },
+    "clasificado": true
+  }
+]
