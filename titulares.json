@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Vox recurre el voto CERA por su alza \"desproporcionada a favor del PSOE\" y bloquea el inicio de entrega de actas a los diputados",
+    "headline": "El PP presentará ante la Justicia testimonios de musulmanes que dicen haber vendido su voto al PSOE en Melilla por 75€",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-recurso-cera",
-      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+      "id": "voto-exterior-vox",
+      "etiqueta": "Ofensiva de Vox y fraude electoral por el voto exterior"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "La fundación de Vox apuesta por una \"coalición\" para gobernar: pide \"ambición\" y no \"anteponer el egoísmo de partido\"",
+    "headline": "El PP compartirá con Vox la información de Moncloa sobre el traspaso de poderes: \"Hay confianza\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "fundacion-vox-coalicion",
-      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+      "id": "traspaso-poderes",
+      "etiqueta": "Reunión Sánchez-Feijóo para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+    "headline": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
     "tematica": "Política nacional",
     "historia": {
-      "id": "fundacion-vox-coalicion",
-      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+      "id": "voto-exterior-vox",
+      "etiqueta": "Ofensiva de Vox y fraude electoral por el voto exterior"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
+    "headline": "Vox apunta al Ministerio de Exteriores en plena negociación con el PP",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-recurso-cera",
-      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+      "id": "vox-exteriores-negociacion",
+      "etiqueta": "Vox apunta al Ministerio de Exteriores en la negociación con el PP"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "\"Operación PSOE\": la cloaca elaboró un documento para implicar al PP en una \"organización criminal\"",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Cerdán retocó un escrito de Leire en el que desveló el recorrido de una denuncia en la Fiscalía: \"No hay respuesta\"",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "cloacas-psoe-documento",
-      "etiqueta": "Documento de las cloacas del PSOE para implicar al PP en una organización criminal"
+      "id": "cloacas-psoe",
+      "etiqueta": "Investigación de las cloacas del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Disenso señala el camino de Abascal en la negociación con el PP: gobierno de coalición y eje con Meloni y Le Pen",
+    "headline": "Bono camufló las comisiones por plantas solares con facturas por 'escanear documentos': 9.000€ en 60 días",
     "tematica": "Política nacional",
     "historia": {
-      "id": "fundacion-vox-coalicion",
-      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+      "id": "bono-comisiones-renovables",
+      "etiqueta": "Pagos a Bono por gestiones de energías renovables"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Vox recurre los resultados del CERA por el \"desproporcionado e injustificado\" aumento del PSOE",
+    "headline": "El \"veremos\" de Moncloa sobre el indulto a García Ortiz tensa la reunión entre Sánchez y Feijóo para el traspaso de poderes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-recurso-cera",
-      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+      "id": "traspaso-poderes",
+      "etiqueta": "Reunión Sánchez-Feijóo para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
-    "tematica": "Política nacional",
+    "headline": "La ultraderecha en Sajonia-Anhalt quiere empezar a gobernar contra la “migración descontrolada”",
+    "tematica": "Internacional",
     "historia": {
-      "id": "fundacion-vox-coalicion",
-      "etiqueta": "La fundación Disenso apuesta por un gobierno de coalición de Vox con el PP"
+      "id": "afd-sajonia-anhalt",
+      "etiqueta": "AfD llega al poder en Sajonia-Anhalt"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "El Congreso volverá a recibir credenciales de los diputados tras el bloqueo por los recursos de Vox al voto exterior",
+    "headline": "Vox deja el Congreso en vilo con su ofensiva contra el voto exterior",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-recurso-cera",
-      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+      "id": "voto-exterior-vox",
+      "etiqueta": "Ofensiva de Vox y fraude electoral por el voto exterior"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Santi Almarcha, el catalán detenido por el ICE en EEUU: \"Había gente que llevaba dos años en el centro de detención\"",
-    "tematica": "Internacional",
+    "headline": "Sánchez no dará información reservada a Feijóo en su reunión en Moncloa: “El traspaso tiene que tener su orden”",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "almarcha-ice",
-      "etiqueta": "Catalán detenido por el ICE en EEUU"
+      "id": "traspaso-poderes",
+      "etiqueta": "Reunión Sánchez-Feijóo para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "El Congreso suspende la entrega de credenciales de diputados tras los recursos de Vox contra el voto exterior",
+    "headline": "Los cuatro datos que desmontan el bulo de Vox sobre el voto exterior",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-recurso-cera",
-      "etiqueta": "Vox recurre el voto CERA y se bloquea la entrega de actas a los diputados"
+      "id": "voto-exterior-vox",
+      "etiqueta": "Ofensiva de Vox y fraude electoral por el voto exterior"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Así pasó la socialdemocracia europea de dominar el continente a perder todos sus bastiones",
+    "headline": "El PP dibuja su estrategia para mantener vivo el 'antisanchismo' tras la salida de Sánchez",
     "tematica": "Política nacional",
     "historia": {
-      "id": "socialdemocracia-europea",
-      "etiqueta": "Declive de la socialdemocracia europea"
+      "id": "pp-antisanchismo",
+      "etiqueta": "Estrategia del PP tras la salida de Sánchez"
     },
     "clasificado": true
   }
