@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "La negativa de Sánchez a representar la postura de Feijóo en la UE bloquea el presupuesto europeo e indigna a los socios",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "consejo-europeo-traspaso",
+      "etiqueta": "Choque Sánchez-Feijóo por el Consejo Europeo y el presupuesto de la UE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-concordia",
+      "etiqueta": "PP y Vox y la ley de apertura de fosas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-negociacion",
+      "etiqueta": "Negociación entre PP y Vox para formar gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Informes de Inteligencia barajan la hipótesis de la «injerencia de Marruecos» en el voto de Melilla",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "melilla-marruecos",
+      "etiqueta": "Hipótesis de injerencia de Marruecos en el voto de Melilla"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Diego Rubio, señalado por querer ajustar cuentas con el PP durante el traspaso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "diego-rubio-traspaso",
+      "etiqueta": "Diego Rubio y el traspaso de poderes al PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El juez decidirá sobre la imputación de Pedro Sánchez en pleno relevo en Moncloa y pendiente de su nuevo aforamiento",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "imputacion-sanchez",
+      "etiqueta": "Decisión judicial sobre la imputación de Pedro Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La 'estampida' de ministros que no harán oposición: no fueron en listas, no recogerán el acta... o se fueron incluso antes del Ejecutivo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "ministros-oposicion",
+      "etiqueta": "Ministros que no harán oposición tras las elecciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Los letrados de la Junta Electoral Central proponen rechazar el recurso de Vox y PP para repetir las elecciones en Melilla",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "junta-electoral-melilla",
+      "etiqueta": "Recursos de Vox y PP ante la Junta Electoral sobre Melilla y el voto exterior"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Los jueces de Madrid y Barcelona discrepan sobre qué desahucios pueden paralizarse hasta 2030 con el 'decreto Maricarmen'",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "decreto-desahucios",
+      "etiqueta": "Decreto de vivienda y desahucios paralizados"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "El PP ya empieza a poner como excusa la herencia recibida y aún no ha llegado a la Moncloa",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "herencia-pp",
+      "etiqueta": "El PP invoca la herencia recibida antes de llegar al gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La batalla de PP y Vox por repetir las elecciones en Melilla esconde la pugna por el control del Constitucional",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "junta-electoral-melilla",
+      "etiqueta": "Recursos de Vox y PP ante la Junta Electoral sobre Melilla y el voto exterior"
+    },
+    "clasificado": true
+  }
+]
