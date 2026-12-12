@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Feijóo exige a Sánchez que se oponga a levantar las sanciones de la UE a Delcy \"por muy estrecha que sea su relación\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-delcy",
+      "etiqueta": "Petición del Gobierno de aplazar en la UE la votación sobre las sanciones a Delcy Rodríguez y reacción del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Moncloa pide a la UE aplazar también la votación sobre Delcy tras exigir Feijóo mantener las sanciones contra ella",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-delcy",
+      "etiqueta": "Petición del Gobierno de aplazar en la UE la votación sobre las sanciones a Delcy Rodríguez y reacción del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-delcy",
+      "etiqueta": "Petición del Gobierno de aplazar en la UE la votación sobre las sanciones a Delcy Rodríguez y reacción del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-delcy",
+      "etiqueta": "Petición del Gobierno de aplazar en la UE la votación sobre las sanciones a Delcy Rodríguez y reacción del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "La Policía identifica a otros seis mandos policiales y altos cargos marroquíes durante el asalto a Ceuta",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "ceuta-mandos-marroquies",
+      "etiqueta": "La Policía identifica a mandos y cargos marroquíes en la entrada masiva en Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El Gobierno en funciones pide a la UE aplazar la votación sobre sanciones a Venezuela hasta que Feijóo sea investido",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-delcy",
+      "etiqueta": "Petición del Gobierno de aplazar en la UE la votación sobre las sanciones a Delcy Rodríguez y reacción del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El PP critica a Sánchez por pedir aplazar el Consejo Europeo sin hablar con Feijóo: \"Desleal hasta el último minuto\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-delcy",
+      "etiqueta": "Petición del Gobierno de aplazar en la UE la votación sobre las sanciones a Delcy Rodríguez y reacción del PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fundacion-franco",
+      "etiqueta": "La Audiencia Nacional suspende la extinción de la Fundación Franco"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Puigdemont regresa a Catalunya dispuesto a \"reactualizar\" el 'procés', pero sin definir aún su papel",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Audiencia Nacional da la razón a la Fundación Francisco Franco y suspende la orden de Cultura para su extinción",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fundacion-franco",
+      "etiqueta": "La Audiencia Nacional suspende la extinción de la Fundación Franco"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La batalla de PP y Vox por repetir las elecciones en Melilla esconde la pugna por el control del Constitucional",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "melilla-jec",
+      "etiqueta": "La Junta Electoral rechaza los recursos de PP y Vox sobre las elecciones en Melilla"
+    },
+    "clasificado": true
+  }
+]
