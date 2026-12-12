@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Ignacio de Torres, 24 años juez y exdirigente de la Asociación Francisco de Vitoria, presidirá el juicio a Begoña Gómez",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "juez-begona-gomez",
+      "etiqueta": "Juez que presidirá el juicio a Begoña Gómez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanciones-venezuela",
+      "etiqueta": "Sanciones de la UE a dirigentes venezolanos y disputa entre Gobierno y PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Última hora del regreso de Carles Puigdemont a España y de la actualidad política, en directo | El vuelo del expresidente ha salido ya de Bruselas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo a su núcleo duro: «Quiero tener el Gobierno en marcha el 15 de enero»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gobierno-feijoo",
+      "etiqueta": "Preparativos del futuro Gobierno de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Moncloa contacta con el Consejo de Estado para la incorporación de Sánchez y que siga siendo aforado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanchez-aforado",
+      "etiqueta": "Consulta al Consejo de Estado sobre el aforamiento de Sánchez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Puigdemont vuela ya desde Bruselas para llegar a España nueve años después de su fuga",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-politica-exterior",
+      "etiqueta": "Negociación PP-Vox sobre política exterior"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Así era la Catalunya que dejó Puigdemont y esta es la que se encontrará",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Una proeza de la sanidad pública que no entiende de milagros: la historia detrás del trasplante de Julieta",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "trasplante-julieta",
+      "etiqueta": "Trasplante de Julieta en la sanidad pública"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fundacion-franco",
+      "etiqueta": "Suspensión de la extinción de la Fundación Francisco Franco"
+    },
+    "clasificado": true
+  }
+]
