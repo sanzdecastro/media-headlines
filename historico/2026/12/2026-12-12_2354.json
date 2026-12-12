@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Puigdemont defiende en el Parlament el referéndum y la declaración de independencia como 'democráticos y legítimos'",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Puigdemont reivindica su \"victoria\" tras regresar a España, defiende el 1-O como \"legal\" y promete \"retomar el combate por la independencia\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Un Puigdemont combativo y retador regresa con la idea de retomar el proyecto secesionista",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Puigdemont se envalentona ante los suyos y desafía a España: \"No renunciaremos nunca a la independencia\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Carles Puigdemont cierra el ciclo político del 'procés' prometiendo \"continuar el combate\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Puigdemont regresa tras nueve años de fuga y ser amnistiado y pide reactivar la \"fórmula\" y la unidad del independentismo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "jec-voto-cera",
+      "etiqueta": "La Junta Electoral rechaza los recursos de Vox sobre el voto exterior"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "De los gobiernos de Pujol a los pactos PP-Vox: las coaliciones ganan terreno tras medio siglo de democracia",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "coaliciones-pp-vox",
+      "etiqueta": "Auge de las coaliciones y pactos entre PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Puigdemont recupera el tono combativo en el retorno a Catalunya: \"Nos tenemos que volver a poner en marcha\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fundacion-franco",
+      "etiqueta": "La Audiencia Nacional suspende la extinción de la Fundación Francisco Franco"
+    },
+    "clasificado": true
+  }
+]
