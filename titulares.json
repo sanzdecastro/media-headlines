@@ -2,66 +2,66 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Puigdemont defiende en el Parlament el referéndum y la declaración de independencia como 'democráticos y legítimos'",
+    "headline": "Abascal converge con Feijóo en Italia: ofrece \"conversar con la socialdemocracia\" y promete un \"cambio profundo y tranquilo\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "abascal-italia",
+      "etiqueta": "Abascal propone en Italia un cambio en Europa junto a Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Puigdemont reivindica su \"victoria\" tras regresar a España, defiende el 1-O como \"legal\" y promete \"retomar el combate por la independencia\"",
+    "headline": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "psoe-colchon-contratados",
+      "etiqueta": "El PSOE prepara rescate para contratados que pierdan cargos tras el 29-N"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
+    "headline": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "pp-remigracion-vox",
+      "etiqueta": "El PP y la remigración de Vox en el reglamento europeo de retorno"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Un Puigdemont combativo y retador regresa con la idea de retomar el proyecto secesionista",
-    "tematica": "Política nacional",
+    "headline": "La factura del estado de bienestar absorbe el 70% del alza histórica del gasto de la era Sánchez",
+    "tematica": "Economía",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "gasto-estado-bienestar",
+      "etiqueta": "El estado de bienestar absorbe el alza del gasto público con Sánchez"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Puigdemont se envalentona ante los suyos y desafía a España: \"No renunciaremos nunca a la independencia\"",
+    "headline": "Los dos dilemas de Abascal: el desgaste del poder y el desafío de los \"cuadros\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "abascal-dilemas",
+      "etiqueta": "Los dilemas de Abascal ante el poder"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Carles Puigdemont cierra el ciclo político del 'procés' prometiendo \"continuar el combate\"",
+    "headline": "IA, encuestas, asesores, dinero y mucho trabajo: así derrotaron PP y Vox al 'perro sanxe' el 29-N",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "derrota-izquierda-29n",
+      "etiqueta": "Análisis de la derrota de la izquierda el 29-N"
     },
     "clasificado": true
   },
@@ -71,58 +71,63 @@
     "headline": "Puigdemont regresa tras nueve años de fuga y ser amnistiado y pide reactivar la \"fórmula\" y la unidad del independentismo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "regreso-puigdemont",
+      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "[No encontrado]",
-    "clasificado": false
+    "headline": "La ultraderecha que ya está moldeando Europa",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ultraderecha-europa",
+      "etiqueta": "La ultraderecha y su influencia en Europa"
+    },
+    "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
+    "headline": "Los archivos de Mitterrand revelan que Felipe González conocía las acciones de los GAL",
     "tematica": "Política nacional",
     "historia": {
-      "id": "jec-voto-cera",
-      "etiqueta": "La Junta Electoral rechaza los recursos de Vox sobre el voto exterior"
+      "id": "archivos-mitterrand-gal",
+      "etiqueta": "Archivos de Mitterrand sobre los GAL y Felipe González"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "De los gobiernos de Pujol a los pactos PP-Vox: las coaliciones ganan terreno tras medio siglo de democracia",
-    "tematica": "Política nacional",
+    "headline": "Diez ideas de Gaudí que anticiparon el futuro",
+    "tematica": "Cultura y ocio",
     "historia": {
-      "id": "coaliciones-pp-vox",
-      "etiqueta": "Auge de las coaliciones y pactos entre PP y Vox"
+      "id": "gaudi-ideas",
+      "etiqueta": "Ideas de Gaudí que anticiparon el futuro"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Puigdemont recupera el tono combativo en el retorno a Catalunya: \"Nos tenemos que volver a poner en marcha\"",
-    "tematica": "Política nacional",
+    "headline": "Los profesores madrileños dan diez lecciones de resistencia tras dos meses de pulso con Ayuso",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años fuera"
+      "id": "profesores-madrid-ayuso",
+      "etiqueta": "Pulso de los profesores madrileños con Ayuso"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El mapa del poder territorial que el PSOE se juega en mayo de 2027",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "fundacion-franco",
-      "etiqueta": "La Audiencia Nacional suspende la extinción de la Fundación Francisco Franco"
+      "id": "psoe-poder-territorial",
+      "etiqueta": "El poder territorial del PSOE en juego en mayo de 2027"
     },
     "clasificado": true
   }
