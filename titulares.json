@@ -2,33 +2,33 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Abascal converge con Feijóo en Italia: ofrece \"conversar con la socialdemocracia\" y promete un \"cambio profundo y tranquilo\"",
+    "headline": "Lo primero que Puigdemont hizo al llegar: visitar la masía de Daniel Cardona, promotor de la lucha armada contra España",
     "tematica": "Política nacional",
     "historia": {
-      "id": "abascal-italia",
-      "etiqueta": "Abascal propone en Italia un cambio en Europa junto a Feijóo"
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
+    "headline": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación: \"No convence ninguno de los nombres para sucederle\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-colchon-contratados",
-      "etiqueta": "El PSOE prepara rescate para contratados que pierdan cargos tras el 29-N"
+      "id": "sanchez-relevo-moncloa",
+      "etiqueta": "Sánchez y la sucesión en el PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
-    "tematica": "Política nacional",
+    "headline": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "pp-remigracion-vox",
-      "etiqueta": "El PP y la remigración de Vox en el reglamento europeo de retorno"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
@@ -39,95 +39,95 @@
     "tematica": "Economía",
     "historia": {
       "id": "gasto-estado-bienestar",
-      "etiqueta": "El estado de bienestar absorbe el alza del gasto público con Sánchez"
+      "etiqueta": "Aumento del gasto público por el estado de bienestar"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Los dos dilemas de Abascal: el desgaste del poder y el desafío de los \"cuadros\"",
+    "headline": "Muere Pasqual Maragall, expresidente de la Generalitat de Cataluña",
     "tematica": "Política nacional",
     "historia": {
-      "id": "abascal-dilemas",
-      "etiqueta": "Los dilemas de Abascal ante el poder"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "IA, encuestas, asesores, dinero y mucho trabajo: así derrotaron PP y Vox al 'perro sanxe' el 29-N",
+    "headline": "Muere Pasqual Maragall a los 85 años, el alcalde de Cataluña: 'Simón' para unos y la 'gota malaya' para Felipe González",
     "tematica": "Política nacional",
     "historia": {
-      "id": "derrota-izquierda-29n",
-      "etiqueta": "Análisis de la derrota de la izquierda el 29-N"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Puigdemont regresa tras nueve años de fuga y ser amnistiado y pide reactivar la \"fórmula\" y la unidad del independentismo",
+    "headline": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
     "tematica": "Política nacional",
     "historia": {
-      "id": "regreso-puigdemont",
-      "etiqueta": "Regreso de Puigdemont a Cataluña tras nueve años"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La ultraderecha que ya está moldeando Europa",
-    "tematica": "Internacional",
+    "headline": "Muere Pasqual Maragall, adiós a un rebelde",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "ultraderecha-europa",
-      "etiqueta": "La ultraderecha y su influencia en Europa"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Los archivos de Mitterrand revelan que Felipe González conocía las acciones de los GAL",
+    "headline": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
     "tematica": "Política nacional",
     "historia": {
-      "id": "archivos-mitterrand-gal",
-      "etiqueta": "Archivos de Mitterrand sobre los GAL y Felipe González"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Diez ideas de Gaudí que anticiparon el futuro",
-    "tematica": "Cultura y ocio",
+    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "gaudi-ideas",
-      "etiqueta": "Ideas de Gaudí que anticiparon el futuro"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Los profesores madrileños dan diez lecciones de resistencia tras dos meses de pulso con Ayuso",
-    "tematica": "Sociedad",
+    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "profesores-madrid-ayuso",
-      "etiqueta": "Pulso de los profesores madrileños con Ayuso"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El mapa del poder territorial que el PSOE se juega en mayo de 2027",
+    "headline": "Archivos inéditos del Elíseo desvelan que Felipe González estaba al tanto de la actividad de los GAL",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-poder-territorial",
-      "etiqueta": "El poder territorial del PSOE en juego en mayo de 2027"
+      "id": "gal-archivos-mitterrand",
+      "etiqueta": "Archivos de Mitterrand sobre Felipe González y los GAL"
     },
     "clasificado": true
   }

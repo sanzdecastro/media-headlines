@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Lo primero que Puigdemont hizo al llegar: visitar la masía de Daniel Cardona, promotor de la lucha armada contra España",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-regreso",
+      "etiqueta": "Regreso de Puigdemont a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación: \"No convence ninguno de los nombres para sucederle\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanchez-relevo-moncloa",
+      "etiqueta": "Sánchez y la sucesión en el PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "La factura del estado de bienestar absorbe el 70% del alza histórica del gasto de la era Sánchez",
+    "tematica": "Economía",
+    "historia": {
+      "id": "gasto-estado-bienestar",
+      "etiqueta": "Aumento del gasto público por el estado de bienestar"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Muere Pasqual Maragall, expresidente de la Generalitat de Cataluña",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Muere Pasqual Maragall a los 85 años, el alcalde de Cataluña: 'Simón' para unos y la 'gota malaya' para Felipe González",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Muere Pasqual Maragall, adiós a un rebelde",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Archivos inéditos del Elíseo desvelan que Felipe González estaba al tanto de la actividad de los GAL",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "gal-archivos-mitterrand",
+      "etiqueta": "Archivos de Mitterrand sobre Felipe González y los GAL"
+    },
+    "clasificado": true
+  }
+]
