@@ -2,22 +2,22 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Lo primero que Puigdemont hizo al llegar: visitar la masía de Daniel Cardona, promotor de la lucha armada contra España",
+    "headline": "Sánchez y Feijóo se reúnen en Moncloa para el traspaso de poderes entre reproches y desconfianza",
     "tematica": "Política nacional",
     "historia": {
-      "id": "puigdemont-regreso",
-      "etiqueta": "Regreso de Puigdemont a Cataluña"
+      "id": "traspaso-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación: \"No convence ninguno de los nombres para sucederle\"",
-    "tematica": "Política nacional",
+    "headline": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "sanchez-relevo-moncloa",
-      "etiqueta": "Sánchez y la sucesión en el PSOE"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
     },
     "clasificado": true
   },
@@ -28,51 +28,51 @@
     "tematica": "Sociedad",
     "historia": {
       "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "La factura del estado de bienestar absorbe el 70% del alza histórica del gasto de la era Sánchez",
-    "tematica": "Economía",
+    "headline": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "gasto-estado-bienestar",
-      "etiqueta": "Aumento del gasto público por el estado de bienestar"
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Muere Pasqual Maragall, expresidente de la Generalitat de Cataluña",
+    "headline": "Elma Saiz, la tapada de los peones de Sánchez para mantener el control del partido",
     "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "id": "elma-saiz-psoe",
+      "etiqueta": "Elma Saiz y el control del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Muere Pasqual Maragall a los 85 años, el alcalde de Cataluña: 'Simón' para unos y la 'gota malaya' para Felipe González",
-    "tematica": "Política nacional",
+    "headline": "El PP encarga a varios 'headhunters' una lista de candidatos para despolitizar el Ibex 35",
+    "tematica": "Economía",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "id": "pp-headhunters-ibex",
+      "etiqueta": "El PP busca candidatos para despolitizar el Ibex 35"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona",
+    "headline": "Sánchez y Feijóo se reúnen hoy para una transición ya marcada por la tensión y la desconfianza",
     "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "id": "traspaso-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
     },
     "clasificado": true
   },
@@ -80,10 +80,10 @@
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
     "headline": "Muere Pasqual Maragall, adiós a un rebelde",
-    "tematica": "Política nacional",
+    "tematica": "Sociedad",
     "historia": {
       "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
     },
     "clasificado": true
   },
@@ -91,10 +91,10 @@
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
     "headline": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
-    "tematica": "Política nacional",
+    "tematica": "Sociedad",
     "historia": {
       "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
     },
     "clasificado": true
   },
@@ -102,32 +102,32 @@
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
     "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut",
-    "tematica": "Política nacional",
+    "tematica": "Sociedad",
     "historia": {
       "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica",
+    "headline": "La pareja de Feijóo ingresó más de medio millón de euros por alquileres de viviendas en los tres últimos años",
     "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona"
+      "id": "alquileres-pareja-feijoo",
+      "etiqueta": "Ingresos por alquileres de la pareja de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Archivos inéditos del Elíseo desvelan que Felipe González estaba al tanto de la actividad de los GAL",
+    "headline": "Sánchez y Feijóo, un reencuentro para negociar el relevo en La Moncloa bajo la sombra del pacto PP-Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "gal-archivos-mitterrand",
-      "etiqueta": "Archivos de Mitterrand sobre Felipe González y los GAL"
+      "id": "traspaso-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
     },
     "clasificado": true
   }

@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Sánchez y Feijóo se reúnen en Moncloa para el traspaso de poderes entre reproches y desconfianza",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Elma Saiz, la tapada de los peones de Sánchez para mantener el control del partido",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "elma-saiz-psoe",
+      "etiqueta": "Elma Saiz y el control del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El PP encarga a varios 'headhunters' una lista de candidatos para despolitizar el Ibex 35",
+    "tematica": "Economía",
+    "historia": {
+      "id": "pp-headhunters-ibex",
+      "etiqueta": "El PP busca candidatos para despolitizar el Ibex 35"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Sánchez y Feijóo se reúnen hoy para una transición ya marcada por la tensión y la desconfianza",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Muere Pasqual Maragall, adiós a un rebelde",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La pareja de Feijóo ingresó más de medio millón de euros por alquileres de viviendas en los tres últimos años",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alquileres-pareja-feijoo",
+      "etiqueta": "Ingresos por alquileres de la pareja de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Sánchez y Feijóo, un reencuentro para negociar el relevo en La Moncloa bajo la sombra del pacto PP-Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
+    },
+    "clasificado": true
+  }
+]
