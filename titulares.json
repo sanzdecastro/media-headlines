@@ -2,110 +2,105 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Sánchez y Feijóo se reúnen en Moncloa para el traspaso de poderes entre reproches y desconfianza",
+    "headline": "Vox tensa la cuerda: no entrará en el Gobierno si Feijóo sigue la línea del PPE pese a aceptar participar en el traspaso",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-sanchez-feijoo",
-      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
-    "tematica": "Sociedad",
+    "headline": "Sánchez evita prometer que no indultará a García Ortiz tras pedírselo en persona Feijóo",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Feijóo pide a Sánchez que no indulte a García Ortiz"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
-    "tematica": "Sociedad",
+    "headline": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
-    "tematica": "Sociedad",
+    "headline": "Feijóo avisa a Sánchez: «No indulte a García Ortiz en el descuento»",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Feijóo pide a Sánchez que no indulte a García Ortiz"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Elma Saiz, la tapada de los peones de Sánchez para mantener el control del partido",
+    "headline": "Feijóo hará que Sánchez firme su propia coartada",
     "tematica": "Política nacional",
     "historia": {
-      "id": "elma-saiz-psoe",
-      "etiqueta": "Elma Saiz y el control del PSOE"
+      "id": "reunion-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "El PP encarga a varios 'headhunters' una lista de candidatos para despolitizar el Ibex 35",
-    "tematica": "Economía",
+    "headline": "Vox lanza un órdago a Feijóo: \"Si el PP Europeo decide las políticas en España, no estaremos en ese futuro gobierno\"",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "pp-headhunters-ibex",
-      "etiqueta": "El PP busca candidatos para despolitizar el Ibex 35"
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Sánchez y Feijóo se reúnen hoy para una transición ya marcada por la tensión y la desconfianza",
+    "headline": "Feijóo y Sánchez designan sus equipos para el traspaso y el PP incluye a Vox en el diálogo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-sanchez-feijoo",
-      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Muere Pasqual Maragall, adiós a un rebelde",
-    "tematica": "Sociedad",
-    "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
-    },
-    "clasificado": true
+    "headline": "[No encontrado]",
+    "clasificado": false
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona",
-    "tematica": "Sociedad",
+    "headline": "Vox amenaza a Feijóo: “Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno”",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut",
+    "headline": "Pasqual Maragall, el político que consiguió que le reivindicaran en vida aliados y rivales",
     "tematica": "Sociedad",
     "historia": {
       "id": "muerte-maragall",
-      "etiqueta": "Muere Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat"
+      "etiqueta": "Muerte de Pasqual Maragall"
     },
     "clasificado": true
   },
@@ -115,7 +110,7 @@
     "headline": "La pareja de Feijóo ingresó más de medio millón de euros por alquileres de viviendas en los tres últimos años",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alquileres-pareja-feijoo",
+      "id": "patrimonio-pareja-feijoo",
       "etiqueta": "Ingresos por alquileres de la pareja de Feijóo"
     },
     "clasificado": true
@@ -123,11 +118,11 @@
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Sánchez y Feijóo, un reencuentro para negociar el relevo en La Moncloa bajo la sombra del pacto PP-Vox",
-    "tematica": "Política nacional",
+    "headline": "El TJUE hunde el intento de tres jueces de derechas del Constitucional de socavar la autoridad de su tribunal",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "traspaso-sanchez-feijoo",
-      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa para el traspaso de poderes"
+      "id": "tjue-constitucional",
+      "etiqueta": "El TJUE y los jueces del Constitucional"
     },
     "clasificado": true
   }

@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Vox tensa la cuerda: no entrará en el Gobierno si Feijóo sigue la línea del PPE pese a aceptar participar en el traspaso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Sánchez evita prometer que no indultará a García Ortiz tras pedírselo en persona Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Feijóo pide a Sánchez que no indulte a García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo avisa a Sánchez: «No indulte a García Ortiz en el descuento»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Feijóo pide a Sánchez que no indulte a García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo hará que Sánchez firme su propia coartada",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "reunion-sanchez-feijoo",
+      "etiqueta": "Reunión de Sánchez y Feijóo en Moncloa"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Vox lanza un órdago a Feijóo: \"Si el PP Europeo decide las políticas en España, no estaremos en ese futuro gobierno\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Feijóo y Sánchez designan sus equipos para el traspaso y el PP incluye a Vox en el diálogo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Vox amenaza a Feijóo: “Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-traspaso",
+      "etiqueta": "Vox y su participación en el traspaso de poderes con Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Pasqual Maragall, el político que consiguió que le reivindicaran en vida aliados y rivales",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muerte de Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La pareja de Feijóo ingresó más de medio millón de euros por alquileres de viviendas en los tres últimos años",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "patrimonio-pareja-feijoo",
+      "etiqueta": "Ingresos por alquileres de la pareja de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El TJUE hunde el intento de tres jueces de derechas del Constitucional de socavar la autoridad de su tribunal",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "tjue-constitucional",
+      "etiqueta": "El TJUE y los jueces del Constitucional"
+    },
+    "clasificado": true
+  }
+]
