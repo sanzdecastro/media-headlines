@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Sánchez bloquea a través del Tribunal Constitucional la ley del 'no nacido' de Ayuso y las ayudas al cine de Mañueco",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "constitucional-ley-ayuso",
+      "etiqueta": "El Constitucional suspende la ley de Ayuso del concebido no nacido"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Indulto histórico de presos políticos tras aplazar la UE el levantamiento de sanciones al régimen chavista a petición de Feijóo",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "indulto-presos-venezuela",
+      "etiqueta": "Indulto y liberación de presos políticos en Venezuela"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+    "tematica": "Economía",
+    "historia": {
+      "id": "ciberataque-pagos",
+      "etiqueta": "Ciberataque a sistemas de pago y tarjetas bancarias"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo avisa a Sánchez: «No indulte a García Ortiz en el descuento»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Posible indulto al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Cuatro ministerios para Vox: las cuentas de Feijóo y la batalla por el poder real",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-gobierno-ministerios",
+      "etiqueta": "Negociación entre PP y Vox por ministerios"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Moncloa advierte al Partido Popular que no caben grados ni matices con la remigración: \"Es un concepto abominable\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "remigracion-vox",
+      "etiqueta": "Polémica por la remigración de Vox y el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Indulto histórico en Venezuela: mil presos políticos liberados tras parar la UE el levantamiento de sanciones a Delcy Rodríguez",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "indulto-presos-venezuela",
+      "etiqueta": "Indulto y liberación de presos políticos en Venezuela"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Cómo Pasqual Maragall impulsó la investigación del alzheimer",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "muerte-maragall",
+      "etiqueta": "Muerte y homenaje a Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El Gobierno tacha de “abominable” la 'remigración' de PP y Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "remigracion-vox",
+      "etiqueta": "Polémica por la remigración de Vox y el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Los Mossos reconstruyen la caída de Isak Andic en Montserrat dos años después de su muerte",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "andic-mossos",
+      "etiqueta": "Mossos reconstruyen la caída mortal de Isak Andic"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La pareja de Feijóo tiene un patrimonio inmobiliario de 13 viviendas valoradas en unos 10 millones",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "patrimonio-pareja-feijoo",
+      "etiqueta": "Patrimonio inmobiliario de la pareja de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La extrema derecha aspira a desmontar el mercado de derechos de emisión con ayuda de Vox y Le Pen",
+    "tematica": "Clima y medio ambiente",
+    "historia": {
+      "id": "derechos-emision-extrema-derecha",
+      "etiqueta": "Extrema derecha contra el mercado de derechos de emisión"
+    },
+    "clasificado": true
+  }
+]
