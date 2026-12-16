@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El ministro del Interior de Rajoy, condenado a 12 años por robar información para protegerle del 'caso Gürtel'",
+    "headline": "Rajoy, sobre la sentencia de 'Kitchen': \"Las responsabilidades políticas ya se han sustanciado hace unos cuantos años\"",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "kitchen",
-      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
-    "tematica": "Política nacional",
+    "headline": "Rajoy asegura \"respetar\" la sentencia de la 'Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "pacto-pp-vox",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno"
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
+    "headline": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "kitchen",
-      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "UNA BARCELONA COMPRADA EN LOS CHINOS",
-    "tematica": "Política nacional",
+    "headline": "Rajoy, tras la condena a Fernández Díaz: «Respeto las decisiones judiciales, me parezcan bien o mal»",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "barcelona-chinos",
-      "etiqueta": "Opinión sobre Barcelona"
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "El PSOE busca líder para «varias legislaturas en la oposición»",
+    "headline": "Moncloa y el PP ponen en marcha el traspaso de poderes: mañana se celebrará la primera reunión de los equipos negociadores",
     "tematica": "Política nacional",
     "historia": {
-      "id": "psoe-lider-oposicion",
-      "etiqueta": "El PSOE busca nuevo líder en la oposición"
+      "id": "traspaso-poderes",
+      "etiqueta": "Reunión del traspaso de poderes entre Moncloa y el PP"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Kitchen: la sombra de Rajoy planea en toda la sentencia y da armas al PSOE ante la implicación de Sánchez en las cloacas",
+    "headline": "Rajoy dice que desconocía la Kitchen y recuerda que \"el procedimiento penal aún no ha terminado\"",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "kitchen",
-      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Así son los cuatro negociadores que se encargarán del traspaso de poderes entre Sánchez y Feijóo",
-    "tematica": "Política nacional",
+    "headline": "La UE denuncia a España por discriminar a los interinos y por abusar de su  temporalidad",
+    "tematica": "Internacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Negociadores del traspaso de poderes entre Sánchez y Feijóo"
+      "id": "bruselas-temporalidad",
+      "etiqueta": "Bruselas denuncia a España por abuso de temporalidad en el sector público"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
+    "headline": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
     "tematica": "Sociedad",
     "historia": {
-      "id": "funeral-maragall",
-      "etiqueta": "Despedida y funeral de Pasqual Maragall"
+      "id": "maragall-despedida",
+      "etiqueta": "Despedida a Pasqual Maragall en su capilla ardiente"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción",
+    "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "kitchen",
-      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "DIRECTO | El féretro de Maragall descansa en el Palau de la Generalitat y hoy se abrirá la capilla ardiente",
-    "tematica": "Sociedad",
+    "headline": "El TSJC tumba parte del último plan de alojamientos turísticos de Colau en Barcelona pero el Ayuntamiento descarta \"incidencias relevantes\"",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "funeral-maragall",
-      "etiqueta": "Despedida y funeral de Pasqual Maragall"
+      "id": "tsjc-alojamientos-turisticos",
+      "etiqueta": "El TSJC anula parte del plan de alojamientos turísticos de Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "La sentencia de 'Kitchen' señala a Rajoy y Cospedal al acreditar una operación para proteger a la cúpula del PP",
+    "headline": "La Fiscalía Europea pide levantar la inmunidad del dirigente de Vox Jorge Buxadé para investigarlo",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "kitchen",
-      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "La Audiencia Nacional establece que ‘Kitchen’ buscaba proteger a Rajoy, pero no valora la veracidad de su declaración",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El PP deja en manos de Vox la batalla judicial que busca dar la mayoría a la derecha en el Constitucional",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "kitchen",
-      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+      "id": "pp-vox-constitucional",
+      "etiqueta": "Batalla judicial sobre la mayoría en el Constitucional"
     },
     "clasificado": true
   }

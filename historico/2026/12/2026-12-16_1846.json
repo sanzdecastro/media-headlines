@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Rajoy, sobre la sentencia de 'Kitchen': \"Las responsabilidades políticas ya se han sustanciado hace unos cuantos años\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Rajoy asegura \"respetar\" la sentencia de la 'Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Rajoy, tras la condena a Fernández Díaz: «Respeto las decisiones judiciales, me parezcan bien o mal»",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Moncloa y el PP ponen en marcha el traspaso de poderes: mañana se celebrará la primera reunión de los equipos negociadores",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Reunión del traspaso de poderes entre Moncloa y el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Rajoy dice que desconocía la Kitchen y recuerda que \"el procedimiento penal aún no ha terminado\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La UE denuncia a España por discriminar a los interinos y por abusar de su  temporalidad",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "bruselas-temporalidad",
+      "etiqueta": "Bruselas denuncia a España por abuso de temporalidad en el sector público"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "maragall-despedida",
+      "etiqueta": "Despedida a Pasqual Maragall en su capilla ardiente"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "El TSJC tumba parte del último plan de alojamientos turísticos de Colau en Barcelona pero el Ayuntamiento descarta \"incidencias relevantes\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "tsjc-alojamientos-turisticos",
+      "etiqueta": "El TSJC anula parte del plan de alojamientos turísticos de Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Fiscalía Europea pide levantar la inmunidad del dirigente de Vox Jorge Buxadé para investigarlo",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El PP deja en manos de Vox la batalla judicial que busca dar la mayoría a la derecha en el Constitucional",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-constitucional",
+      "etiqueta": "Batalla judicial sobre la mayoría en el Constitucional"
+    },
+    "clasificado": true
+  }
+]
