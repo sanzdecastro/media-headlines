@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El ministro del Interior de Rajoy, condenado a 12 años por robar información para protegerle del 'caso Gürtel'",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen",
+      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pacto-pp-vox",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen",
+      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "UNA BARCELONA COMPRADA EN LOS CHINOS",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "barcelona-chinos",
+      "etiqueta": "Opinión sobre Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El PSOE busca líder para «varias legislaturas en la oposición»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "psoe-lider-oposicion",
+      "etiqueta": "El PSOE busca nuevo líder en la oposición"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Kitchen: la sombra de Rajoy planea en toda la sentencia y da armas al PSOE ante la implicación de Sánchez en las cloacas",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen",
+      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Así son los cuatro negociadores que se encargarán del traspaso de poderes entre Sánchez y Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Negociadores del traspaso de poderes entre Sánchez y Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "funeral-maragall",
+      "etiqueta": "Despedida y funeral de Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen",
+      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "DIRECTO | El féretro de Maragall descansa en el Palau de la Generalitat y hoy se abrirá la capilla ardiente",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "funeral-maragall",
+      "etiqueta": "Despedida y funeral de Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La sentencia de 'Kitchen' señala a Rajoy y Cospedal al acreditar una operación para proteger a la cúpula del PP",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen",
+      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La Audiencia Nacional establece que ‘Kitchen’ buscaba proteger a Rajoy, pero no valora la veracidad de su declaración",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen",
+      "etiqueta": "Sentencia del caso Kitchen contra Fernández Díaz"
+    },
+    "clasificado": true
+  }
+]
