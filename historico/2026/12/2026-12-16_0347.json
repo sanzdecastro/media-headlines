@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Condenados a 12 años de prisión el exministro Fernández Díaz y su 'número 2' por el espionaje a Bárcenas",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-pacto",
+      "etiqueta": "Negociación entre PP y Vox para un posible Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "ave-madrid-sevilla",
+      "etiqueta": "Reapertura del AVE Madrid-Sevilla"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El PSOE busca líder para «varias legislaturas en la oposición»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "psoe-lider-oposicion",
+      "etiqueta": "El PSOE busca nuevo liderazgo en la oposición"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La AN condena a 12 años de cárcel a Fernández Díaz y a su 'dos' en Interior por la Operación Kitchen",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Feijóo insiste en el papel del PP en los indultos en Venezuela tras la amenaza de Delcy Rodríguez: \"Hemos ayudado mucho\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-delcy",
+      "etiqueta": "Feijóo y Delcy Rodríguez, cruce sobre Venezuela"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Condenado el exministro Fernández Díaz a 12 años de prisión por la operación Kitchen",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "12 años de cárcel para el exministro del PP Fernández Díaz por Kitchen",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Las instituciones catalanas se vuelcan en el último adiós a Pasqual Maragall",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "adios-maragall",
+      "etiqueta": "Despedida de Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz por la 'Kitchen'",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La Audiencia Nacional condena a Fernández Díaz a 12 años de cárcel por 'Kitchen'",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-condena",
+      "etiqueta": "Condena a Fernández Díaz por la operación Kitchen"
+    },
+    "clasificado": true
+  }
+]
