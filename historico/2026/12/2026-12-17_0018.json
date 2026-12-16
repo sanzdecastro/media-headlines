@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Rajoy, sobre la sentencia de 'Kitchen': \"Las responsabilidades políticas ya se han sustanciado hace unos cuantos años\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El papel de Rajoy en la operación Kitchen: testigo en el juicio y telón de fondo en la sentencia",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Repsol y Venezuela alcanzan un nuevo acuerdo petrolero en plena tensión con Delcy Rodríguez por las sanciones",
+    "tematica": "Economía",
+    "historia": {
+      "id": "repsol-venezuela",
+      "etiqueta": "Nuevo acuerdo petrolero de Repsol en Venezuela"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Moncloa y el PP ponen en marcha el traspaso de poderes: mañana se celebrará la primera reunión de los equipos negociadores",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-poderes",
+      "etiqueta": "Traspaso de poderes entre el Gobierno y el PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "\"Ni investigado ni condenado\": el PP cierra filas con Rajoy y defiende no poner distancia con el expresidente del Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "kitchen-rajoy",
+      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Aena sufre un ciberataque y la filtración de datos",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "aena-ciberataque",
+      "etiqueta": "Ciberataque a Aena con filtración de datos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "maragall-despedida",
+      "etiqueta": "Despedida de Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Más de 8.000 ciudadanos despiden a Pasqual Maragall, el \"alcalde de Catalunya\"",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "maragall-despedida",
+      "etiqueta": "Despedida de Pasqual Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Fiscalía Europea pide levantar la inmunidad del dirigente de Vox Jorge Buxadé para investigarlo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "buxade-inmunidad",
+      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El PP deja en manos de Vox la batalla judicial que busca dar la mayoría a la derecha en el Constitucional",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "constitucional-vox",
+      "etiqueta": "Batalla judicial por la mayoría en el Constitucional"
+    },
+    "clasificado": true
+  }
+]

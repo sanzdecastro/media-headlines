@@ -13,7 +13,7 @@
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Rajoy asegura \"respetar\" la sentencia de la 'Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+    "headline": "El papel de Rajoy en la operación Kitchen: testigo en el juicio y telón de fondo en la sentencia",
     "tematica": "Tribunales y sucesos",
     "historia": {
       "id": "kitchen-rajoy",
@@ -25,7 +25,7 @@
     "media": "El País",
     "mediaUrl": "https://elpais.com",
     "headline": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
-    "tematica": "Tribunales y sucesos",
+    "tematica": "Política nacional",
     "historia": {
       "id": "buxade-inmunidad",
       "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
@@ -35,11 +35,11 @@
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Rajoy, tras la condena a Fernández Díaz: «Respeto las decisiones judiciales, me parezcan bien o mal»",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Repsol y Venezuela alcanzan un nuevo acuerdo petrolero en plena tensión con Delcy Rodríguez por las sanciones",
+    "tematica": "Economía",
     "historia": {
-      "id": "kitchen-rajoy",
-      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+      "id": "repsol-venezuela",
+      "etiqueta": "Nuevo acuerdo petrolero de Repsol en Venezuela"
     },
     "clasificado": true
   },
@@ -50,15 +50,15 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "traspaso-poderes",
-      "etiqueta": "Reunión del traspaso de poderes entre Moncloa y el PP"
+      "etiqueta": "Traspaso de poderes entre el Gobierno y el PP"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Rajoy dice que desconocía la Kitchen y recuerda que \"el procedimiento penal aún no ha terminado\"",
-    "tematica": "Tribunales y sucesos",
+    "headline": "\"Ni investigado ni condenado\": el PP cierra filas con Rajoy y defiende no poner distancia con el expresidente del Gobierno",
+    "tematica": "Política nacional",
     "historia": {
       "id": "kitchen-rajoy",
       "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
@@ -68,22 +68,22 @@
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "La UE denuncia a España por discriminar a los interinos y por abusar de su  temporalidad",
-    "tematica": "Internacional",
+    "headline": "Aena sufre un ciberataque y la filtración de datos",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "bruselas-temporalidad",
-      "etiqueta": "Bruselas denuncia a España por abuso de temporalidad en el sector público"
+      "id": "aena-ciberataque",
+      "etiqueta": "Ciberataque a Aena con filtración de datos"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
+    "headline": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
     "tematica": "Sociedad",
     "historia": {
       "id": "maragall-despedida",
-      "etiqueta": "Despedida a Pasqual Maragall en su capilla ardiente"
+      "etiqueta": "Despedida de Pasqual Maragall"
     },
     "clasificado": true
   },
@@ -91,7 +91,7 @@
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
     "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
-    "tematica": "Tribunales y sucesos",
+    "tematica": "Política nacional",
     "historia": {
       "id": "buxade-inmunidad",
       "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
@@ -101,11 +101,11 @@
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El TSJC tumba parte del último plan de alojamientos turísticos de Colau en Barcelona pero el Ayuntamiento descarta \"incidencias relevantes\"",
-    "tematica": "Política nacional",
+    "headline": "Más de 8.000 ciudadanos despiden a Pasqual Maragall, el \"alcalde de Catalunya\"",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "tsjc-alojamientos-turisticos",
-      "etiqueta": "El TSJC anula parte del plan de alojamientos turísticos de Barcelona"
+      "id": "maragall-despedida",
+      "etiqueta": "Despedida de Pasqual Maragall"
     },
     "clasificado": true
   },
@@ -113,7 +113,7 @@
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
     "headline": "La Fiscalía Europea pide levantar la inmunidad del dirigente de Vox Jorge Buxadé para investigarlo",
-    "tematica": "Tribunales y sucesos",
+    "tematica": "Política nacional",
     "historia": {
       "id": "buxade-inmunidad",
       "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
@@ -126,8 +126,8 @@
     "headline": "El PP deja en manos de Vox la batalla judicial que busca dar la mayoría a la derecha en el Constitucional",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-vox-constitucional",
-      "etiqueta": "Batalla judicial sobre la mayoría en el Constitucional"
+      "id": "constitucional-vox",
+      "etiqueta": "Batalla judicial por la mayoría en el Constitucional"
     },
     "clasificado": true
   }
