@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por los contratos de asistentes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "La Udef entra en la sede de Vox en busca de correos y documentación por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "La Fiscalía Europea y la Policía practican diligencias de investigación en la sede de Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La UDEF acude a la sede de Vox tras pedir la UE investigar a Buxadé por presunto fraude al presupuesto comunitario",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Vox limita el registro a \"dos contratos y documentación de la Seguridad Social\" y asegura que es \"víctima\" de Pedro Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Fiscalía Europea entra en la sede de Vox por el caso de los asistentes de Buxadé",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "España recupera el mayor ritmo de construcción de viviendas desde 2008",
+    "tematica": "Economía",
+    "historia": {
+      "id": "construccion-viviendas",
+      "etiqueta": "España recupera el mayor ritmo de construcción de viviendas desde 2008"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Las lagunas fiscales que no aclara la empresa de la pareja de Feijóo: un impuesto sin rastro y bonificaciones que no cuadran",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "empresa-pareja-feijoo",
+      "etiqueta": "Dudas fiscales sobre la empresa de la pareja de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El PP se resiste a desvelar si planea trocear la CNMC para arrinconar a los consejeros que no controla",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-cnmc",
+      "etiqueta": "El PP y el posible troceo de la CNMC"
+    },
+    "clasificado": true
+  }
+]

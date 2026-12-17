@@ -2,132 +2,127 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Rajoy, sobre la sentencia de 'Kitchen': \"Las responsabilidades políticas ya se han sustanciado hace unos cuantos años\"",
-    "tematica": "Tribunales y sucesos",
+    "headline": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por los contratos de asistentes",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "kitchen-rajoy",
-      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El papel de Rajoy en la operación Kitchen: testigo en el juicio y telón de fondo en la sentencia",
-    "tematica": "Tribunales y sucesos",
+    "headline": "La Udef entra en la sede de Vox en busca de correos y documentación por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "kitchen-rajoy",
-      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+    "headline": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "buxade-inmunidad",
-      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Repsol y Venezuela alcanzan un nuevo acuerdo petrolero en plena tensión con Delcy Rodríguez por las sanciones",
-    "tematica": "Economía",
+    "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "repsol-venezuela",
-      "etiqueta": "Nuevo acuerdo petrolero de Repsol en Venezuela"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Moncloa y el PP ponen en marcha el traspaso de poderes: mañana se celebrará la primera reunión de los equipos negociadores",
+    "headline": "La Fiscalía Europea y la Policía practican diligencias de investigación en la sede de Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-poderes",
-      "etiqueta": "Traspaso de poderes entre el Gobierno y el PP"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "\"Ni investigado ni condenado\": el PP cierra filas con Rajoy y defiende no poner distancia con el expresidente del Gobierno",
+    "headline": "La UDEF acude a la sede de Vox tras pedir la UE investigar a Buxadé por presunto fraude al presupuesto comunitario",
     "tematica": "Política nacional",
     "historia": {
-      "id": "kitchen-rajoy",
-      "etiqueta": "Reacción de Rajoy a la sentencia del caso Kitchen"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Aena sufre un ciberataque y la filtración de datos",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Vox limita el registro a \"dos contratos y documentación de la Seguridad Social\" y asegura que es \"víctima\" de Pedro Sánchez",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "aena-ciberataque",
-      "etiqueta": "Ciberataque a Aena con filtración de datos"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
-    "tematica": "Sociedad",
-    "historia": {
-      "id": "maragall-despedida",
-      "etiqueta": "Despedida de Pasqual Maragall"
-    },
-    "clasificado": true
+    "headline": "[No encontrado]",
+    "clasificado": false
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado",
+    "headline": "La Fiscalía Europea entra en la sede de Vox por el caso de los asistentes de Buxadé",
     "tematica": "Política nacional",
     "historia": {
-      "id": "buxade-inmunidad",
-      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea a Buxadé"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Más de 8.000 ciudadanos despiden a Pasqual Maragall, el \"alcalde de Catalunya\"",
-    "tematica": "Sociedad",
+    "headline": "España recupera el mayor ritmo de construcción de viviendas desde 2008",
+    "tematica": "Economía",
     "historia": {
-      "id": "maragall-despedida",
-      "etiqueta": "Despedida de Pasqual Maragall"
+      "id": "construccion-viviendas",
+      "etiqueta": "España recupera el mayor ritmo de construcción de viviendas desde 2008"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "La Fiscalía Europea pide levantar la inmunidad del dirigente de Vox Jorge Buxadé para investigarlo",
+    "headline": "Las lagunas fiscales que no aclara la empresa de la pareja de Feijóo: un impuesto sin rastro y bonificaciones que no cuadran",
     "tematica": "Política nacional",
     "historia": {
-      "id": "buxade-inmunidad",
-      "etiqueta": "La Fiscalía Europea pide levantar la inmunidad de Buxadé"
+      "id": "empresa-pareja-feijoo",
+      "etiqueta": "Dudas fiscales sobre la empresa de la pareja de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El PP deja en manos de Vox la batalla judicial que busca dar la mayoría a la derecha en el Constitucional",
+    "headline": "El PP se resiste a desvelar si planea trocear la CNMC para arrinconar a los consejeros que no controla",
     "tematica": "Política nacional",
     "historia": {
-      "id": "constitucional-vox",
-      "etiqueta": "Batalla judicial por la mayoría en el Constitucional"
+      "id": "pp-cnmc",
+      "etiqueta": "El PP y el posible troceo de la CNMC"
     },
     "clasificado": true
   }
