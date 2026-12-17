@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "PP y Vox salen de Moncloa \"sin información para el Consejo Europeo\" ni garantías de que no habrá indulto al exfiscal general",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-moncloa",
+      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-moncloa",
+      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Cuerpo expresó sus dudas sobre la reapertura del AVE cuatro días antes",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "ave-madrid-sevilla",
+      "etiqueta": "Reapertura del AVE Madrid-Sevilla tras el accidente"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El PP sale de Moncloa con las manos vacías: el Gobierno no le entrega ni un papel y pactan iniciar el traspaso el martes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-moncloa",
+      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Europarlamentarios del PP deberán decidir si levantan la inmunidad a Buxadé y pondrán a prueba la alianza con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "inmunidad-buxade",
+      "etiqueta": "Decisión del PP europeo sobre la inmunidad de Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-moncloa",
+      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de contratos",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su página web",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "ciberataque-agencia-tributaria",
+      "etiqueta": "Acceso masivo no autorizado a datos de la Agencia Tributaria"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Ciberataque en Hacienda: la Agencia Tributaria reconoce que sufrió en su web \"consultas masivas no autorizadas\" de datos personales",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "ciberataque-agencia-tributaria",
+      "etiqueta": "Acceso masivo no autorizado a datos de la Agencia Tributaria"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Fiscalía Europea investiga a Vox por delitos de fraude al presupuesto de la UE, malversación y falsedad documental",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "udef-sede-vox",
+      "etiqueta": "La UDEF entra en la sede de Vox por la investigación a Buxadé"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "La jueza que debe decidir la extinción de la Fundación Francisco Franco suspende el proceso civil",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fundacion-franco",
+      "etiqueta": "Suspensión del proceso de extinción de la Fundación Franco"
+    },
+    "clasificado": true
+  }
+]
