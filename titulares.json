@@ -6,86 +6,81 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "ceuta-marlaska",
-      "etiqueta": "Declaración de la número dos de Marlaska sobre la crisis de Ceuta"
+      "etiqueta": "Declaración de la número dos de Interior sobre la crisis de Ceuta"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
-    "tematica": "Política nacional",
+    "headline": "Las hijas de Zapatero entregan al juez facturas por un millón de euros en 5 años por los diseños para las empresas del 'caso Plus Ultra'",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "fiscalia-europea-vox",
-      "etiqueta": "Investigación de la Fiscalía Europea a diputados de Vox por fondos de la UE"
+      "id": "hijas-zapatero",
+      "etiqueta": "Las hijas de Zapatero entregan facturas al juez en el caso Plus Ultra"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "alvise-detenidos",
-      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El Gobierno envía al PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "ley-nietos-mexico",
-      "etiqueta": "Investigación en la Audiencia Nacional por irregularidades en México con la ley de nietos"
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "El PP marca una primera línea roja a Vox tras el escándalo de los fondos europeos",
+    "headline": "Moncloa entrega al PP y Vox 2.200 páginas de documentación, pero excluye los informes del CNI",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-linea-roja-vox",
-      "etiqueta": "El PP marca una línea roja a Vox tras el escándalo de los fondos europeos"
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "La Audiencia investiga irregularidades en México por la ley de nietos",
+    "headline": "La Fiscalía Europea investiga los pagos a un nuevo diputado de Vox por Cádiz y a dos antiguas asistentas en Bruselas",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ley-nietos-mexico",
-      "etiqueta": "Investigación en la Audiencia Nacional por irregularidades en México con la ley de nietos"
+      "id": "fiscalia-europea-vox",
+      "etiqueta": "La Fiscalía Europea investiga contrataciones de Vox en el Parlamento Europeo"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "La número dos de Marlaska dice a la jueza que sus decisiones sobre la gestión de la crisis de Ceuta las \"compartió\" con el ministro",
+    "headline": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
     "tematica": "Política nacional",
     "historia": {
-      "id": "ceuta-marlaska",
-      "etiqueta": "Declaración de la número dos de Marlaska sobre la crisis de Ceuta"
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
-    "tematica": "Política nacional",
-    "historia": {
-      "id": "puigdemont-acta",
-      "etiqueta": "Puigdemont deja su acta de diputado en el Parlament"
-    },
-    "clasificado": true
+    "headline": "[No encontrado]",
+    "clasificado": false
   },
   {
     "media": "El Diario",
@@ -93,19 +88,19 @@
     "headline": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "alvise-detenidos",
-      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
+      "id": "alvise-financiacion",
+      "etiqueta": "Operación policial por la financiación ilegal del partido de Alvise Pérez"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Casi la mitad de los alumnos catalanes de 2º de ESO no entiende las expresiones en sentido figurado",
-    "tematica": "Sociedad",
+    "headline": "Pere Navarro: “El Consorci de la Zona Franca de Barcelona ha pasado en ocho años a ser la vanguardia de la nueva industria\"",
+    "tematica": "Economía",
     "historia": {
-      "id": "eso-catalan-comprension",
-      "etiqueta": "Alumnos catalanes de 2º de ESO y comprensión de expresiones figuradas"
+      "id": "pere-navarro-zona-franca",
+      "etiqueta": "Entrevista a Pere Navarro sobre el Consorci de la Zona Franca"
     },
     "clasificado": true
   },
@@ -115,8 +110,8 @@
     "headline": "La Policía detiene a tres empresarios en una operación contra el partido de Alvise Pérez por financiación ilegal",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "alvise-detenidos",
-      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
+      "id": "alvise-financiacion",
+      "etiqueta": "Operación policial por la financiación ilegal del partido de Alvise Pérez"
     },
     "clasificado": true
   },
@@ -127,7 +122,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "pp-vox-negociacion",
-      "etiqueta": "Negociación entre PP y Vox en medio de sus escándalos"
+      "etiqueta": "PP y Vox negocian un acuerdo en medio de investigaciones y escándalos"
     },
     "clasificado": true
   }

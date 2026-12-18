@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "La 'dos' de Marlaska declara que informó al ministro de la situación en Ceuta los días previos a la invasión",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "ceuta-marlaska",
+      "etiqueta": "Declaración de la número dos de Interior sobre la crisis de Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Las hijas de Zapatero entregan al juez facturas por un millón de euros en 5 años por los diseños para las empresas del 'caso Plus Ultra'",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "hijas-zapatero",
+      "etiqueta": "Las hijas de Zapatero entregan facturas al juez en el caso Plus Ultra"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El Gobierno envía al PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Moncloa entrega al PP y Vox 2.200 páginas de documentación, pero excluye los informes del CNI",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La Fiscalía Europea investiga los pagos a un nuevo diputado de Vox por Cádiz y a dos antiguas asistentas en Bruselas",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "fiscalia-europea-vox",
+      "etiqueta": "La Fiscalía Europea investiga contrataciones de Vox en el Parlamento Europeo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "documentacion-pp-vox",
+      "etiqueta": "El Gobierno envía a PP y Vox documentación para el traspaso de poderes"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "[No encontrado]",
+    "clasificado": false
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "alvise-financiacion",
+      "etiqueta": "Operación policial por la financiación ilegal del partido de Alvise Pérez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Pere Navarro: “El Consorci de la Zona Franca de Barcelona ha pasado en ocho años a ser la vanguardia de la nueva industria\"",
+    "tematica": "Economía",
+    "historia": {
+      "id": "pere-navarro-zona-franca",
+      "etiqueta": "Entrevista a Pere Navarro sobre el Consorci de la Zona Franca"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Policía detiene a tres empresarios en una operación contra el partido de Alvise Pérez por financiación ilegal",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "alvise-financiacion",
+      "etiqueta": "Operación policial por la financiación ilegal del partido de Alvise Pérez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "PP y Vox negocian el poder sobre el terreno pantanoso de sus propios escándalos",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-negociacion",
+      "etiqueta": "PP y Vox negocian un acuerdo en medio de investigaciones y escándalos"
+    },
+    "clasificado": true
+  }
+]
