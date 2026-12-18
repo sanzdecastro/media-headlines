@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "PP y Vox salen de Moncloa \"sin información para el Consejo Europeo\" ni garantías de que no habrá indulto al exfiscal general",
+    "headline": "La 'dos' de Marlaska declara que informó al ministro de la situación en Ceuta los días previos a la invasión",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-moncloa",
-      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+      "id": "ceuta-marlaska",
+      "etiqueta": "Declaración de la número dos de Marlaska sobre la crisis de Ceuta"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
+    "headline": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-moncloa",
-      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+      "id": "fiscalia-europea-vox",
+      "etiqueta": "Investigación de la Fiscalía Europea a diputados de Vox por fondos de la UE"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+    "headline": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "udef-sede-vox",
-      "etiqueta": "La UDEF entra en la sede de Vox por la investigación a Buxadé"
+      "id": "alvise-detenidos",
+      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Cuerpo expresó sus dudas sobre la reapertura del AVE cuatro días antes",
-    "tematica": "Sociedad",
+    "headline": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ave-madrid-sevilla",
-      "etiqueta": "Reapertura del AVE Madrid-Sevilla tras el accidente"
+      "id": "ley-nietos-mexico",
+      "etiqueta": "Investigación en la Audiencia Nacional por irregularidades en México con la ley de nietos"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "El PP sale de Moncloa con las manos vacías: el Gobierno no le entrega ni un papel y pactan iniciar el traspaso el martes",
+    "headline": "El PP marca una primera línea roja a Vox tras el escándalo de los fondos europeos",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-moncloa",
-      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+      "id": "pp-linea-roja-vox",
+      "etiqueta": "El PP marca una línea roja a Vox tras el escándalo de los fondos europeos"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Europarlamentarios del PP deberán decidir si levantan la inmunidad a Buxadé y pondrán a prueba la alianza con Vox",
-    "tematica": "Política nacional",
+    "headline": "La Audiencia investiga irregularidades en México por la ley de nietos",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "inmunidad-buxade",
-      "etiqueta": "Decisión del PP europeo sobre la inmunidad de Buxadé"
+      "id": "ley-nietos-mexico",
+      "etiqueta": "Investigación en la Audiencia Nacional por irregularidades en México con la ley de nietos"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "La reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
+    "headline": "La número dos de Marlaska dice a la jueza que sus decisiones sobre la gestión de la crisis de Ceuta las \"compartió\" con el ministro",
     "tematica": "Política nacional",
     "historia": {
-      "id": "traspaso-moncloa",
-      "etiqueta": "Reunión en Moncloa para el traspaso de poderes con PP y Vox"
+      "id": "ceuta-marlaska",
+      "etiqueta": "Declaración de la número dos de Marlaska sobre la crisis de Ceuta"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de contratos",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "udef-sede-vox",
-      "etiqueta": "La UDEF entra en la sede de Vox por la investigación a Buxadé"
+      "id": "puigdemont-acta",
+      "etiqueta": "Puigdemont deja su acta de diputado en el Parlament"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su página web",
-    "tematica": "Sociedad",
+    "headline": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ciberataque-agencia-tributaria",
-      "etiqueta": "Acceso masivo no autorizado a datos de la Agencia Tributaria"
+      "id": "alvise-detenidos",
+      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Ciberataque en Hacienda: la Agencia Tributaria reconoce que sufrió en su web \"consultas masivas no autorizadas\" de datos personales",
+    "headline": "Casi la mitad de los alumnos catalanes de 2º de ESO no entiende las expresiones en sentido figurado",
     "tematica": "Sociedad",
     "historia": {
-      "id": "ciberataque-agencia-tributaria",
-      "etiqueta": "Acceso masivo no autorizado a datos de la Agencia Tributaria"
+      "id": "eso-catalan-comprension",
+      "etiqueta": "Alumnos catalanes de 2º de ESO y comprensión de expresiones figuradas"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "La Fiscalía Europea investiga a Vox por delitos de fraude al presupuesto de la UE, malversación y falsedad documental",
+    "headline": "La Policía detiene a tres empresarios en una operación contra el partido de Alvise Pérez por financiación ilegal",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "udef-sede-vox",
-      "etiqueta": "La UDEF entra en la sede de Vox por la investigación a Buxadé"
+      "id": "alvise-detenidos",
+      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "La jueza que debe decidir la extinción de la Fundación Francisco Franco suspende el proceso civil",
-    "tematica": "Tribunales y sucesos",
+    "headline": "PP y Vox negocian el poder sobre el terreno pantanoso de sus propios escándalos",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "fundacion-franco",
-      "etiqueta": "Suspensión del proceso de extinción de la Fundación Franco"
+      "id": "pp-vox-negociacion",
+      "etiqueta": "Negociación entre PP y Vox en medio de sus escándalos"
     },
     "clasificado": true
   }

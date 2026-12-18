@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "La 'dos' de Marlaska declara que informó al ministro de la situación en Ceuta los días previos a la invasión",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "ceuta-marlaska",
+      "etiqueta": "Declaración de la número dos de Marlaska sobre la crisis de Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "fiscalia-europea-vox",
+      "etiqueta": "Investigación de la Fiscalía Europea a diputados de Vox por fondos de la UE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "alvise-detenidos",
+      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "ley-nietos-mexico",
+      "etiqueta": "Investigación en la Audiencia Nacional por irregularidades en México con la ley de nietos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El PP marca una primera línea roja a Vox tras el escándalo de los fondos europeos",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-linea-roja-vox",
+      "etiqueta": "El PP marca una línea roja a Vox tras el escándalo de los fondos europeos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La Audiencia investiga irregularidades en México por la ley de nietos",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "ley-nietos-mexico",
+      "etiqueta": "Investigación en la Audiencia Nacional por irregularidades en México con la ley de nietos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La número dos de Marlaska dice a la jueza que sus decisiones sobre la gestión de la crisis de Ceuta las \"compartió\" con el ministro",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "ceuta-marlaska",
+      "etiqueta": "Declaración de la número dos de Marlaska sobre la crisis de Ceuta"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "puigdemont-acta",
+      "etiqueta": "Puigdemont deja su acta de diputado en el Parlament"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "alvise-detenidos",
+      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Casi la mitad de los alumnos catalanes de 2º de ESO no entiende las expresiones en sentido figurado",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "eso-catalan-comprension",
+      "etiqueta": "Alumnos catalanes de 2º de ESO y comprensión de expresiones figuradas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La Policía detiene a tres empresarios en una operación contra el partido de Alvise Pérez por financiación ilegal",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "alvise-detenidos",
+      "etiqueta": "Detenidos en una operación por la presunta financiación ilegal del partido de Alvise Pérez"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "PP y Vox negocian el poder sobre el terreno pantanoso de sus propios escándalos",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-negociacion",
+      "etiqueta": "Negociación entre PP y Vox en medio de sus escándalos"
+    },
+    "clasificado": true
+  }
+]
