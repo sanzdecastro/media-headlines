@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "La Policía despliega una operación en la barriada del Príncipe en Ceuta: busca en 'pisos patera' a invasores ocultos",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "ceuta-operacion-policial",
+      "etiqueta": "Operación policial en Ceuta contra pisos patera"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "illa-feijoo-cataluna",
+      "etiqueta": "Illa advierte a Feijóo sobre el respeto a Cataluña"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "argüello-remigracion",
+      "etiqueta": "Entrevista al presidente de los obispos sobre la remigración"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "José María Sánchez, diputado de Vox: \"Las facturas no se me retribuyen hasta que no las valida el Parlamento Europeo\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Más de 1.800 altos cargos  colocados a dedo pueden perder su puesto: exministros, imputados y aliados de Moncloa",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "altos-cargos-cese",
+      "etiqueta": "Altos cargos de libre designación que pueden perder su puesto"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El temporal golpea España con viento, lluvia y nieve: deja un herido y afecta a la Alta Velocidad entre Madrid y Andalucía",
+    "tematica": "Clima y medio ambiente",
+    "historia": {
+      "id": "temporal-diane",
+      "etiqueta": "Temporal Diane y afectación a la alta velocidad"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Rumanía acusa a Rusia de un ataque con drones a tres buques en aguas de un país de la OTAN",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "rumania-ataque-drones",
+      "etiqueta": "Rumanía acusa a Rusia de un ataque con drones a buques"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Opacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos”",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "ola-ciberataques",
+      "etiqueta": "Ola de ciberataques en España"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "¿De dónde viene lo que comemos en Navidad? Un viaje por la gran despensa de España",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "comida-navidad",
+      "etiqueta": "Origen de los alimentos de Navidad"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La hoja de ruta de Aliança Catalana en Barcelona: 18 años de padrón y \"dominio exhaustivo\" del catalán para acceder a un alquiler social o un piso público",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "aliança-catalana-barcelona",
+      "etiqueta": "Propuesta de Aliança Catalana sobre vivienda social en Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Vox convierte a Sánchez en su escudo ante las sospechas de corrupción y Feijóo blinda la negociación",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de Vox"
+    },
+    "clasificado": true
+  }
+]
