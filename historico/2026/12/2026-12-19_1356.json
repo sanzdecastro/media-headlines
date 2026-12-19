@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El Banco de España aflora una factura oculta de 3.300M que los últimos decretos sociales de Sánchez dejan a Feijóo",
+    "tematica": "Economía",
+    "historia": {
+      "id": "factura-decretos-sociales",
+      "etiqueta": "Factura de los decretos sociales del Gobierno según el Banco de España"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "hijas-zapatero-facturas",
+      "etiqueta": "Pagos a las hijas de Zapatero desde una empresa investigada"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "decreto-blindajes-economicos",
+      "etiqueta": "Decreto ley con medidas económicas urgentes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de la UE y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "José María Sánchez, diputado de Vox: \"Las facturas no se me retribuyen hasta que no las valida el Parlamento Europeo\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de la UE y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La banca, Aena, Renfe, Hacienda… por qué la semana negra de la ciberseguridad será la nueva normalidad",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "ciberataques-espana",
+      "etiqueta": "Ola de ciberataques en España"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Rafael Palacios explica qué ocurrirá con los ciberataques en España: \"Esto es solo la primera ola, ahora viene la segunda\"",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "ciberataques-espana",
+      "etiqueta": "Ola de ciberataques en España"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Los expertos temen una oleada de ciberestafas tras los últimos robos masivos de datos",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "ciberataques-espana",
+      "etiqueta": "Ola de ciberataques en España"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de la UE y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Seis de cada diez municipios beneficiados por la ley de barrios de Illa ya recibieron ayudas con Maragall",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "ley-barrios-maragall",
+      "etiqueta": "Ley de barrios de Illa y ayudas desde la etapa de Maragall"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "La hoja de ruta de Aliança Catalana en Barcelona: 18 años de padrón y \"dominio exhaustivo\" del catalán para acceder a un alquiler social o un piso público",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "aliança-catalana-barcelona",
+      "etiqueta": "Propuesta de Aliança Catalana sobre vivienda pública en Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Vox convierte a Sánchez en su escudo ante las sospechas de corrupción y Feijóo blinda la negociación",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-fiscalia-europea",
+      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de la UE y Vox"
+    },
+    "clasificado": true
+  }
+]
