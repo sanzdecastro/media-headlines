@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El PP estalla contra Sánchez: le acusa de ocultar información clave sobre Ceuta, los fondos europeos y el indulto al fiscal",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado por el Gobierno y Vox lo tacha de \"tomadura de pelo\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El PP reafirma su desconfianza en Sánchez: «El 99% de los documentos que nos han dado está en Internet»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "PP y Vox estallan por el traspaso: denuncian que Sánchez oculta \"todo lo que sabe\" y que la documentación recibida \"está en Internet\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El PP denuncia que el 98,9% de las páginas del traspaso de poderes está en internet y Vox habla de \"tomadura de pelo\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la Agencia Tributaria a Renfe y GLS",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "ciberataques",
+      "etiqueta": "Ola de ciberataques a empresas y administraciones antes de Navidad"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El Gobierno niega falta de transparencia tras las críticas de",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "PP y Vox se oponen al indulto al ex fiscal general y tachan de “tomadura de pelo” la información oficial del Ejecutivo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-fiscal-general",
+      "etiqueta": "Rechazo de PP y Vox al posible indulto al ex fiscal general"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Álex Letosa, psicólogo, sobre los regalos en Navidad: \"El niño hiperregalado es un niño que recibe más juguetes de los que tiene la capacidad de asumir\"",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "regalos-navidad-ninos",
+      "etiqueta": "Exceso de regalos de Navidad a los niños"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "De 'Kitchen' al 'caso ático': las causas judiciales que afectan al PP se aceleran de repente tras el 29N",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "causas-judiciales-pp",
+      "etiqueta": "Aceleración de las causas judiciales que afectan al PP"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Anatomía de una reconstrucción: la izquierda ante la autocrítica y el reto de volver a ilusionar",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "izquierda-reconstruccion",
+      "etiqueta": "La izquierda ante la autocrítica tras el 29N"
+    },
+    "clasificado": true
+  }
+]

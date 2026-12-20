@@ -2,110 +2,110 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El Gobierno dijo en un informe al Congreso en 2023 que \"sólo había resuelto denegaciones de indulto\" por \"estar en funciones\"",
+    "headline": "El PP estalla contra Sánchez: le acusa de ocultar información clave sobre Ceuta, los fondos europeos y el indulto al fiscal",
     "tematica": "Política nacional",
     "historia": {
-      "id": "indulto-fiscal-general",
-      "etiqueta": "Indulto al ex fiscal general del Estado"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
+    "headline": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado por el Gobierno y Vox lo tacha de \"tomadura de pelo\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "negociacion-pp-vox",
-      "etiqueta": "Negociaciones entre PP y Vox"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+    "headline": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
     "tematica": "Política nacional",
     "historia": {
-      "id": "indulto-fiscal-general",
-      "etiqueta": "Indulto al ex fiscal general del Estado"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Juristas próximos a Feijóo aconsejan renovar el Constitucional cuanto antes",
+    "headline": "El PP reafirma su desconfianza en Sánchez: «El 99% de los documentos que nos han dado está en Internet»",
     "tematica": "Política nacional",
     "historia": {
-      "id": "renovacion-constitucional",
-      "etiqueta": "Renovación del Tribunal Constitucional"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "La batalla soterrada por el control del PSOE: tres facciones y una decisión que lo cambia todo",
+    "headline": "PP y Vox estallan por el traspaso: denuncian que Sánchez oculta \"todo lo que sabe\" y que la documentación recibida \"está en Internet\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "futuro-psoe-sucesion",
-      "etiqueta": "Sucesión de Sánchez y futuro del PSOE"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Fieles a Pedro Sánchez, históricos, barones, alcaldes y críticos luchan en la galaxia Ferraz por dominar el postsanchismo",
+    "headline": "El PP denuncia que el 98,9% de las páginas del traspaso de poderes está en internet y Vox habla de \"tomadura de pelo\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "futuro-psoe-sucesion",
-      "etiqueta": "Sucesión de Sánchez y futuro del PSOE"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Los \"narcoestibadores\", pieza clave en la entrada de droga en España: \"El Estado no actúa por temor a una huelga de puertos\"",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Avalancha de ciberataques a las puertas de la Navidad donde todos son objetivo: de Redsys y la Agencia Tributaria a Renfe y GLS",
+    "tematica": "Ciencia y tecnología",
     "historia": {
-      "id": "narcoestibadores",
-      "etiqueta": "Narcoestibadores y entrada de droga en puertos"
+      "id": "ciberataques",
+      "etiqueta": "Ola de ciberataques a empresas y administraciones antes de Navidad"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
-    "tematica": "Economía",
+    "headline": "El Gobierno niega falta de transparencia tras las críticas de",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "desvio-presupuestario",
-      "etiqueta": "Desvío presupuestario que hereda el nuevo gobierno"
+      "id": "traspaso-documentos",
+      "etiqueta": "Queja de PP y Vox por los documentos del traspaso de poderes del Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "La guerra sucia del PP contra el independentismo y Podemos sigue impune tras la sentencia de Kitchen",
-    "tematica": "Tribunales y sucesos",
+    "headline": "PP y Vox se oponen al indulto al ex fiscal general y tachan de “tomadura de pelo” la información oficial del Ejecutivo",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "kitchen-impunidad",
-      "etiqueta": "Causas judiciales del PP y caso Kitchen"
+      "id": "indulto-fiscal-general",
+      "etiqueta": "Rechazo de PP y Vox al posible indulto al ex fiscal general"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Barcelona climatizará 30 colegios en 2027 aunque no llegarán a tiempo para los meses de calor",
+    "headline": "Álex Letosa, psicólogo, sobre los regalos en Navidad: \"El niño hiperregalado es un niño que recibe más juguetes de los que tiene la capacidad de asumir\"",
     "tematica": "Sociedad",
     "historia": {
-      "id": "climatizacion-colegios-barcelona",
-      "etiqueta": "Climatización de colegios en Barcelona"
+      "id": "regalos-navidad-ninos",
+      "etiqueta": "Exceso de regalos de Navidad a los niños"
     },
     "clasificado": true
   },
@@ -115,8 +115,8 @@
     "headline": "De 'Kitchen' al 'caso ático': las causas judiciales que afectan al PP se aceleran de repente tras el 29N",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "kitchen-impunidad",
-      "etiqueta": "Causas judiciales del PP y caso Kitchen"
+      "id": "causas-judiciales-pp",
+      "etiqueta": "Aceleración de las causas judiciales que afectan al PP"
     },
     "clasificado": true
   },
@@ -126,8 +126,8 @@
     "headline": "Anatomía de una reconstrucción: la izquierda ante la autocrítica y el reto de volver a ilusionar",
     "tematica": "Política nacional",
     "historia": {
-      "id": "izquierda-autocritica",
-      "etiqueta": "Reconstrucción de la izquierda tras el 29N"
+      "id": "izquierda-reconstruccion",
+      "etiqueta": "La izquierda ante la autocrítica tras el 29N"
     },
     "clasificado": true
   }
