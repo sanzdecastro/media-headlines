@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El Gobierno dijo en un informe al Congreso en 2023 que \"sólo había resuelto denegaciones de indulto\" por \"estar en funciones\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-fiscal-general",
+      "etiqueta": "Indulto al ex fiscal general del Estado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "negociacion-pp-vox",
+      "etiqueta": "Negociaciones entre PP y Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-fiscal-general",
+      "etiqueta": "Indulto al ex fiscal general del Estado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Juristas próximos a Feijóo aconsejan renovar el Constitucional cuanto antes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "renovacion-constitucional",
+      "etiqueta": "Renovación del Tribunal Constitucional"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "La batalla soterrada por el control del PSOE: tres facciones y una decisión que lo cambia todo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "futuro-psoe-sucesion",
+      "etiqueta": "Sucesión de Sánchez y futuro del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Fieles a Pedro Sánchez, históricos, barones, alcaldes y críticos luchan en la galaxia Ferraz por dominar el postsanchismo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "futuro-psoe-sucesion",
+      "etiqueta": "Sucesión de Sánchez y futuro del PSOE"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Los \"narcoestibadores\", pieza clave en la entrada de droga en España: \"El Estado no actúa por temor a una huelga de puertos\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "narcoestibadores",
+      "etiqueta": "Narcoestibadores y entrada de droga en puertos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+    "tematica": "Economía",
+    "historia": {
+      "id": "desvio-presupuestario",
+      "etiqueta": "Desvío presupuestario que hereda el nuevo gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "La guerra sucia del PP contra el independentismo y Podemos sigue impune tras la sentencia de Kitchen",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-impunidad",
+      "etiqueta": "Causas judiciales del PP y caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Barcelona climatizará 30 colegios en 2027 aunque no llegarán a tiempo para los meses de calor",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "climatizacion-colegios-barcelona",
+      "etiqueta": "Climatización de colegios en Barcelona"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "De 'Kitchen' al 'caso ático': las causas judiciales que afectan al PP se aceleran de repente tras el 29N",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "kitchen-impunidad",
+      "etiqueta": "Causas judiciales del PP y caso Kitchen"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Anatomía de una reconstrucción: la izquierda ante la autocrítica y el reto de volver a ilusionar",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "izquierda-autocritica",
+      "etiqueta": "Reconstrucción de la izquierda tras el 29N"
+    },
+    "clasificado": true
+  }
+]

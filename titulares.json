@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "La Policía despliega una operación en la barriada del Príncipe en Ceuta: busca en 'pisos patera' a invasores ocultos",
-    "tematica": "Sociedad",
+    "headline": "El Gobierno dijo en un informe al Congreso en 2023 que \"sólo había resuelto denegaciones de indulto\" por \"estar en funciones\"",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "ceuta-operacion-policial",
-      "etiqueta": "Operación policial en Ceuta contra pisos patera"
+      "id": "indulto-fiscal-general",
+      "etiqueta": "Indulto al ex fiscal general del Estado"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+    "headline": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "illa-feijoo-cataluna",
-      "etiqueta": "Illa advierte a Feijóo sobre el respeto a Cataluña"
+      "id": "negociacion-pp-vox",
+      "etiqueta": "Negociaciones entre PP y Vox"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
-    "tematica": "Sociedad",
+    "headline": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "argüello-remigracion",
-      "etiqueta": "Entrevista al presidente de los obispos sobre la remigración"
+      "id": "indulto-fiscal-general",
+      "etiqueta": "Indulto al ex fiscal general del Estado"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+    "headline": "Juristas próximos a Feijóo aconsejan renovar el Constitucional cuanto antes",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-fiscalia-europea",
-      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de Vox"
+      "id": "renovacion-constitucional",
+      "etiqueta": "Renovación del Tribunal Constitucional"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "José María Sánchez, diputado de Vox: \"Las facturas no se me retribuyen hasta que no las valida el Parlamento Europeo\"",
+    "headline": "La batalla soterrada por el control del PSOE: tres facciones y una decisión que lo cambia todo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-fiscalia-europea",
-      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de Vox"
+      "id": "futuro-psoe-sucesion",
+      "etiqueta": "Sucesión de Sánchez y futuro del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Más de 1.800 altos cargos  colocados a dedo pueden perder su puesto: exministros, imputados y aliados de Moncloa",
+    "headline": "Fieles a Pedro Sánchez, históricos, barones, alcaldes y críticos luchan en la galaxia Ferraz por dominar el postsanchismo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "altos-cargos-cese",
-      "etiqueta": "Altos cargos de libre designación que pueden perder su puesto"
+      "id": "futuro-psoe-sucesion",
+      "etiqueta": "Sucesión de Sánchez y futuro del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "El temporal golpea España con viento, lluvia y nieve: deja un herido y afecta a la Alta Velocidad entre Madrid y Andalucía",
-    "tematica": "Clima y medio ambiente",
+    "headline": "Los \"narcoestibadores\", pieza clave en la entrada de droga en España: \"El Estado no actúa por temor a una huelga de puertos\"",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "temporal-diane",
-      "etiqueta": "Temporal Diane y afectación a la alta velocidad"
+      "id": "narcoestibadores",
+      "etiqueta": "Narcoestibadores y entrada de droga en puertos"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Rumanía acusa a Rusia de un ataque con drones a tres buques en aguas de un país de la OTAN",
-    "tematica": "Internacional",
+    "headline": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+    "tematica": "Economía",
     "historia": {
-      "id": "rumania-ataque-drones",
-      "etiqueta": "Rumanía acusa a Rusia de un ataque con drones a buques"
+      "id": "desvio-presupuestario",
+      "etiqueta": "Desvío presupuestario que hereda el nuevo gobierno"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Opacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos”",
-    "tematica": "Ciencia y tecnología",
+    "headline": "La guerra sucia del PP contra el independentismo y Podemos sigue impune tras la sentencia de Kitchen",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ola-ciberataques",
-      "etiqueta": "Ola de ciberataques en España"
+      "id": "kitchen-impunidad",
+      "etiqueta": "Causas judiciales del PP y caso Kitchen"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "¿De dónde viene lo que comemos en Navidad? Un viaje por la gran despensa de España",
+    "headline": "Barcelona climatizará 30 colegios en 2027 aunque no llegarán a tiempo para los meses de calor",
     "tematica": "Sociedad",
     "historia": {
-      "id": "comida-navidad",
-      "etiqueta": "Origen de los alimentos de Navidad"
+      "id": "climatizacion-colegios-barcelona",
+      "etiqueta": "Climatización de colegios en Barcelona"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "La hoja de ruta de Aliança Catalana en Barcelona: 18 años de padrón y \"dominio exhaustivo\" del catalán para acceder a un alquiler social o un piso público",
-    "tematica": "Política nacional",
+    "headline": "De 'Kitchen' al 'caso ático': las causas judiciales que afectan al PP se aceleran de repente tras el 29N",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "aliança-catalana-barcelona",
-      "etiqueta": "Propuesta de Aliança Catalana sobre vivienda social en Barcelona"
+      "id": "kitchen-impunidad",
+      "etiqueta": "Causas judiciales del PP y caso Kitchen"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Vox convierte a Sánchez en su escudo ante las sospechas de corrupción y Feijóo blinda la negociación",
+    "headline": "Anatomía de una reconstrucción: la izquierda ante la autocrítica y el reto de volver a ilusionar",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-fiscalia-europea",
-      "etiqueta": "Investigación de la Fiscalía Europea sobre fondos de Vox"
+      "id": "izquierda-autocritica",
+      "etiqueta": "Reconstrucción de la izquierda tras el 29N"
     },
     "clasificado": true
   }
