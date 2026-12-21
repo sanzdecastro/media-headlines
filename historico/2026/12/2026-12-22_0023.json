@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El pacto Feijóo-Abascal para que el PP presida las cámaras aboca a un Gobierno con Vox en alguno de los ministerios clave",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Indignación en el Tribunal Supremo por el indulto a Álvaro García Ortiz: \"Es una aberración\"",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El Gobierno justifica el indulto a García Ortiz en la \"desproporción\" de la pena y en que las filtraciones son frecuentes",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Bolaños avisó a la prensa antes que a Génova sobre el indulto y el PP estalla por la falta de información",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El PP presidirá el Congreso y el Senado tras un pacto con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El PP presidirá el Congreso y el Senado tras su primer acuerdo con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "PP y PSOE mantienen intacto su monopolio sobre las presidencias de las Cortes desde 1982",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "El Gobierno en funciones pide al PP \"respeto\" al indulto de García Ortiz",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El Gobierno indulta al ex fiscal general del Estado “por razones de justicia y equidad”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  }
+]

@@ -2,44 +2,44 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Sánchez indulta a García Ortiz por el \"daño reputacional\" que ha sufrido, falseando los hechos probados por el Supremo",
+    "headline": "El pacto Feijóo-Abascal para que el PP presida las cámaras aboca a un Gobierno con Vox en alguno de los ministerios clave",
     "tematica": "Política nacional",
     "historia": {
-      "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
-    "tematica": "Política nacional",
+    "headline": "Indignación en el Tribunal Supremo por el indulto a Álvaro García Ortiz: \"Es una aberración\"",
+    "tematica": "Tribunales y sucesos",
     "historia": {
       "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+    "headline": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El Gobierno justifica el indulto a García Ortiz por motivos de «equidad» y «desproporción» de la condena",
+    "headline": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
@@ -47,32 +47,32 @@
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
     "headline": "El Gobierno justifica el indulto a García Ortiz en la \"desproporción\" de la pena y en que las filtraciones son frecuentes",
-    "tematica": "Política nacional",
+    "tematica": "Tribunales y sucesos",
     "historia": {
       "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "El exnovio de Ayuso recurrirá el indulto del fiscal general y provocará que el caso vuelva al TS",
+    "headline": "Bolaños avisó a la prensa antes que a Génova sobre el indulto y el PP estalla por la falta de información",
     "tematica": "Política nacional",
     "historia": {
       "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
+    "headline": "El PP presidirá el Congreso y el Senado tras un pacto con Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
@@ -82,8 +82,8 @@
     "headline": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-presidencias-congreso-senado",
-      "etiqueta": "Acuerdo PP-Vox para las presidencias del Congreso y el Senado"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
@@ -93,30 +93,30 @@
     "headline": "El PP presidirá el Congreso y el Senado tras su primer acuerdo con Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "pp-presidencias-congreso-senado",
-      "etiqueta": "Acuerdo PP-Vox para las presidencias del Congreso y el Senado"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Descuentos en la gasolina, protección frente a opas y moratoria contable: las claves del triple escudo a familias y empresas que queda en manos de PP y Vox",
-    "tematica": "Economía",
+    "headline": "PP y PSOE mantienen intacto su monopolio sobre las presidencias de las Cortes desde 1982",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "triple-escudo-economico",
-      "etiqueta": "Prórroga del triple escudo económico a familias y empresas"
+      "id": "pp-vox-mesas",
+      "etiqueta": "Acuerdo PP-Vox para presidir el Congreso y el Senado"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "El Gobierno indulta al ex fiscal general por \"razones de justicia y equidad\"",
+    "headline": "El Gobierno en funciones pide al PP \"respeto\" al indulto de García Ortiz",
     "tematica": "Política nacional",
     "historia": {
       "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
     },
     "clasificado": true
   },
@@ -127,7 +127,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "indulto-garcia-ortiz",
-      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+      "etiqueta": "Indulto del Gobierno al ex fiscal general García Ortiz"
     },
     "clasificado": true
   }
