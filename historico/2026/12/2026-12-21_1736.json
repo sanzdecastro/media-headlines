@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Sánchez indulta a García Ortiz por el \"daño reputacional\" que ha sufrido, falseando los hechos probados por el Supremo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El Gobierno justifica el indulto a García Ortiz por motivos de «equidad» y «desproporción» de la condena",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El Gobierno justifica el indulto a García Ortiz en la \"desproporción\" de la pena y en que las filtraciones son frecuentes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El exnovio de Ayuso recurrirá el indulto del fiscal general y provocará que el caso vuelva al TS",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio del Ministerio Fiscal\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-presidencias-congreso-senado",
+      "etiqueta": "Acuerdo PP-Vox para las presidencias del Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El PP presidirá el Congreso y el Senado tras su primer acuerdo con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-presidencias-congreso-senado",
+      "etiqueta": "Acuerdo PP-Vox para las presidencias del Congreso y el Senado"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Descuentos en la gasolina, protección frente a opas y moratoria contable: las claves del triple escudo a familias y empresas que queda en manos de PP y Vox",
+    "tematica": "Economía",
+    "historia": {
+      "id": "triple-escudo-economico",
+      "etiqueta": "Prórroga del triple escudo económico a familias y empresas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "El Gobierno indulta al ex fiscal general por \"razones de justicia y equidad\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El Gobierno indulta al ex fiscal general del Estado “por razones de justicia y equidad”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "indulto-garcia-ortiz",
+      "etiqueta": "El Gobierno indulta al ex fiscal general García Ortiz"
+    },
+    "clasificado": true
+  }
+]
