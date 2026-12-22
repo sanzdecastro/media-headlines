@@ -24,11 +24,11 @@
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
-    "tematica": "Sociedad",
+    "headline": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "gordo-loteria",
-      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+      "id": "cayetana-congreso",
+      "etiqueta": "Cayetana Álvarez de Toledo será presidenta del Congreso"
     },
     "clasificado": true
   },
@@ -79,7 +79,7 @@
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "El 11076, el Gordo de la Lotería de Navidad, deja 800 millones de euros en Aranda de Duero",
+    "headline": "Aranda del Duero reparte 802 millones del Gordo de Navidad",
     "tematica": "Sociedad",
     "historia": {
       "id": "gordo-loteria",
@@ -93,19 +93,19 @@
     "headline": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
     "tematica": "Política nacional",
     "historia": {
-      "id": "presidencia-congreso-cayetana",
-      "etiqueta": "Cayetana Álvarez de Toledo presidirá el Congreso"
+      "id": "cayetana-congreso",
+      "etiqueta": "Cayetana Álvarez de Toledo será presidenta del Congreso"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Pedro, el 'héroe' de la empresa Michelin que pidió comprar el número del Gordo de la Lotería que regó con 800 millones Aranda de Duero",
+    "headline": "Renfe y Adif han ejecutado menos de la mitad del plan de Rodalies",
     "tematica": "Sociedad",
     "historia": {
-      "id": "gordo-loteria",
-      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+      "id": "rodalies-plan",
+      "etiqueta": "Renfe y Adif han ejecutado menos de la mitad del plan de Rodalies"
     },
     "clasificado": true
   },
@@ -115,8 +115,8 @@
     "headline": "El PP propone a Cayetana Álvarez de Toledo para presidir el Congreso",
     "tematica": "Política nacional",
     "historia": {
-      "id": "presidencia-congreso-cayetana",
-      "etiqueta": "Cayetana Álvarez de Toledo presidirá el Congreso"
+      "id": "cayetana-congreso",
+      "etiqueta": "Cayetana Álvarez de Toledo será presidenta del Congreso"
     },
     "clasificado": true
   },
@@ -126,8 +126,8 @@
     "headline": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
     "tematica": "Política nacional",
     "historia": {
-      "id": "presidencia-congreso-cayetana",
-      "etiqueta": "Cayetana Álvarez de Toledo presidirá el Congreso"
+      "id": "cayetana-congreso",
+      "etiqueta": "Cayetana Álvarez de Toledo será presidenta del Congreso"
     },
     "clasificado": true
   }
