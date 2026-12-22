@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El Gordo reparte más de 800M en Aranda de Duero: el 11.076 salió de la fecha de cumpleaños de un empleado de Michelín",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El 11.076, el Gordo que ha desatado la locura en Aranda de Duero y esconde una sorpresa",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El 11076 sonríe a Aranda de Duero y el Gordo deja más de 800 millones",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El Gordo de la Lotería de Navidad 2026: 11076",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "11076: el Gordo del sorteo de la lotería de la Navidad",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El 11076 lleva el Gordo a Aranda y desata la locura",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El 11076, el Gordo de la Lotería de Navidad, deja 800 millones de euros en Aranda de Duero",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "presidencia-congreso-cayetana",
+      "etiqueta": "Cayetana Álvarez de Toledo presidirá el Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Pedro, el 'héroe' de la empresa Michelin que pidió comprar el número del Gordo de la Lotería que regó con 800 millones Aranda de Duero",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "gordo-loteria",
+      "etiqueta": "El Gordo de la Lotería de Navidad 2026 (11076) cae en Aranda de Duero"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "El PP propone a Cayetana Álvarez de Toledo para presidir el Congreso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "presidencia-congreso-cayetana",
+      "etiqueta": "Cayetana Álvarez de Toledo presidirá el Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "presidencia-congreso-cayetana",
+      "etiqueta": "Cayetana Álvarez de Toledo presidirá el Congreso"
+    },
+    "clasificado": true
+  }
+]
