@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Felipe VI celebrará el lunes y martes, 28 y 29 de diciembre, la ronda de consultas con los partidos de cara a la investidura",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "consultas-rey",
+      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "consultas-rey",
+      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-congreso",
+      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Álvarez de Toledo enmienda a Armengol, promete derribar muros y un Congreso independiente",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-congreso",
+      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El Rey mantendrá la ronda de consultas el 28 y 29 de diciembre",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "consultas-rey",
+      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Álvarez de Toledo promete regeneración y anticipa una guerra por los pinganillos en el Congreso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-congreso",
+      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mesa-congreso-letrado",
+      "etiqueta": "La Mesa del Congreso cesa al letrado mayor y plantea recortar asignaciones a los grupos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Álvarez de Toledo reivindica el uso del español y promete reformar el reglamento del Congreso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-congreso",
+      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin acuerdo entre PP y Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "consultas-rey",
+      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "PP y Vox se hacen con el control de la Mesa del Congreso en la apertura de la nueva legislatura",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mesa-congreso-pp-vox",
+      "etiqueta": "PP y Vox toman el control de la Mesa del Congreso al abrirse la legislatura"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "El expediente desconocido de la medalla del coronel Balas: Empleo lo condecoró saltándose el reglamento y sin explicar por qué",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "medalla-coronel-balas",
+      "etiqueta": "Expediente de la medalla del coronel Balas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-congreso",
+      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+    },
+    "clasificado": true
+  }
+]
