@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El Rey pide no \"normalizar el enfrentamiento\" tras el 29-N: \"Los jóvenes no os merecéis un país enfadado y dividido\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "El Rey llama a la \"concordia\" y al \"respeto\" a las puertas de la nueva etapa política",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "El Rey pide a las autoridades afrontar la inmigración \"dentro del marco jurídico, sin quebrar la convivencia\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El Rey llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Felipe VI reclama \"respeto y concordia\" ante el cambio de ciclo político y llama a \"superar las divisiones\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Felipe de Borbón olvida sus \"líneas rojas\" frente a los extremismos justo cuando la ultraderecha está a punto de llegar al poder",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Felipe VI recurre a la retórica de la amenaza migratoria y rebaja la alerta contra los extremismos",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
+    },
+    "clasificado": true
+  }
+]

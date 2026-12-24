@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
+    "headline": "El Rey pide no \"normalizar el enfrentamiento\" tras el 29-N: \"Los jóvenes no os merecéis un país enfadado y dividido\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "lenguas-cooficiales",
-      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Vox coloca a todos sus alfiles en posiciones destacadas y aumenta la incertidumbre sobre su futuro en el Gobierno",
+    "headline": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "vox-posiciones-congreso",
-      "etiqueta": "Vox ocupa posiciones destacadas en el Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+    "headline": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
     "tematica": "Política nacional",
     "historia": {
-      "id": "lenguas-cooficiales",
-      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Álvarez de Toledo inicia el plan del PP para «revertir» el sanchismo",
+    "headline": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alvarez-toledo-revertir-sanchismo",
-      "etiqueta": "Álvarez de Toledo inicia su etapa en la Presidencia del Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Cayetana Álvarez de Toledo agita el Congreso con la regeneración",
+    "headline": "El Rey llama a la \"concordia\" y al \"respeto\" a las puertas de la nueva etapa política",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alvarez-toledo-revertir-sanchismo",
-      "etiqueta": "Álvarez de Toledo inicia su etapa en la Presidencia del Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "La mayoría en el Congreso de PP y Vox amenaza con sacar al PNV y socios del PSOE de las primeras filas",
+    "headline": "El Rey pide a las autoridades afrontar la inmigración \"dentro del marco jurídico, sin quebrar la convivencia\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "primeras-filas-congreso",
-      "etiqueta": "PP y Vox quieren reordenar las primeras filas del Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Álvarez de Toledo viajará a Ucrania para trasladar el apoyo de España tras hablar con el presidente de su Parlamento",
+    "headline": "El Rey llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "viaje-ucrania",
-      "etiqueta": "Álvarez de Toledo anuncia un viaje a Ucrania"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+    "headline": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
     "tematica": "Política nacional",
     "historia": {
-      "id": "negociacion-pp-vox-investidura",
-      "etiqueta": "Negociaciones de PP y Vox para la investidura"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+    "headline": "El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "lenguas-cooficiales",
-      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "La Navidad de la Catalunya diversa: \"Somos musulmanes, pero también nos juntamos y comemos escudella\"",
-    "tematica": "Sociedad",
+    "headline": "Felipe VI reclama \"respeto y concordia\" ante el cambio de ciclo político y llama a \"superar las divisiones\"",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "navidad-catalunya-diversa",
-      "etiqueta": "La Navidad en la Catalunya diversa"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "España triplica las brechas de datos personales en 2026 con ciberataques cada vez más sofisticados",
-    "tematica": "Ciencia y tecnología",
+    "headline": "Felipe de Borbón olvida sus \"líneas rojas\" frente a los extremismos justo cuando la ultraderecha está a punto de llegar al poder",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "brechas-datos-ciberataques",
-      "etiqueta": "Aumentan las brechas de datos personales en España"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Felipe VI recurre a la retórica de la amenaza migratoria y rebaja la alerta contra los extremismos",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "plus-ultra-anticorrupcion",
-      "etiqueta": "Juez del caso Plus Ultra denuncia maniobras de Anticorrupción"
+      "id": "mensaje-navidad-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI"
     },
     "clasificado": true
   }
