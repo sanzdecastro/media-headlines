@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "lenguas-cooficiales",
+      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Vox coloca a todos sus alfiles en posiciones destacadas y aumenta la incertidumbre sobre su futuro en el Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "vox-posiciones-congreso",
+      "etiqueta": "Vox ocupa posiciones destacadas en el Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "lenguas-cooficiales",
+      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Álvarez de Toledo inicia el plan del PP para «revertir» el sanchismo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-revertir-sanchismo",
+      "etiqueta": "Álvarez de Toledo inicia su etapa en la Presidencia del Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Cayetana Álvarez de Toledo agita el Congreso con la regeneración",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "alvarez-toledo-revertir-sanchismo",
+      "etiqueta": "Álvarez de Toledo inicia su etapa en la Presidencia del Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "La mayoría en el Congreso de PP y Vox amenaza con sacar al PNV y socios del PSOE de las primeras filas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "primeras-filas-congreso",
+      "etiqueta": "PP y Vox quieren reordenar las primeras filas del Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Álvarez de Toledo viajará a Ucrania para trasladar el apoyo de España tras hablar con el presidente de su Parlamento",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "viaje-ucrania",
+      "etiqueta": "Álvarez de Toledo anuncia un viaje a Ucrania"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "negociacion-pp-vox-investidura",
+      "etiqueta": "Negociaciones de PP y Vox para la investidura"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "lenguas-cooficiales",
+      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "La Navidad de la Catalunya diversa: \"Somos musulmanes, pero también nos juntamos y comemos escudella\"",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "navidad-catalunya-diversa",
+      "etiqueta": "La Navidad en la Catalunya diversa"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "España triplica las brechas de datos personales en 2026 con ciberataques cada vez más sofisticados",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "brechas-datos-ciberataques",
+      "etiqueta": "Aumentan las brechas de datos personales en España"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "plus-ultra-anticorrupcion",
+      "etiqueta": "Juez del caso Plus Ultra denuncia maniobras de Anticorrupción"
+    },
+    "clasificado": true
+  }
+]

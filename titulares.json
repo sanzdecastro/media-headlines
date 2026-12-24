@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Felipe VI celebrará el lunes y martes, 28 y 29 de diciembre, la ronda de consultas con los partidos de cara a la investidura",
+    "headline": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-rey",
-      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+      "id": "lenguas-cooficiales",
+      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+    "headline": "Vox coloca a todos sus alfiles en posiciones destacadas y aumenta la incertidumbre sobre su futuro en el Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-rey",
-      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+      "id": "vox-posiciones-congreso",
+      "etiqueta": "Vox ocupa posiciones destacadas en el Congreso"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+    "headline": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alvarez-toledo-congreso",
-      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+      "id": "lenguas-cooficiales",
+      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Álvarez de Toledo enmienda a Armengol, promete derribar muros y un Congreso independiente",
+    "headline": "Álvarez de Toledo inicia el plan del PP para «revertir» el sanchismo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alvarez-toledo-congreso",
-      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+      "id": "alvarez-toledo-revertir-sanchismo",
+      "etiqueta": "Álvarez de Toledo inicia su etapa en la Presidencia del Congreso"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "El Rey mantendrá la ronda de consultas el 28 y 29 de diciembre",
+    "headline": "Cayetana Álvarez de Toledo agita el Congreso con la regeneración",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-rey",
-      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+      "id": "alvarez-toledo-revertir-sanchismo",
+      "etiqueta": "Álvarez de Toledo inicia su etapa en la Presidencia del Congreso"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Álvarez de Toledo promete regeneración y anticipa una guerra por los pinganillos en el Congreso",
+    "headline": "La mayoría en el Congreso de PP y Vox amenaza con sacar al PNV y socios del PSOE de las primeras filas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alvarez-toledo-congreso",
-      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+      "id": "primeras-filas-congreso",
+      "etiqueta": "PP y Vox quieren reordenar las primeras filas del Congreso"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
+    "headline": "Álvarez de Toledo viajará a Ucrania para trasladar el apoyo de España tras hablar con el presidente de su Parlamento",
     "tematica": "Política nacional",
     "historia": {
-      "id": "mesa-congreso-letrado",
-      "etiqueta": "La Mesa del Congreso cesa al letrado mayor y plantea recortar asignaciones a los grupos"
+      "id": "viaje-ucrania",
+      "etiqueta": "Álvarez de Toledo anuncia un viaje a Ucrania"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Álvarez de Toledo reivindica el uso del español y promete reformar el reglamento del Congreso",
+    "headline": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
     "tematica": "Política nacional",
     "historia": {
-      "id": "alvarez-toledo-congreso",
-      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+      "id": "negociacion-pp-vox-investidura",
+      "etiqueta": "Negociaciones de PP y Vox para la investidura"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin acuerdo entre PP y Vox",
+    "headline": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-rey",
-      "etiqueta": "El Rey convoca la ronda de consultas para la investidura el 28 y 29 de diciembre"
+      "id": "lenguas-cooficiales",
+      "etiqueta": "PP y Vox plantean eliminar las lenguas cooficiales en el Congreso"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "PP y Vox se hacen con el control de la Mesa del Congreso en la apertura de la nueva legislatura",
-    "tematica": "Política nacional",
+    "headline": "La Navidad de la Catalunya diversa: \"Somos musulmanes, pero también nos juntamos y comemos escudella\"",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "mesa-congreso-pp-vox",
-      "etiqueta": "PP y Vox toman el control de la Mesa del Congreso al abrirse la legislatura"
+      "id": "navidad-catalunya-diversa",
+      "etiqueta": "La Navidad en la Catalunya diversa"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "El expediente desconocido de la medalla del coronel Balas: Empleo lo condecoró saltándose el reglamento y sin explicar por qué",
-    "tematica": "Sociedad",
+    "headline": "España triplica las brechas de datos personales en 2026 con ciberataques cada vez más sofisticados",
+    "tematica": "Ciencia y tecnología",
     "historia": {
-      "id": "medalla-coronel-balas",
-      "etiqueta": "Expediente de la medalla del coronel Balas"
+      "id": "brechas-datos-ciberataques",
+      "etiqueta": "Aumentan las brechas de datos personales en España"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara",
-    "tematica": "Política nacional",
+    "headline": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "alvarez-toledo-congreso",
-      "etiqueta": "Álvarez de Toledo, nueva presidenta del Congreso, promete reformar el Reglamento"
+      "id": "plus-ultra-anticorrupcion",
+      "etiqueta": "Juez del caso Plus Ultra denuncia maniobras de Anticorrupción"
     },
     "clasificado": true
   }
