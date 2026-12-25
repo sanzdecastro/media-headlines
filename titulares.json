@@ -6,18 +6,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+    "headline": "El PSOE elude su responsabilidad ante el diagnóstico de Felipe VI",
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
@@ -28,18 +28,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+    "headline": "PP y PSOE abrazan el mensaje del Rey",
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
@@ -50,7 +50,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
@@ -61,7 +61,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
@@ -72,18 +72,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "El PP y el PSOE aplauden el discurso del Rey",
-    "tematica": "Política nacional",
+    "headline": "Iberia e Ikea se suman a la oleada de ciberataques de este diciembre",
+    "tematica": "Ciencia y tecnología",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "id": "ciberataques",
+      "etiqueta": "Ciberataques a Iberia e Ikea"
     },
     "clasificado": true
   },
@@ -94,18 +94,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "¿Quién une a la familia en Navidad cuando mueren los abuelos? \"Sin ellos, toca reinventar las fiestas\"",
+    "headline": "Miles de jóvenes celebran el 'macrobotellón de Navidad' en la calle Mandri de Barcelona",
     "tematica": "Sociedad",
     "historia": {
-      "id": "navidad-sin-abuelos",
-      "etiqueta": "Reinventar la Navidad tras la muerte de los abuelos"
+      "id": "botellon-mandri",
+      "etiqueta": "Macrobotellón de Navidad en la calle Mandri de Barcelona"
     },
     "clasificado": true
   },
@@ -127,7 +127,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
     },
     "clasificado": true
   }
