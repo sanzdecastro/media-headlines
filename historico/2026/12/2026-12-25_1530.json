@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El rey Felipe VI pide no \"normalizar el enfrentamiento\" tras el 29-N: \"Los jóvenes no os merecéis un país enfadado\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo y sus barones reivindican el discurso del Rey y la izquierda critica su \"equidistancia\" y \"complicidad con el poder\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "PP y PSOE comparten la llamada a la concordia de Felipe VI en pleno traspaso de poderes",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Felipe VI llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El PP y el PSOE aplauden el discurso del Rey",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El PP celebra el mensaje del rey pero obvia lo referente a la migración y el PSOE echa en falta que hable de violencia machista",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "¿Quién une a la familia en Navidad cuando mueren los abuelos? \"Sin ellos, toca reinventar las fiestas\"",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "navidad-sin-abuelos",
+      "etiqueta": "Reinventar la Navidad tras la muerte de los abuelos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Navidades bajo la amenaza del desahucio: cientos de familias no saben dónde empezarán el año",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "desahucios-navidad",
+      "etiqueta": "Familias amenazadas de desahucio en Navidad"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Felipe VI recurre a la retórica de la amenaza migratoria y rebaja la alerta contra los extremismos",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "discurso-rey",
+      "etiqueta": "Mensaje de Navidad del Rey Felipe VI y reacciones políticas"
+    },
+    "clasificado": true
+  }
+]
