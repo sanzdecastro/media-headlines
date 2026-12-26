@@ -6,40 +6,40 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "vox-ceuta-frontera",
-      "etiqueta": "Vox propone cerrar la frontera de Ceuta"
+      "etiqueta": "Propuesta de Vox de cerrar la frontera de Ceuta"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
-    "tematica": "Política nacional",
+    "headline": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
+    "tematica": "Internacional",
     "historia": {
-      "id": "psoe-sucesion-lider",
-      "etiqueta": "Elección del nuevo líder del PSOE"
+      "id": "eeuu-cuba",
+      "etiqueta": "Despliegue militar de EEUU cerca de Cuba"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
-    "tematica": "Tribunales y sucesos",
+    "headline": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+    "tematica": "Internacional",
     "historia": {
-      "id": "audiencia-cartas-eta",
-      "etiqueta": "La Audiencia Nacional y las cartas de perdón de presos de ETA"
+      "id": "eeuu-cuba",
+      "etiqueta": "Despliegue militar de EEUU cerca de Cuba"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El edil del PSOE detenido por el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Trump redobla la presión en Cuba con un buque de guerra a apenas 12 km de la isla",
+    "tematica": "Internacional",
     "historia": {
-      "id": "forestalia-edil-psoe",
-      "etiqueta": "Detención de un edil del PSOE por el caso Forestalia"
+      "id": "eeuu-cuba",
+      "etiqueta": "Despliegue militar de EEUU cerca de Cuba"
     },
     "clasificado": true
   },
@@ -49,7 +49,7 @@
     "headline": "Feijóo prepara un giro en la relación con el Rey que pone a prueba a Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-rey-vox",
+      "id": "feijoo-rey",
       "etiqueta": "Relación de Feijóo con el Rey y Vox"
     },
     "clasificado": true
@@ -60,7 +60,7 @@
     "headline": "Estrasburgo refuerza la capacidad de España para defender Ceuta y Melilla frente a injerencias migratorias de Marruecos",
     "tematica": "Política nacional",
     "historia": {
-      "id": "estrasburgo-ceuta-melilla",
+      "id": "ceuta-melilla-estrasburgo",
       "etiqueta": "Estrasburgo y la defensa de Ceuta y Melilla frente a Marruecos"
     },
     "clasificado": true
@@ -68,22 +68,22 @@
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Los pasajeros de un crucero captan un buque de guerra de EEUU frente a las costas de Cuba",
+    "headline": "Despliegue militar de EEUU frente a Cuba: avistan un barco de guerra con helicópteros como los empleados con Maduro",
     "tematica": "Internacional",
     "historia": {
-      "id": "buque-guerra-eeuu-cuba",
-      "etiqueta": "Buque de guerra de EEUU avistado frente a Cuba"
+      "id": "eeuu-cuba",
+      "etiqueta": "Despliegue militar de EEUU cerca de Cuba"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
-    "tematica": "Internacional",
+    "headline": "Illa aboga por reforzar el autogobierno y el catalán",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "rusia-ataca-kiev",
-      "etiqueta": "Rusia ataca Kiev tras la tregua navideña"
+      "id": "illa-autogobierno",
+      "etiqueta": "Illa promete reforzar el autogobierno y el catalán"
     },
     "clasificado": true
   },
@@ -93,30 +93,30 @@
     "headline": "EEUU redobla la amenaza de un ataque a Cuba con más presencia militar",
     "tematica": "Internacional",
     "historia": {
-      "id": "buque-guerra-eeuu-cuba",
-      "etiqueta": "Buque de guerra de EEUU avistado frente a Cuba"
+      "id": "eeuu-cuba",
+      "etiqueta": "Despliegue militar de EEUU cerca de Cuba"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Martina, la niña de 12 años que estudia Física y Matemáticas de nivel universitario: \"Mi talento es estudiar\"",
-    "tematica": "Sociedad",
+    "headline": "Illa tiende la mano a Feijóo para llegar a acuerdos, pero exige respeto por el autogobierno y el catalán",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "martina-nina-genio",
-      "etiqueta": "Niña de 12 años que estudia nivel universitario"
+      "id": "illa-autogobierno",
+      "etiqueta": "Illa promete reforzar el autogobierno y el catalán"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "\"Por favor, ChatGPT\": la IA resuelve mejor las tareas si le hablas de forma amable (y este es el motivo)",
-    "tematica": "Ciencia y tecnología",
+    "headline": "¿Dónde se moldean las ideas de Vox? De la escuela de la sobrina de Le Pen a los 'think tanks' de Orbán y Trump",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "chatgpt-amabilidad",
-      "etiqueta": "La IA rinde mejor si se le habla con amabilidad"
+      "id": "ideas-vox",
+      "etiqueta": "Origen de las ideas de Vox"
     },
     "clasificado": true
   },
@@ -126,8 +126,8 @@
     "headline": "Del juzgado a las urnas: el año judicial que remató al Gobierno y condenó a dos exministros",
     "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ano-judicial-2026",
-      "etiqueta": "Balance del año judicial 2026"
+      "id": "anio-judicial-2026",
+      "etiqueta": "Balance del año judicial y político de 2026"
     },
     "clasificado": true
   }
