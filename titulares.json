@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El rey Felipe VI pide no \"normalizar el enfrentamiento\" tras el 29-N: \"Los jóvenes no os merecéis un país enfadado\"",
+    "headline": "Vox propone cerrar la frontera de Ceuta hasta que se expulse a todos los invasores para que no \"entren más espías\" de Rabat",
     "tematica": "Política nacional",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "vox-ceuta-frontera",
+      "etiqueta": "Vox propone cerrar la frontera de Ceuta"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El PSOE elude su responsabilidad ante el diagnóstico de Felipe VI",
+    "headline": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "psoe-sucesion-lider",
+      "etiqueta": "Elección del nuevo líder del PSOE"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
-    "tematica": "Política nacional",
+    "headline": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "audiencia-cartas-eta",
+      "etiqueta": "La Audiencia Nacional y las cartas de perdón de presos de ETA"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "PP y PSOE abrazan el mensaje del Rey",
-    "tematica": "Política nacional",
+    "headline": "El edil del PSOE detenido por el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "forestalia-edil-psoe",
+      "etiqueta": "Detención de un edil del PSOE por el caso Forestalia"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo y sus barones reivindican el discurso del Rey y la izquierda critica su \"equidistancia\" y \"complicidad con el poder\"",
+    "headline": "Feijóo prepara un giro en la relación con el Rey que pone a prueba a Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "feijoo-rey-vox",
+      "etiqueta": "Relación de Feijóo con el Rey y Vox"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "PP y PSOE comparten la llamada a la concordia de Felipe VI en pleno traspaso de poderes",
+    "headline": "Estrasburgo refuerza la capacidad de España para defender Ceuta y Melilla frente a injerencias migratorias de Marruecos",
     "tematica": "Política nacional",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "estrasburgo-ceuta-melilla",
+      "etiqueta": "Estrasburgo y la defensa de Ceuta y Melilla frente a Marruecos"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Felipe VI llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\"",
-    "tematica": "Política nacional",
+    "headline": "Los pasajeros de un crucero captan un buque de guerra de EEUU frente a las costas de Cuba",
+    "tematica": "Internacional",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "buque-guerra-eeuu-cuba",
+      "etiqueta": "Buque de guerra de EEUU avistado frente a Cuba"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Iberia e Ikea se suman a la oleada de ciberataques de este diciembre",
-    "tematica": "Ciencia y tecnología",
+    "headline": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
+    "tematica": "Internacional",
     "historia": {
-      "id": "ciberataques",
-      "etiqueta": "Ciberataques a Iberia e Ikea"
+      "id": "rusia-ataca-kiev",
+      "etiqueta": "Rusia ataca Kiev tras la tregua navideña"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "El PP celebra el mensaje del rey pero obvia lo referente a la migración y el PSOE echa en falta que hable de violencia machista",
-    "tematica": "Política nacional",
+    "headline": "EEUU redobla la amenaza de un ataque a Cuba con más presencia militar",
+    "tematica": "Internacional",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "buque-guerra-eeuu-cuba",
+      "etiqueta": "Buque de guerra de EEUU avistado frente a Cuba"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Miles de jóvenes celebran el 'macrobotellón de Navidad' en la calle Mandri de Barcelona",
+    "headline": "Martina, la niña de 12 años que estudia Física y Matemáticas de nivel universitario: \"Mi talento es estudiar\"",
     "tematica": "Sociedad",
     "historia": {
-      "id": "botellon-mandri",
-      "etiqueta": "Macrobotellón de Navidad en la calle Mandri de Barcelona"
+      "id": "martina-nina-genio",
+      "etiqueta": "Niña de 12 años que estudia nivel universitario"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Navidades bajo la amenaza del desahucio: cientos de familias no saben dónde empezarán el año",
-    "tematica": "Sociedad",
+    "headline": "\"Por favor, ChatGPT\": la IA resuelve mejor las tareas si le hablas de forma amable (y este es el motivo)",
+    "tematica": "Ciencia y tecnología",
     "historia": {
-      "id": "desahucios-navidad",
-      "etiqueta": "Familias amenazadas de desahucio en Navidad"
+      "id": "chatgpt-amabilidad",
+      "etiqueta": "La IA rinde mejor si se le habla con amabilidad"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Felipe VI recurre a la retórica de la amenaza migratoria y rebaja la alerta contra los extremismos",
-    "tematica": "Política nacional",
+    "headline": "Del juzgado a las urnas: el año judicial que remató al Gobierno y condenó a dos exministros",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "discurso-rey",
-      "etiqueta": "Mensaje de Navidad del rey Felipe VI y reacciones políticas"
+      "id": "ano-judicial-2026",
+      "etiqueta": "Balance del año judicial 2026"
     },
     "clasificado": true
   }
