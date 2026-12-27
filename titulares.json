@@ -6,7 +6,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
@@ -17,7 +17,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
@@ -28,18 +28,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Unanimidad entre los juristas para limitar el indulto frente a la discrecionalidad del Gobierno",
+    "headline": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
     "tematica": "Política nacional",
     "historia": {
-      "id": "limitar-indulto",
-      "etiqueta": "Juristas y limitación del indulto"
+      "id": "feijoo-planton-rey",
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
@@ -50,7 +50,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
@@ -61,29 +61,29 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Feijóo pide a los partidos que no irán a la ronda del Rey que rectifiquen: \"No pueden disfrazar de rebeldía lo que es mala educación\"",
-    "tematica": "Política nacional",
+    "headline": "EEUU continúa concentrando fuerzas militares cerca de Cuba, incluidas algunas unidades que atacaron Venezuela",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "id": "eeuu-cuba",
+      "etiqueta": "EEUU concentra fuerzas militares cerca de Cuba"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo pide a los partidos que no irán a consultas con el Rey que  “reconsideren” su plante",
+    "headline": "Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
@@ -94,18 +94,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no irán a las consultas con el Rey que reconsideren su postura"
+      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "¿Dónde invertir en 2027? Los analistas auguran nuevos récords en Bolsa, tipos en el 3% y un año decisivo para la IA",
-    "tematica": "Economía",
+    "headline": "El Rey abrirá este lunes la ronda de consultas con la investidura de Feijóo encarrilada",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "inversion-2027",
-      "etiqueta": "Previsiones de inversión y bolsa para 2027"
+      "id": "rey-consultas-investidura",
+      "etiqueta": "El Rey abre la ronda de consultas con la investidura de Feijóo encarrilada"
     },
     "clasificado": true
   },
@@ -116,7 +116,7 @@
     "tematica": "Ciencia y tecnología",
     "historia": {
       "id": "ciberataques",
-      "etiqueta": "Auge de los ciberataques"
+      "etiqueta": "Ola de ciberataques y vulnerabilidad de las organizaciones"
     },
     "clasificado": true
   },
@@ -124,10 +124,10 @@
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
     "headline": "Uno de los impulsores de la ley de sefardíes del PP tramitó miles de nacionalizaciones desde su bufete",
-    "tematica": "Política nacional",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ley-sefardies",
-      "etiqueta": "Nacionalizaciones de sefardíes y ley del PP"
+      "id": "ley-sefardies-bufete",
+      "etiqueta": "Impulsor de la ley de sefardíes del PP tramitó nacionalizaciones desde su bufete"
     },
     "clasificado": true
   }
