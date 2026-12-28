@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Feijóo pide a los partidos separatistas que no den plantón al Rey: \"No se puede disfrazar de rebeldía la mala educación\"",
-    "tematica": "Política nacional",
+    "headline": "Trump advierte a Cuba de que dialogará \"un breve período\" pero amenaza con ir \"hasta el final\": \"No hemos terminado\"",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que lo reconsideren: \"No hay épica en la desconsideración\"",
-    "tematica": "Política nacional",
+    "headline": "Trump, tras los ataques a Cuba: \"No podíamos permitir que un régimen hostil tuviera drones y misiles\"",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
-    "tematica": "Política nacional",
+    "headline": "Ataque de EE UU a Cuba, en vivo | Trump califica la operación en Cuba de “absoluto éxito” y no descarta nuevos ataques",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
-    "tematica": "Política nacional",
+    "headline": "Trump da un ultimátum al castrismo y dice que el tiempo de negociar es muy limitado",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo pide a ERC, Bildu, Junts, BNG y Adelante Andalucía que \"reconsideren\" su plantón al Rey: \"Es mala educación\"",
-    "tematica": "Política nacional",
+    "headline": "Trump justifica el ataque y amenaza a Cuba con “una fuerza como nunca antes han visto” si el régimen responde",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al Rey a un día de que comiencen las consultas",
-    "tematica": "Política nacional",
+    "headline": "EEUU lanza un \"ataque de precisión\" en Cuba: las próximas horas serán claves para su futuro",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "EEUU continúa concentrando fuerzas militares cerca de Cuba, incluidas algunas unidades que atacaron Venezuela",
+    "headline": "Trump ofrece al castrismo una ventana para negociar tras su ataque contra la isla: \"Queremos una Cuba libre\"",
     "tematica": "Internacional",
     "historia": {
-      "id": "eeuu-cuba",
-      "etiqueta": "EEUU concentra fuerzas militares cerca de Cuba"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
-    "tematica": "Política nacional",
+    "headline": "Trump amenaza con nuevos ataques si el diálogo con Cuba no ofrece resultados “pronto”",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Feijóo carga contra los partidos que no irán a la ronda de consultas con Felipe VI: “Es mala educación”",
-    "tematica": "Política nacional",
+    "headline": "Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-planton-rey",
-      "etiqueta": "Feijóo pide a los partidos que no acudirán a las consultas con el Rey que reconsideren su plantón"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El Rey abrirá este lunes la ronda de consultas con la investidura de Feijóo encarrilada",
-    "tematica": "Política nacional",
+    "headline": "Los posibles intereses de Trump detrás de la ofensiva contra Cuba: turismo, negocio inmobiliario... y cobalto",
+    "tematica": "Internacional",
     "historia": {
-      "id": "rey-consultas-investidura",
-      "etiqueta": "El Rey abre la ronda de consultas con la investidura de Feijóo encarrilada"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "No se salva ni la NASA: por qué ninguna organización está a salvo en la nueva era del cibercrimen",
-    "tematica": "Ciencia y tecnología",
+    "headline": "Trump defiende el ataque y no descarta \"ir hasta el final\": \"Cuba será libre\"",
+    "tematica": "Internacional",
     "historia": {
-      "id": "ciberataques",
-      "etiqueta": "Ola de ciberataques y vulnerabilidad de las organizaciones"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Uno de los impulsores de la ley de sefardíes del PP tramitó miles de nacionalizaciones desde su bufete",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Trump anuncia que Estados Unidos ha atacado Cuba",
+    "tematica": "Internacional",
     "historia": {
-      "id": "ley-sefardies-bufete",
-      "etiqueta": "Impulsor de la ley de sefardíes del PP tramitó nacionalizaciones desde su bufete"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
     },
     "clasificado": true
   }
