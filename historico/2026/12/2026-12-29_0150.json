@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Trump advierte a Cuba de que dialogará \"un breve período\" pero amenaza con ir \"hasta el final\": \"No hemos terminado\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "EEUU busca a la desesperada 'una Delcy' cubana para la 'Cubastroika'",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Trump, dispuesto a llevar las negociaciones en persona con el régimen, advierte: «No hemos terminado aún»",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Díaz-Canel responde a Trump tras el ataque a Cuba: \"Jamás renunciaremos al derecho soberano a defendernos\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Trump advierte de nuevos ataques si Cuba no cede y Canel responde: \"Tenemos derecho a defendernos\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Trump ofrece al castrismo una ventana para negociar tras su ataque contra la isla: \"Queremos una Cuba libre\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Trump lanza un \"ataque de precisión\" contra Cuba y amenaza con una acción \"mucho más poderosa\" si La Habana responde: \"Harán lo que les digamos\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Trump no descarta \"ir hasta el final\" mientras Cuba \"jamás\" renunciará a defenderse",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Trump anuncia que Estados Unidos ha atacado Cuba",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de Estados Unidos a Cuba y reacciones"
+    },
+    "clasificado": true
+  }
+]
