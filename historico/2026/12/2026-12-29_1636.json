@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Feijóo, candidato a presidente: \"No la vamos a administrar. La mayoría rotunda que salió de las urnas la vamos a cumplir\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "El Rey designa a Feijóo como candidato a presidir el Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "rey-designa-feijoo",
+      "etiqueta": "El Rey propone a Feijóo como candidato a la investidura"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo sitúa su investidura antes del 15 de enero y apuesta por gobernar con Vox: \"Es la mejor fórmula\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Feijóo anuncia su investidura para la semana del 11 de enero y hablará con todos los partidos menos Bildu",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "Felipe VI designa como candidato a la Presidencia a Feijóo: el líder del PP propone la semana del 11 al 15 de enero para la investidura",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Feijóo quiere una investidura la semana del 11 de enero y a Vox dentro del Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Feijóo presiona a Abascal y pide a Álvarez de Toledo ser investido en la semana del 11 de enero",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Feijóo asegura que el pacto con Vox \"progresa adecuadamente\" y fija la investidura la semana del 11 de enero",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo se deshace en elogios hacia la \"seriedad\" de Vox y anuncia que no hablará con EH Bildu",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "investidura-feijoo",
+      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El rey propone a Feijóo como candidato a la investidura para la presidencia del Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "rey-designa-feijoo",
+      "etiqueta": "El Rey propone a Feijóo como candidato a la investidura"
+    },
+    "clasificado": true
+  }
+]
