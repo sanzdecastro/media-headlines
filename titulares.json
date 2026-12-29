@@ -2,110 +2,110 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Feijóo, candidato a presidente: \"No la vamos a administrar. La mayoría rotunda que salió de las urnas la vamos a cumplir\"",
+    "headline": "El debate de investidura de Feijóo se celebrará el 12 y 13 de enero: el líder del PP buscará formar coalición con Vox",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Feijóo plantea un debate de investidura para la semana del 11 de enero y que Vox entre en su Gobierno",
+    "headline": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Última hora de la actualidad política, en directo | Feijóo intentará cerrar un acuerdo con Vox para presentarse a la investidura la semana del 11 de enero",
+    "headline": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El Rey designa a Feijóo como candidato a presidir el Gobierno",
+    "headline": "El Rey designa a Feijóo como candidato y el debate de investidura será el 12 y 13 de enero",
     "tematica": "Política nacional",
     "historia": {
-      "id": "rey-designa-feijoo",
-      "etiqueta": "El Rey propone a Feijóo como candidato a la investidura"
+      "id": "investidura-feijoo",
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo sitúa su investidura antes del 15 de enero y apuesta por gobernar con Vox: \"Es la mejor fórmula\"",
+    "headline": "Feijóo fija su investidura el 12 y 13 de enero y apuesta por gobernar con Vox: \"Es la mejor fórmula\"",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Feijóo anuncia su investidura para la semana del 11 de enero y hablará con todos los partidos menos Bildu",
+    "headline": "La investidura de Feijóo será el 12 y 13 de enero y hablará con todos los partidos menos EH Bildu",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Felipe VI designa como candidato a la Presidencia a Feijóo: el líder del PP propone la semana del 11 al 15 de enero para la investidura",
+    "headline": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo quiere una investidura la semana del 11 de enero y a Vox dentro del Gobierno",
+    "headline": "Feijóo se fija como prioridad que Vox esté en el Gobierno para garantizar la estabilidad",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Feijóo presiona a Abascal y pide a Álvarez de Toledo ser investido en la semana del 11 de enero",
+    "headline": "Álvarez de Toledo convoca la investidura en la semana señalada por Feijóo: 12 y 13 de enero",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Feijóo asegura que el pacto con Vox \"progresa adecuadamente\" y fija la investidura la semana del 11 de enero",
+    "headline": "Feijóo apremia a Abascal con una investidura en dos semanas y presiona a Vox para que entre en el Gobierno",
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
@@ -116,18 +116,18 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "investidura-feijoo",
-      "etiqueta": "Feijóo fija su investidura para la semana del 11 de enero y negocia con Vox"
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El rey propone a Feijóo como candidato a la investidura para la presidencia del Gobierno",
+    "headline": "El debate de investidura de Feijóo será los días 12 y 13 de enero",
     "tematica": "Política nacional",
     "historia": {
-      "id": "rey-designa-feijoo",
-      "etiqueta": "El Rey propone a Feijóo como candidato a la investidura"
+      "id": "investidura-feijoo",
+      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
     },
     "clasificado": true
   }
