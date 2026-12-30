@@ -13,55 +13,55 @@
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+    "headline": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en un simbólico último viaje como presidente",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-vox-gobierno",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+    "headline": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
     "tematica": "Internacional",
     "historia": {
-      "id": "ataque-eeuu-cuba",
-      "etiqueta": "Ataque de EEUU contra Cuba"
+      "id": "cuba-ee-uu",
+      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Feijóo encara la recta final de la negociación con el rol de Vox aún por resolver",
-    "tematica": "Política nacional",
+    "headline": "Gobierno e Ibex se presentan a la gigafactoría europea de IA y dejan fuera del proyecto a Madrid",
+    "tematica": "Ciencia y tecnología",
     "historia": {
-      "id": "feijoo-vox-gobierno",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+      "id": "gigafactoria-ia",
+      "etiqueta": "Candidatura española a la gigafactoría europea de IA"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo apremia a Abascal para cerrar el acuerdo de Gobierno",
-    "tematica": "Política nacional",
+    "headline": "Trump busca el respaldo de sus aliados latinoamericanos para la ofensiva contra Cuba",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-vox-gobierno",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+      "id": "cuba-ee-uu",
+      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Sánchez recupera su agenda con la visita a la tumba de Azaña un día después de que Feijóo fije su investidura",
+    "headline": "Indignación en el exilio cubano por el apoyo del PSOE a la marcha contra el ataque: \"Se manifiestan por el régimen\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "sanchez-azana",
-      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+      "id": "psoe-marcha-cuba",
+      "etiqueta": "Apoyo del PSOE a una marcha contra el ataque a Cuba"
     },
     "clasificado": true
   },
@@ -71,52 +71,52 @@
     "headline": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-vox-gobierno",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Negociación entre PP y Vox para la investidura de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Laporta valorará este jueves el futuro de Sekulic tras el bochorno de Estambul",
+    "tematica": "Deportes",
     "historia": {
-      "id": "hacker-dgt",
-      "etiqueta": "Prisión para el hacker detenido por el ciberataque a la DGT"
+      "id": "sekulic-barca",
+      "etiqueta": "Derrota del Barça en Estambul y futuro de Sekulic"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría un acuerdo inminente",
-    "tematica": "Política nacional",
+    "headline": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: “No bastan conjeturas”",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "feijoo-vox-gobierno",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+      "id": "supremo-manos-limpias",
+      "etiqueta": "El Supremo rechaza imputar a Sánchez por la amnistía"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El juez manda a prisión al hacker chino que ha atacado a la DGT",
-    "tematica": "Tribunales y sucesos",
+    "headline": "ESPECIAL MULTIMEDIA | Resumen del año: 26 latidos del 2026",
+    "tematica": "Otros",
     "historia": {
-      "id": "hacker-dgt",
-      "etiqueta": "Prisión para el hacker detenido por el ciberataque a la DGT"
+      "id": "resumen-2026",
+      "etiqueta": "Resumen del año 2026"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Feijóo aún respira por la herida de su investidura fallida de 2023 y reclama \"concordia\" entre ataques a Sánchez",
-    "tematica": "Política nacional",
+    "headline": "Díaz-Canel: \"Cuba no se arrodillará\"",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-investidura-concordia",
-      "etiqueta": "Feijóo ante su investidura y su llamada a la concordia"
+      "id": "cuba-ee-uu",
+      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
     },
     "clasificado": true
   },
@@ -126,8 +126,8 @@
     "headline": "Feijóo ya tiene fecha para su investidura, pero no un pacto de Gobierno con Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "feijoo-vox-gobierno",
-      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Negociación entre PP y Vox para la investidura de Feijóo"
     },
     "clasificado": true
   }

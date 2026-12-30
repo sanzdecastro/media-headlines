@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en un simbólico último viaje como presidente",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-ee-uu",
+      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Gobierno e Ibex se presentan a la gigafactoría europea de IA y dejan fuera del proyecto a Madrid",
+    "tematica": "Ciencia y tecnología",
+    "historia": {
+      "id": "gigafactoria-ia",
+      "etiqueta": "Candidatura española a la gigafactoría europea de IA"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Trump busca el respaldo de sus aliados latinoamericanos para la ofensiva contra Cuba",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-ee-uu",
+      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Indignación en el exilio cubano por el apoyo del PSOE a la marcha contra el ataque: \"Se manifiestan por el régimen\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "psoe-marcha-cuba",
+      "etiqueta": "Apoyo del PSOE a una marcha contra el ataque a Cuba"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Negociación entre PP y Vox para la investidura de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Laporta valorará este jueves el futuro de Sekulic tras el bochorno de Estambul",
+    "tematica": "Deportes",
+    "historia": {
+      "id": "sekulic-barca",
+      "etiqueta": "Derrota del Barça en Estambul y futuro de Sekulic"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: “No bastan conjeturas”",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "supremo-manos-limpias",
+      "etiqueta": "El Supremo rechaza imputar a Sánchez por la amnistía"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "ESPECIAL MULTIMEDIA | Resumen del año: 26 latidos del 2026",
+    "tematica": "Otros",
+    "historia": {
+      "id": "resumen-2026",
+      "etiqueta": "Resumen del año 2026"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Díaz-Canel: \"Cuba no se arrodillará\"",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-ee-uu",
+      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Feijóo ya tiene fecha para su investidura, pero no un pacto de Gobierno con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pp-vox-acuerdo",
+      "etiqueta": "Negociación entre PP y Vox para la investidura de Feijóo"
+    },
+    "clasificado": true
+  }
+]
