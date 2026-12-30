@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de EEUU contra Cuba"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo encara la recta final de la negociación con el rol de Vox aún por resolver",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Feijóo apremia a Abascal para cerrar el acuerdo de Gobierno",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "Sánchez recupera su agenda con la visita a la tumba de Azaña un día después de que Feijóo fije su investidura",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "hacker-dgt",
+      "etiqueta": "Prisión para el hacker detenido por el ciberataque a la DGT"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría un acuerdo inminente",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "El juez manda a prisión al hacker chino que ha atacado a la DGT",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "hacker-dgt",
+      "etiqueta": "Prisión para el hacker detenido por el ciberataque a la DGT"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Feijóo aún respira por la herida de su investidura fallida de 2023 y reclama \"concordia\" entre ataques a Sánchez",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-investidura-concordia",
+      "etiqueta": "Feijóo ante su investidura y su llamada a la concordia"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "Feijóo ya tiene fecha para su investidura, pero no un pacto de Gobierno con Vox",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
+    },
+    "clasificado": true
+  }
+]

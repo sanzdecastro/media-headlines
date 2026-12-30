@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El debate de investidura de Feijóo se celebrará el 12 y 13 de enero: el líder del PP buscará formar coalición con Vox",
+    "headline": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
+    "headline": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-    "tematica": "Política nacional",
+    "headline": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+    "tematica": "Internacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "ataque-eeuu-cuba",
+      "etiqueta": "Ataque de EEUU contra Cuba"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "El Rey designa a Feijóo como candidato y el debate de investidura será el 12 y 13 de enero",
+    "headline": "Feijóo encara la recta final de la negociación con el rol de Vox aún por resolver",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo fija su investidura el 12 y 13 de enero y apuesta por gobernar con Vox: \"Es la mejor fórmula\"",
+    "headline": "Feijóo apremia a Abascal para cerrar el acuerdo de Gobierno",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "La investidura de Feijóo será el 12 y 13 de enero y hablará con todos los partidos menos EH Bildu",
+    "headline": "Sánchez recupera su agenda con la visita a la tumba de Azaña un día después de que Feijóo fije su investidura",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "sanchez-azana",
+      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
+    "headline": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Feijóo se fija como prioridad que Vox esté en el Gobierno para garantizar la estabilidad",
-    "tematica": "Política nacional",
+    "headline": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "hacker-dgt",
+      "etiqueta": "Prisión para el hacker detenido por el ciberataque a la DGT"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "Álvarez de Toledo convoca la investidura en la semana señalada por Feijóo: 12 y 13 de enero",
+    "headline": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría un acuerdo inminente",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "Feijóo apremia a Abascal con una investidura en dos semanas y presiona a Vox para que entre en el Gobierno",
-    "tematica": "Política nacional",
+    "headline": "El juez manda a prisión al hacker chino que ha atacado a la DGT",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "hacker-dgt",
+      "etiqueta": "Prisión para el hacker detenido por el ciberataque a la DGT"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Feijóo se deshace en elogios hacia la \"seriedad\" de Vox y anuncia que no hablará con EH Bildu",
+    "headline": "Feijóo aún respira por la herida de su investidura fallida de 2023 y reclama \"concordia\" entre ataques a Sánchez",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-investidura-concordia",
+      "etiqueta": "Feijóo ante su investidura y su llamada a la concordia"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "El debate de investidura de Feijóo será los días 12 y 13 de enero",
+    "headline": "Feijóo ya tiene fecha para su investidura, pero no un pacto de Gobierno con Vox",
     "tematica": "Política nacional",
     "historia": {
-      "id": "investidura-feijoo",
-      "etiqueta": "Fecha del debate de investidura de Feijóo (12 y 13 de enero) y negociación con Vox"
+      "id": "feijoo-vox-gobierno",
+      "etiqueta": "Negociación entre PP y Vox para el Gobierno de Feijóo"
     },
     "clasificado": true
   }
