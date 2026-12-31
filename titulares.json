@@ -2,22 +2,22 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "ERC, BNG y Compromís boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Nadie debería acudir\"",
+    "headline": "El cambio desata el optimismo con un vuelco histórico: los que creen que la política mejorará sacan 15 puntos a los que no",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-feijoo",
-      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
+      "id": "optimismo-politico",
+      "etiqueta": "Encuesta sobre el optimismo ante el cambio político"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Más de 100.000 entradas en Ceuta y seis guardias civiles: la frontera sur sigue dependiendo de Rabat",
-    "tematica": "Sociedad",
+    "headline": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+    "tematica": "Internacional",
     "historia": {
-      "id": "ceuta-frontera",
-      "etiqueta": "Situación de la frontera de Ceuta y Marruecos"
+      "id": "cuba-castrismo-encuesta",
+      "etiqueta": "Encuesta sobre la caída del castrismo y la presión de EEUU"
     },
     "clasificado": true
   },
@@ -28,7 +28,7 @@
     "tematica": "Internacional",
     "historia": {
       "id": "cia-drones-cuba",
-      "etiqueta": "La CIA desmiente que los drones cubanos pudieran alcanzar EEUU"
+      "etiqueta": "La CIA concluye que los drones cubanos no podían llegar a EEUU"
     },
     "clasificado": true
   },
@@ -38,19 +38,19 @@
     "headline": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-feijoo",
-      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
+      "id": "ronda-feijoo",
+      "etiqueta": "Ronda de contactos de Feijóo para su investidura"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu",
+    "headline": "Feijóo excluye a Bildu de la ronda de contactos para su investidura, que comenzará el 7 de enero",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-feijoo",
-      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
+      "id": "ronda-feijoo",
+      "etiqueta": "Ronda de contactos de Feijóo para su investidura"
     },
     "clasificado": true
   },
@@ -60,7 +60,7 @@
     "headline": "Las bolsas sobreviven a la \"era del desorden\" con un botín de 20 billones: así se movió el mercado en 2026",
     "tematica": "Economía",
     "historia": {
-      "id": "ibex-2026",
+      "id": "bolsas-2026",
       "etiqueta": "Balance bursátil de 2026"
     },
     "clasificado": true
@@ -68,22 +68,17 @@
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "La última compra a contrarreloj y mirando el bolsillo en la mañana de Nochevieja: \"La broma sale por un pico y parte del otro\"",
-    "tematica": "Sociedad",
-    "historia": {
-      "id": "compras-nochevieja",
-      "etiqueta": "Compras de última hora en Nochevieja"
-    },
-    "clasificado": true
+    "headline": "[No encontrado]",
+    "clasificado": false
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La CIA desmiente a Trump y dice que Cuba no desarrolla misiles y los drones no eran peligrosos",
-    "tematica": "Internacional",
+    "headline": "La batalla por las campanadas de 2027: así despiden el año las cadenas de televisión",
+    "tematica": "Cultura y ocio",
     "historia": {
-      "id": "cia-drones-cuba",
-      "etiqueta": "La CIA desmiente que los drones cubanos pudieran alcanzar EEUU"
+      "id": "campanadas-2027",
+      "etiqueta": "Campanadas de Nochevieja en televisión"
     },
     "clasificado": true
   },
@@ -93,19 +88,19 @@
     "headline": "El PSOE acudirá a la ronda de Feijóo pero BNG, ERC y Compromís se desmarcan",
     "tematica": "Política nacional",
     "historia": {
-      "id": "consultas-feijoo",
-      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
+      "id": "ronda-feijoo",
+      "etiqueta": "Ronda de contactos de Feijóo para su investidura"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "La violencia machista cambia de perfil: víctimas de más edad y rupturas de alto riesgo",
-    "tematica": "Sociedad",
+    "headline": "2026, el año de mayor impacto de las políticas de Trump... y del rechazo en las urnas",
+    "tematica": "Internacional",
     "historia": {
-      "id": "violencia-machista",
-      "etiqueta": "Cambio de perfil de la violencia machista"
+      "id": "politicas-trump-2026",
+      "etiqueta": "Balance de las políticas de Trump en 2026"
     },
     "clasificado": true
   },
@@ -116,7 +111,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "balance-politico-2026",
-      "etiqueta": "Balance político de 2026 en España"
+      "etiqueta": "Balance político de España en 2026"
     },
     "clasificado": true
   },
@@ -126,7 +121,7 @@
     "headline": "2026, el año en que Europa derribó sus barreras frente a la ultraderecha",
     "tematica": "Internacional",
     "historia": {
-      "id": "europa-ultraderecha",
+      "id": "europa-ultraderecha-2026",
       "etiqueta": "Europa y la ultraderecha en 2026"
     },
     "clasificado": true
