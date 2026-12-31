@@ -2,132 +2,132 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "Sánchez viaja en el Falcon a la tumba de Azaña: se despide del poder estimulando el paralelismo entre la caída de la República y su derrota electoral",
+    "headline": "ERC, BNG y Compromís boicotean la ronda de consultas de Feijóo en solidaridad con Bildu: \"Nadie debería acudir\"",
     "tematica": "Política nacional",
     "historia": {
-      "id": "sanchez-azana",
-      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+      "id": "consultas-feijoo",
+      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en un simbólico último viaje como presidente",
-    "tematica": "Política nacional",
+    "headline": "Más de 100.000 entradas en Ceuta y seis guardias civiles: la frontera sur sigue dependiendo de Rabat",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "sanchez-azana",
-      "etiqueta": "Sánchez visita la tumba de Azaña en Francia"
+      "id": "ceuta-frontera",
+      "etiqueta": "Situación de la frontera de Ceuta y Marruecos"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+    "headline": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
     "tematica": "Internacional",
     "historia": {
-      "id": "cuba-ee-uu",
-      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
+      "id": "cia-drones-cuba",
+      "etiqueta": "La CIA desmiente que los drones cubanos pudieran alcanzar EEUU"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Gobierno e Ibex se presentan a la gigafactoría europea de IA y dejan fuera del proyecto a Madrid",
-    "tematica": "Ciencia y tecnología",
+    "headline": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "gigafactoria-ia",
-      "etiqueta": "Candidatura española a la gigafactoría europea de IA"
+      "id": "consultas-feijoo",
+      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Trump busca el respaldo de sus aliados latinoamericanos para la ofensiva contra Cuba",
-    "tematica": "Internacional",
+    "headline": "Feijóo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "cuba-ee-uu",
-      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
+      "id": "consultas-feijoo",
+      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Indignación en el exilio cubano por el apoyo del PSOE a la marcha contra el ataque: \"Se manifiestan por el régimen\"",
-    "tematica": "Política nacional",
+    "headline": "Las bolsas sobreviven a la \"era del desorden\" con un botín de 20 billones: así se movió el mercado en 2026",
+    "tematica": "Economía",
     "historia": {
-      "id": "psoe-marcha-cuba",
-      "etiqueta": "Apoyo del PSOE a una marcha contra el ataque a Cuba"
+      "id": "ibex-2026",
+      "etiqueta": "Balance bursátil de 2026"
     },
     "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
-    "tematica": "Política nacional",
+    "headline": "La última compra a contrarreloj y mirando el bolsillo en la mañana de Nochevieja: \"La broma sale por un pico y parte del otro\"",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Negociación entre PP y Vox para la investidura de Feijóo"
+      "id": "compras-nochevieja",
+      "etiqueta": "Compras de última hora en Nochevieja"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Laporta valorará este jueves el futuro de Sekulic tras el bochorno de Estambul",
-    "tematica": "Deportes",
+    "headline": "La CIA desmiente a Trump y dice que Cuba no desarrolla misiles y los drones no eran peligrosos",
+    "tematica": "Internacional",
     "historia": {
-      "id": "sekulic-barca",
-      "etiqueta": "Derrota del Barça en Estambul y futuro de Sekulic"
+      "id": "cia-drones-cuba",
+      "etiqueta": "La CIA desmiente que los drones cubanos pudieran alcanzar EEUU"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: “No bastan conjeturas”",
-    "tematica": "Tribunales y sucesos",
+    "headline": "El PSOE acudirá a la ronda de Feijóo pero BNG, ERC y Compromís se desmarcan",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "supremo-manos-limpias",
-      "etiqueta": "El Supremo rechaza imputar a Sánchez por la amnistía"
+      "id": "consultas-feijoo",
+      "etiqueta": "Ronda de consultas de Feijóo para la investidura"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "ESPECIAL MULTIMEDIA | Resumen del año: 26 latidos del 2026",
-    "tematica": "Otros",
+    "headline": "La violencia machista cambia de perfil: víctimas de más edad y rupturas de alto riesgo",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "resumen-2026",
-      "etiqueta": "Resumen del año 2026"
+      "id": "violencia-machista",
+      "etiqueta": "Cambio de perfil de la violencia machista"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Díaz-Canel: \"Cuba no se arrodillará\"",
-    "tematica": "Internacional",
+    "headline": "El año en que España salió a reclamar derechos y terminó entregando el poder a las derechas: los once hitos políticos de 2026",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "cuba-ee-uu",
-      "etiqueta": "Tensión entre Cuba y Estados Unidos tras el ataque"
+      "id": "balance-politico-2026",
+      "etiqueta": "Balance político de 2026 en España"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "Feijóo ya tiene fecha para su investidura, pero no un pacto de Gobierno con Vox",
-    "tematica": "Política nacional",
+    "headline": "2026, el año en que Europa derribó sus barreras frente a la ultraderecha",
+    "tematica": "Internacional",
     "historia": {
-      "id": "pp-vox-acuerdo",
-      "etiqueta": "Negociación entre PP y Vox para la investidura de Feijóo"
+      "id": "europa-ultraderecha",
+      "etiqueta": "Europa y la ultraderecha en 2026"
     },
     "clasificado": true
   }
