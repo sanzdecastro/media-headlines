@@ -6,7 +6,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "optimismo-politico",
-      "etiqueta": "Encuesta sobre el optimismo ante el cambio político"
+      "etiqueta": "Encuesta sobre el optimismo político con el cambio de Gobierno"
     },
     "clasificado": true
   },
@@ -16,113 +16,113 @@
     "headline": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
     "tematica": "Internacional",
     "historia": {
-      "id": "cuba-castrismo-encuesta",
-      "etiqueta": "Encuesta sobre la caída del castrismo y la presión de EEUU"
+      "id": "cuba-castrismo",
+      "etiqueta": "Cuba y la presión de Estados Unidos sobre el castrismo"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+    "headline": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
     "tematica": "Internacional",
     "historia": {
-      "id": "cia-drones-cuba",
-      "etiqueta": "La CIA concluye que los drones cubanos no podían llegar a EEUU"
+      "id": "cuba-castrismo",
+      "etiqueta": "Cuba y la presión de Estados Unidos sobre el castrismo"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
+    "headline": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
     "tematica": "Política nacional",
     "historia": {
-      "id": "ronda-feijoo",
-      "etiqueta": "Ronda de contactos de Feijóo para su investidura"
+      "id": "feijoo-gobierno",
+      "etiqueta": "Feijóo llega al Gobierno y el estado de las instituciones"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Feijóo excluye a Bildu de la ronda de contactos para su investidura, que comenzará el 7 de enero",
-    "tematica": "Política nacional",
+    "headline": "Bildu, ante los tribunales, por el destino de 12 millones de dinero público",
+    "tematica": "Tribunales y sucesos",
     "historia": {
-      "id": "ronda-feijoo",
-      "etiqueta": "Ronda de contactos de Feijóo para su investidura"
+      "id": "bildu-fondos",
+      "etiqueta": "Bildu ante los tribunales por fondos públicos"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "Las bolsas sobreviven a la \"era del desorden\" con un botín de 20 billones: así se movió el mercado en 2026",
-    "tematica": "Economía",
-    "historia": {
-      "id": "bolsas-2026",
-      "etiqueta": "Balance bursátil de 2026"
-    },
-    "clasificado": true
+    "headline": "[Error: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.elconfidencial.com/\", waiting until \"domcontentloaded\"\n]",
+    "clasificado": false
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "[No encontrado]",
-    "clasificado": false
+    "headline": "El SMI sube hoy un 5,3% para 2,7 millones de trabajadores: cuánto se cobrará ahora cada mes y las deducciones que tendrá",
+    "tematica": "Economía",
+    "historia": {
+      "id": "smi-2027",
+      "etiqueta": "Subida del salario mínimo en 2027"
+    },
+    "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "La batalla por las campanadas de 2027: así despiden el año las cadenas de televisión",
+    "headline": "Tugan Sójiev brinda la sensualidad y el lirismo del ballet en los valses del Año Nuevo",
     "tematica": "Cultura y ocio",
     "historia": {
-      "id": "campanadas-2027",
-      "etiqueta": "Campanadas de Nochevieja en televisión"
+      "id": "concierto-ano-nuevo",
+      "etiqueta": "Concierto de Año Nuevo de la Filarmónica de Viena"
     },
     "clasificado": true
   },
   {
     "media": "El Diario",
     "mediaUrl": "https://www.eldiario.es",
-    "headline": "El PSOE acudirá a la ronda de Feijóo pero BNG, ERC y Compromís se desmarcan",
+    "headline": "De la hegemonía territorial a la Moncloa: el año en que las derechas lo tienen todo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "ronda-feijoo",
-      "etiqueta": "Ronda de contactos de Feijóo para su investidura"
+      "id": "derechas-poder",
+      "etiqueta": "Balance del año en que las derechas acumulan el poder"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "2026, el año de mayor impacto de las políticas de Trump... y del rechazo en las urnas",
-    "tematica": "Internacional",
+    "headline": "El aumento medio en transporte público en 2027 será de un 4,2% y el túnel del Cadí supera por primera vez los 15 euros",
+    "tematica": "Sociedad",
     "historia": {
-      "id": "politicas-trump-2026",
-      "etiqueta": "Balance de las políticas de Trump en 2026"
+      "id": "transporte-publico-2027",
+      "etiqueta": "Subida del transporte público en 2027"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "El año en que España salió a reclamar derechos y terminó entregando el poder a las derechas: los once hitos políticos de 2026",
+    "headline": "Las claves del nuevo ciclo político: ultras en Moncloa, un PSOE sin Sánchez y el primer examen en las urnas",
     "tematica": "Política nacional",
     "historia": {
-      "id": "balance-politico-2026",
-      "etiqueta": "Balance político de España en 2026"
+      "id": "nuevo-ciclo-politico",
+      "etiqueta": "Claves del nuevo ciclo político tras el cambio de Gobierno"
     },
     "clasificado": true
   },
   {
     "media": "Infolibre",
     "mediaUrl": "https://www.infolibre.es",
-    "headline": "2026, el año en que Europa derribó sus barreras frente a la ultraderecha",
-    "tematica": "Internacional",
+    "headline": "El censo de las autonómicas cierra en Nochevieja con miles de electores todavía suspendidos por el Supremo",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "europa-ultraderecha-2026",
-      "etiqueta": "Europa y la ultraderecha en 2026"
+      "id": "censo-autonomicas",
+      "etiqueta": "Censo de las autonómicas y electores suspendidos por el Supremo"
     },
     "clasificado": true
   }

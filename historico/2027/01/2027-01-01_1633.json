@@ -1,0 +1,129 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "El cambio desata el optimismo con un vuelco histórico: los que creen que la política mejorará sacan 15 puntos a los que no",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "optimismo-politico",
+      "etiqueta": "Encuesta sobre el optimismo político con el cambio de Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-castrismo",
+      "etiqueta": "Cuba y la presión de Estados Unidos sobre el castrismo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-castrismo",
+      "etiqueta": "Cuba y la presión de Estados Unidos sobre el castrismo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "feijoo-gobierno",
+      "etiqueta": "Feijóo llega al Gobierno y el estado de las instituciones"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Bildu, ante los tribunales, por el destino de 12 millones de dinero público",
+    "tematica": "Tribunales y sucesos",
+    "historia": {
+      "id": "bildu-fondos",
+      "etiqueta": "Bildu ante los tribunales por fondos públicos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "[Error: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.elconfidencial.com/\", waiting until \"domcontentloaded\"\n]",
+    "clasificado": false
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "El SMI sube hoy un 5,3% para 2,7 millones de trabajadores: cuánto se cobrará ahora cada mes y las deducciones que tendrá",
+    "tematica": "Economía",
+    "historia": {
+      "id": "smi-2027",
+      "etiqueta": "Subida del salario mínimo en 2027"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "Tugan Sójiev brinda la sensualidad y el lirismo del ballet en los valses del Año Nuevo",
+    "tematica": "Cultura y ocio",
+    "historia": {
+      "id": "concierto-ano-nuevo",
+      "etiqueta": "Concierto de Año Nuevo de la Filarmónica de Viena"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "De la hegemonía territorial a la Moncloa: el año en que las derechas lo tienen todo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "derechas-poder",
+      "etiqueta": "Balance del año en que las derechas acumulan el poder"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "El aumento medio en transporte público en 2027 será de un 4,2% y el túnel del Cadí supera por primera vez los 15 euros",
+    "tematica": "Sociedad",
+    "historia": {
+      "id": "transporte-publico-2027",
+      "etiqueta": "Subida del transporte público en 2027"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Las claves del nuevo ciclo político: ultras en Moncloa, un PSOE sin Sánchez y el primer examen en las urnas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "nuevo-ciclo-politico",
+      "etiqueta": "Claves del nuevo ciclo político tras el cambio de Gobierno"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El censo de las autonómicas cierra en Nochevieja con miles de electores todavía suspendidos por el Supremo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "censo-autonomicas",
+      "etiqueta": "Censo de las autonómicas y electores suspendidos por el Supremo"
+    },
+    "clasificado": true
+  }
+]
