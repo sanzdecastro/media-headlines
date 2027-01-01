@@ -1,0 +1,134 @@
+[
+  {
+    "media": "El Español",
+    "mediaUrl": "https://www.elespanol.com",
+    "headline": "Cuba reconoce que fabricaba drones \"defensivos\" en la base bombardeada: EEUU apunta al respaldo de China y Rusia",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Mundo",
+    "mediaUrl": "https://www.elmundo.es",
+    "headline": "El régimen cubano cambia su versión y asegura ahora que EEUU atacó una fábrica de drones defensivos",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El País",
+    "mediaUrl": "https://elpais.com",
+    "headline": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "ABC",
+    "mediaUrl": "https://www.abc.es",
+    "headline": "Trump resucita una ley del macartismo para investigar vínculos con el castrismo en EE.UU.",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "trump-ley-macartismo-cuba",
+      "etiqueta": "Trump recupera una ley del macartismo para investigar vínculos con el castrismo"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Razón",
+    "mediaUrl": "https://www.larazon.es",
+    "headline": "Cuba reconoce la fabricación de drones con fines defensivos",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Confidencial",
+    "mediaUrl": "https://www.elconfidencial.com",
+    "headline": "PP y Vox planean retirar los pinganillos del Congreso en cuanto haya Gobierno y dificultar los grupos independentistas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pinganillos-congreso",
+      "etiqueta": "PP y Vox planean retirar los pinganillos del Congreso"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "20minutos",
+    "mediaUrl": "https://www.20minutos.es",
+    "headline": "La edad de jubilación sube a 67 años y será necesario cotizar 37 para cobrar toda la pensión",
+    "tematica": "Economía",
+    "historia": {
+      "id": "jubilacion-67",
+      "etiqueta": "La edad de jubilación sube a 67 años"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "La Vanguardia",
+    "mediaUrl": "https://www.lavanguardia.com",
+    "headline": "España se suma a la línea dura de la UE en inmigración con las llegadas en auge",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "espana-inmigracion-ue",
+      "etiqueta": "España se suma a la línea dura de la UE en inmigración"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Diario",
+    "mediaUrl": "https://www.eldiario.es",
+    "headline": "De la hegemonía territorial a la Moncloa: el año en que las derechas lo tienen todo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "derechas-poder-2027",
+      "etiqueta": "Las derechas alcanzan el poder territorial y la Moncloa"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "El Periódico",
+    "mediaUrl": "https://www.elperiodico.com/es/",
+    "headline": "Del culto a la rebelión: Trump se convierte en un activo tóxico para los republicanos",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "trump-toxico-republicanos",
+      "etiqueta": "Trump como activo tóxico para los republicanos"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Público",
+    "mediaUrl": "https://www.publico.es",
+    "headline": "Patria o muerte 68 años después: la revolución cubana resiste a la espera del próximo zarpazo de EEUU",
+    "tematica": "Internacional",
+    "historia": {
+      "id": "cuba-revolucion-aniversario",
+      "etiqueta": "Cuba celebra 68 años de Revolución bajo presión de EEUU"
+    },
+    "clasificado": true
+  },
+  {
+    "media": "Infolibre",
+    "mediaUrl": "https://www.infolibre.es",
+    "headline": "El censo de las autonómicas cierra en Nochevieja con miles de electores todavía suspendidos por el Supremo",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "censo-autonomicas",
+      "etiqueta": "Censo de las autonómicas con electores suspendidos por el Supremo"
+    },
+    "clasificado": true
+  }
+]

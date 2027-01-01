@@ -2,83 +2,88 @@
   {
     "media": "El Español",
     "mediaUrl": "https://www.elespanol.com",
-    "headline": "El cambio desata el optimismo con un vuelco histórico: los que creen que la política mejorará sacan 15 puntos a los que no",
-    "tematica": "Política nacional",
+    "headline": "Cuba reconoce que fabricaba drones \"defensivos\" en la base bombardeada: EEUU apunta al respaldo de China y Rusia",
+    "tematica": "Internacional",
     "historia": {
-      "id": "optimismo-politico",
-      "etiqueta": "Encuesta sobre el optimismo político con el cambio de Gobierno"
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
     },
     "clasificado": true
   },
   {
     "media": "El Mundo",
     "mediaUrl": "https://www.elmundo.es",
-    "headline": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+    "headline": "El régimen cubano cambia su versión y asegura ahora que EEUU atacó una fábrica de drones defensivos",
     "tematica": "Internacional",
     "historia": {
-      "id": "cuba-castrismo",
-      "etiqueta": "Cuba y la presión de Estados Unidos sobre el castrismo"
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
     },
     "clasificado": true
   },
   {
     "media": "El País",
     "mediaUrl": "https://elpais.com",
-    "headline": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+    "headline": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
     "tematica": "Internacional",
     "historia": {
-      "id": "cuba-castrismo",
-      "etiqueta": "Cuba y la presión de Estados Unidos sobre el castrismo"
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
     },
     "clasificado": true
   },
   {
     "media": "ABC",
     "mediaUrl": "https://www.abc.es",
-    "headline": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
-    "tematica": "Política nacional",
+    "headline": "Trump resucita una ley del macartismo para investigar vínculos con el castrismo en EE.UU.",
+    "tematica": "Internacional",
     "historia": {
-      "id": "feijoo-gobierno",
-      "etiqueta": "Feijóo llega al Gobierno y el estado de las instituciones"
+      "id": "trump-ley-macartismo-cuba",
+      "etiqueta": "Trump recupera una ley del macartismo para investigar vínculos con el castrismo"
     },
     "clasificado": true
   },
   {
     "media": "La Razón",
     "mediaUrl": "https://www.larazon.es",
-    "headline": "Bildu, ante los tribunales, por el destino de 12 millones de dinero público",
-    "tematica": "Tribunales y sucesos",
+    "headline": "Cuba reconoce la fabricación de drones con fines defensivos",
+    "tematica": "Internacional",
     "historia": {
-      "id": "bildu-fondos",
-      "etiqueta": "Bildu ante los tribunales por fondos públicos"
+      "id": "cuba-drones",
+      "etiqueta": "Cuba admite que fabricaba drones defensivos en la base atacada por EEUU"
     },
     "clasificado": true
   },
   {
     "media": "El Confidencial",
     "mediaUrl": "https://www.elconfidencial.com",
-    "headline": "[Error: Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://www.elconfidencial.com/\", waiting until \"domcontentloaded\"\n]",
-    "clasificado": false
+    "headline": "PP y Vox planean retirar los pinganillos del Congreso en cuanto haya Gobierno y dificultar los grupos independentistas",
+    "tematica": "Política nacional",
+    "historia": {
+      "id": "pinganillos-congreso",
+      "etiqueta": "PP y Vox planean retirar los pinganillos del Congreso"
+    },
+    "clasificado": true
   },
   {
     "media": "20minutos",
     "mediaUrl": "https://www.20minutos.es",
-    "headline": "El SMI sube hoy un 5,3% para 2,7 millones de trabajadores: cuánto se cobrará ahora cada mes y las deducciones que tendrá",
+    "headline": "La edad de jubilación sube a 67 años y será necesario cotizar 37 para cobrar toda la pensión",
     "tematica": "Economía",
     "historia": {
-      "id": "smi-2027",
-      "etiqueta": "Subida del salario mínimo en 2027"
+      "id": "jubilacion-67",
+      "etiqueta": "La edad de jubilación sube a 67 años"
     },
     "clasificado": true
   },
   {
     "media": "La Vanguardia",
     "mediaUrl": "https://www.lavanguardia.com",
-    "headline": "Tugan Sójiev brinda la sensualidad y el lirismo del ballet en los valses del Año Nuevo",
-    "tematica": "Cultura y ocio",
+    "headline": "España se suma a la línea dura de la UE en inmigración con las llegadas en auge",
+    "tematica": "Política nacional",
     "historia": {
-      "id": "concierto-ano-nuevo",
-      "etiqueta": "Concierto de Año Nuevo de la Filarmónica de Viena"
+      "id": "espana-inmigracion-ue",
+      "etiqueta": "España se suma a la línea dura de la UE en inmigración"
     },
     "clasificado": true
   },
@@ -88,30 +93,30 @@
     "headline": "De la hegemonía territorial a la Moncloa: el año en que las derechas lo tienen todo",
     "tematica": "Política nacional",
     "historia": {
-      "id": "derechas-poder",
-      "etiqueta": "Balance del año en que las derechas acumulan el poder"
+      "id": "derechas-poder-2027",
+      "etiqueta": "Las derechas alcanzan el poder territorial y la Moncloa"
     },
     "clasificado": true
   },
   {
     "media": "El Periódico",
     "mediaUrl": "https://www.elperiodico.com/es/",
-    "headline": "El aumento medio en transporte público en 2027 será de un 4,2% y el túnel del Cadí supera por primera vez los 15 euros",
-    "tematica": "Sociedad",
+    "headline": "Del culto a la rebelión: Trump se convierte en un activo tóxico para los republicanos",
+    "tematica": "Internacional",
     "historia": {
-      "id": "transporte-publico-2027",
-      "etiqueta": "Subida del transporte público en 2027"
+      "id": "trump-toxico-republicanos",
+      "etiqueta": "Trump como activo tóxico para los republicanos"
     },
     "clasificado": true
   },
   {
     "media": "Público",
     "mediaUrl": "https://www.publico.es",
-    "headline": "Las claves del nuevo ciclo político: ultras en Moncloa, un PSOE sin Sánchez y el primer examen en las urnas",
-    "tematica": "Política nacional",
+    "headline": "Patria o muerte 68 años después: la revolución cubana resiste a la espera del próximo zarpazo de EEUU",
+    "tematica": "Internacional",
     "historia": {
-      "id": "nuevo-ciclo-politico",
-      "etiqueta": "Claves del nuevo ciclo político tras el cambio de Gobierno"
+      "id": "cuba-revolucion-aniversario",
+      "etiqueta": "Cuba celebra 68 años de Revolución bajo presión de EEUU"
     },
     "clasificado": true
   },
@@ -122,7 +127,7 @@
     "tematica": "Política nacional",
     "historia": {
       "id": "censo-autonomicas",
-      "etiqueta": "Censo de las autonómicas y electores suspendidos por el Supremo"
+      "etiqueta": "Censo de las autonómicas con electores suspendidos por el Supremo"
     },
     "clasificado": true
   }
